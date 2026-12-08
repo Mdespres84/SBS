@@ -1,0 +1,425 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1" />
+<title>AI video ads — Mindhelm AI</title>
+<meta name="description" content="AI spokesperson video ads for Tampa Bay real estate agents, boat and watersports rentals and home-service companies. Every ad is reviewed twice, approved before you see it, and labeled as AI." />
+<meta property="og:title" content="AI video ads — Mindhelm AI" />
+<meta property="og:description" content="Scroll-stopping video ads, without filming a thing. 3 business days to a sample, 4 to first drafts." />
+<meta property="og:type" content="website" />
+<meta name="theme-color" content="#ffffff" media="(prefers-color-scheme: light)" />
+<meta name="theme-color" content="#070b10" media="(prefers-color-scheme: dark)" />
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns=%22http://www.w3.org/2000/svg%22 viewBox=%220 0 64 64%22%3E%3Crect width=%2264%22 height=%2264%22 rx=%2214%22 fill=%22%230e1a26%22/%3E%3Ccircle cx=%2232%22 cy=%2232%22 r=%2215%22 fill=%22none%22 stroke=%22%23ff6cb5%22 stroke-width=%225%22/%3E%3Ccircle cx=%2232%22 cy=%2232%22 r=%225%22 fill=%22%23fff%22/%3E%3C/svg%3E" />
+<link rel="preconnect" href="https://fonts.googleapis.com" />
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+<link href="https://fonts.googleapis.com/css2?family=Archivo:wdth,wght@62..125,500..900&family=IBM+Plex+Mono:wght@500&family=Public+Sans:wght@400;500;600;700&display=swap" rel="stylesheet" />
+<style>
+/* AI video ads sub-page: same chart paper, ink and magenta as the home page */
+:root{color-scheme:light dark;
+  --paper:light-dark(#ffffff,#070b10);
+  --water:light-dark(#e6f2fa,#0c1823);
+  --water2:light-dark(#c8e1f2,#13283b);
+  --land:light-dark(#f1e4b8,#1c1a13);
+  --ink:light-dark(#0e1a26,#e2eaf1);
+  --ink2:light-dark(#43525f,#a3b3c1);
+  --rule:light-dark(#cbd7e1,#24323f);
+  --mag:light-dark(#a3115e,#ff6cb5);
+  --mag-ink:light-dark(#ffffff,#1a0410);
+  --tile:light-dark(#0e1a26,#e2eaf1);
+  --tile-ink:light-dark(#ffffff,#070b10);
+  --night:light-dark(#070b10,#0f1923);--night-ink:#e2eaf1;--night-2:#9fb0bf;--night-mag:#ff6cb5;
+  --display:'Archivo','Arial Narrow',system-ui,sans-serif;
+  --text:'Public Sans',system-ui,-apple-system,'Segoe UI',sans-serif;
+  --mono:'IBM Plex Mono',ui-monospace,Menlo,monospace;
+  --nav:68px}
+:root[data-theme=light]{color-scheme:light}
+:root[data-theme=dark]{color-scheme:dark}
+@supports not (color:light-dark(#000,#fff)){:root{--paper:#fff;--water:#e6f2fa;--water2:#c8e1f2;--land:#f1e4b8;--ink:#0e1a26;--ink2:#43525f;--rule:#cbd7e1;--mag:#a3115e;--mag-ink:#fff;--tile:#0e1a26;--tile-ink:#fff;--night:#070b10}}
+*,*::before,*::after{box-sizing:border-box;min-width:0}
+html{scroll-behavior:smooth;scroll-padding-top:calc(var(--nav) + 12px)}
+body{margin:0;background:var(--paper);color:var(--ink);font:17px/1.6 var(--text);overflow-x:clip;-webkit-font-smoothing:antialiased}
+img,svg{max-width:100%}
+a{color:inherit}
+h1,h2,h3{font-family:var(--display);font-stretch:112%;letter-spacing:-.02em;line-height:1.05;margin:0;text-wrap:balance}
+h2{font-size:clamp(32px,4.4vw,52px);font-weight:800}
+h3{font-size:21px;font-weight:700;font-stretch:105%;letter-spacing:-.01em;line-height:1.2}
+p{margin:0}
+.sr{position:absolute!important;width:1px;height:1px;overflow:hidden;clip-path:inset(50%);white-space:nowrap}
+.skip{position:absolute;left:12px;top:-60px;z-index:100;background:var(--mag);color:var(--mag-ink);padding:10px 16px;border-radius:10px;font-weight:700}
+.skip:focus{top:12px}
+.wrap{max-width:1240px;margin:0 auto;padding:0 max(5vw,16px)}
+.band{padding-block:clamp(64px,9vw,128px)}
+.lede{font-size:clamp(17px,1.5vw,19px);color:var(--ink2);max-width:62ch;margin-top:18px}
+.water{background:var(--water)}
+:focus-visible{outline:3px solid var(--mag);outline-offset:3px;border-radius:4px}
+
+/* buttons: magenta for every action */
+.btn{display:inline-flex;align-items:center;justify-content:center;gap:10px;min-height:52px;padding:0 26px;border-radius:999px;font:700 16px/1 var(--text);text-decoration:none;cursor:pointer;border:2px solid var(--mag);transition:background .2s,color .2s}
+.btn-p{background:var(--mag);color:var(--mag-ink)}
+.btn-p:hover{background:color-mix(in srgb,var(--mag) 86%,var(--ink))}
+.btn-g{background:transparent;color:var(--ink);border-color:var(--rule)}
+.btn-g:hover{border-color:var(--ink)}
+/* nav */
+.nav{position:sticky;top:0;z-index:50;height:var(--nav);background:color-mix(in srgb,var(--paper) 88%,transparent);backdrop-filter:blur(10px);-webkit-backdrop-filter:blur(10px);border-bottom:1px solid var(--rule)}
+.nav .wrap{height:100%;display:flex;align-items:center;gap:20px}
+.logo{display:inline-flex;align-items:center;gap:9px;font:800 21px/1 var(--display);font-stretch:118%;letter-spacing:-.02em;text-decoration:none;color:var(--ink)}
+.logo svg{width:22px;height:22px;flex:none}
+.links{display:flex;gap:4px;list-style:none;padding:0;margin-block:0}
+.links a{position:relative;display:inline-flex;align-items:center;min-height:44px;padding:0 13px;font-weight:600;font-size:15px;text-decoration:none;color:var(--ink2);border-radius:8px}
+.links a:hover,.links a[aria-current]{color:var(--ink)}
+/* a dashed chart line draws under a link on hover, and stays under the section you're in */
+.links a::after{content:"";position:absolute;left:13px;right:13px;bottom:8px;height:2px;background:repeating-linear-gradient(90deg,var(--mag) 0 6px,transparent 6px 10px);transform:scaleX(0);transform-origin:left;transition:transform .3s cubic-bezier(.3,.8,.2,1)}
+.links a:hover::after,.links a[aria-current]::after{transform:scaleX(1)}
+.nav .btn{min-height:44px;padding:0 20px;font-size:15px}
+.burger{display:none;margin-left:auto;width:44px;height:44px;border:1px solid var(--rule);border-radius:10px;background:transparent;color:var(--ink);cursor:pointer;align-items:center;justify-content:center}
+@media (max-width:1060px){.links{display:none}.burger{display:inline-flex}.nav .btn{display:none}}
+/* phone menu: drops down under the bar */
+.mnav{position:absolute;left:0;right:0;top:100%;display:grid;padding:6px max(5vw,16px) 20px;background:var(--paper);border-bottom:1px solid var(--rule);box-shadow:0 24px 40px -30px rgba(0,0,0,.6)}
+.mnav[hidden]{display:none}
+.mnav a:not(.btn){display:flex;align-items:center;min-height:54px;font:700 21px var(--display);font-stretch:108%;text-decoration:none;color:var(--ink);border-bottom:1px solid var(--rule)}
+.mnav .btn{margin-top:18px}
+@media (min-width:1061px){.mnav{display:none!important}}
+
+/* ---- AI video ads page ---- */
+.kicker{font:500 13px/1 var(--mono);letter-spacing:.08em;text-transform:uppercase;color:var(--mag);margin-bottom:16px}
+.ad-hero{position:relative;overflow:hidden;border-bottom:1px solid var(--rule);background:
+  radial-gradient(circle at 1px 1px,color-mix(in srgb,var(--ink) 14%,transparent) 1px,transparent 1.5px) 0 0/22px 22px,var(--paper)}
+.ad-hero::before{content:"";position:absolute;inset:auto -10% -40% 30%;height:80%;background:radial-gradient(closest-side,color-mix(in srgb,var(--mag) 16%,transparent),transparent);pointer-events:none}
+.ad-hero-in{position:relative;display:grid;gap:44px;padding-block:48px 64px}
+@media (min-width:960px){.ad-hero-in{grid-template-columns:minmax(0,1.1fr) minmax(0,.9fr);align-items:center;padding-block:72px 96px}}
+h1{font-size:clamp(40px,5.2vw,70px);font-weight:800}
+.ad-copy .lede{color:var(--ink)}
+.cta-row{display:flex;flex-wrap:wrap;gap:12px;margin-top:30px}
+.facts{display:flex;flex-wrap:wrap;gap:10px 26px;margin:28px 0 0;padding:0;list-style:none;font-size:15px;font-weight:600}
+.facts li{display:flex;align-items:center;gap:9px}
+.facts svg{flex:none;width:16px;height:16px;color:var(--mag)}
+
+/* the demo player: a phone that plays a storyboard */
+.player{margin:0;display:grid;justify-items:center;gap:14px}
+.p-tabs{display:flex;flex-wrap:wrap;justify-content:center;gap:6px;padding:4px;border:1px solid var(--rule);border-radius:999px;background:var(--paper)}
+.p-tabs button{min-height:40px;padding:0 14px;border:0;border-radius:999px;background:transparent;color:var(--ink2);font:600 14px var(--text);cursor:pointer}
+.p-tabs button[aria-selected=true]{background:var(--ink);color:var(--paper)}
+.phone{width:min(300px,78vw);aspect-ratio:9/16;padding:10px;border-radius:38px;background:#0b1118;box-shadow:0 0 0 1px #2a3542,0 40px 80px -40px rgba(14,26,38,.7),0 18px 40px -24px color-mix(in srgb,var(--mag) 60%,transparent);transform:rotate(-2deg)}
+.screen{position:relative;width:100%;height:100%;border-radius:29px;overflow:hidden;background:#111;color:#fff;font-family:var(--text);isolation:isolate}
+.scene{position:absolute;inset:0;z-index:-1;background:var(--bg,#223);transform-origin:50% 60%}
+.scene.go{animation:push var(--dur,3s) linear forwards}
+@keyframes push{from{transform:scale(1)}to{transform:scale(1.12)}}
+.scene::after{content:"";position:absolute;inset:0;background:linear-gradient(to top,rgba(0,0,0,.78) 0,rgba(0,0,0,.05) 55%,rgba(0,0,0,.35) 100%)}
+.slot{position:absolute;left:50%;top:38%;transform:translate(-50%,-50%);font:500 11px var(--mono);letter-spacing:.06em;text-transform:uppercase;padding:6px 10px;border:1px dashed rgba(255,255,255,.55);border-radius:6px;color:rgba(255,255,255,.8);white-space:nowrap}
+.segs{position:absolute;left:12px;right:12px;top:12px;display:flex;gap:4px}
+.segs i{flex:1;height:3px;border-radius:2px;background:rgba(255,255,255,.3);overflow:hidden}
+.segs i::after{content:"";display:block;height:100%;width:0;background:#fff}
+.segs i.done::after{width:100%}
+.segs i.on::after{animation:fill var(--dur,3s) linear forwards}
+.paused .segs i.on::after,.paused .scene.go{animation-play-state:paused}
+@keyframes fill{to{width:100%}}
+.demo-tag{position:absolute;left:12px;top:24px;font:700 11px var(--text);padding:4px 9px;border-radius:999px;background:rgba(0,0,0,.55);border:1px solid rgba(255,255,255,.25)}
+.cap{position:absolute;left:16px;right:16px;bottom:108px;font:800 clamp(17px,4.6vw,21px)/1.22 var(--display);font-stretch:100%;letter-spacing:-.01em;text-shadow:0 2px 12px rgba(0,0,0,.6)}
+.cap .w{display:inline-block;opacity:0;transform:translateY(6px);transition:opacity .25s,transform .25s}
+.cap .w.in{opacity:1;transform:none}
+.cap .w.hi{color:#ffd166}
+.onscreen{position:absolute;left:16px;right:16px;bottom:78px;font:500 11.5px var(--mono);color:rgba(255,255,255,.85)}
+.who{position:absolute;left:14px;right:14px;bottom:16px;display:flex;align-items:center;gap:10px;padding:8px 10px;border-radius:14px;background:rgba(255,255,255,.12);backdrop-filter:blur(8px);-webkit-backdrop-filter:blur(8px)}
+.who b{display:block;font-size:14px;line-height:1.1}.who small{display:block;font-size:11.5px;color:rgba(255,255,255,.8)}
+.av{flex:none;display:grid;place-items:center;width:34px;height:34px;border-radius:50%;background:linear-gradient(135deg,#ff6cb5,#a3115e);color:#fff;font:800 16px var(--display)}
+.av.d{background:linear-gradient(135deg,#5fb3ff,#0e4d8a)}
+.p-ctl{display:flex;align-items:center;gap:8px}
+.pbtn{width:44px;height:44px;border-radius:50%;border:1px solid var(--rule);background:var(--paper);color:var(--ink);font:700 16px var(--text);cursor:pointer}
+.pbtn:hover{border-color:var(--ink)}
+.p-len{font:500 13px var(--mono);color:var(--ink2);margin-left:6px}
+.player figcaption{font-size:14px;color:var(--ink2);text-align:center;max-width:36ch}
+
+/* hosts */
+.duo{display:grid;gap:20px;grid-template-columns:repeat(auto-fit,minmax(min(100%,420px),1fr));margin-top:40px}
+.host{border:1px solid var(--rule);border-radius:22px;padding:26px 28px;background:var(--paper)}
+.host-top{display:flex;align-items:center;gap:16px}
+.av.big{width:64px;height:64px;font-size:28px}
+.host-top p{color:var(--ink2);margin-top:4px}
+.kinds{margin:20px 0 0;padding:0;list-style:none;display:grid;gap:10px}
+.kinds li{padding-top:10px;border-top:1px dashed var(--rule);color:var(--ink2)}
+.kinds b{color:var(--ink)}
+
+/* steps */
+.steps{list-style:none;margin:44px 0 0;padding:0;display:grid;gap:28px;grid-template-columns:repeat(auto-fit,minmax(min(100%,230px),1fr));counter-reset:s}
+.steps li{position:relative;padding-top:58px}
+.steps .n{position:absolute;top:0;left:0;display:grid;place-items:center;width:44px;height:44px;border-radius:50%;border:2px solid var(--ink);font:500 17px var(--mono);background:var(--paper)}
+.steps li:first-child .n{background:var(--mag);border-color:var(--mag);color:var(--mag-ink)}
+.steps p{color:var(--ink2);margin-top:8px}
+@media (min-width:900px){.steps li::before{content:"";position:absolute;left:52px;right:-20px;top:21px;border-top:2px dashed var(--rule)}.steps li:last-child::before{display:none}}
+
+/* shared */
+.grid3{display:grid;gap:34px 40px;grid-template-columns:repeat(auto-fit,minmax(min(100%,300px),1fr));margin-top:48px}
+.grid3>div{border-top:2px solid var(--ink);padding-top:18px}
+.grid3 p{color:var(--ink2);margin-top:8px}
+.qa{display:grid;gap:16px;grid-template-columns:repeat(auto-fit,minmax(min(100%,380px),1fr));margin-top:40px}
+.qa>div{background:var(--paper);border:1px solid var(--rule);border-radius:18px;padding:22px 24px}
+.qa h3{font:700 18px/1.35 var(--text);letter-spacing:0}
+.qa p{color:var(--ink2);margin-top:8px}
+.berth{position:relative;background:var(--night);color:var(--night-ink);border-radius:clamp(22px,3vw,32px);padding:clamp(28px,6vw,80px) clamp(22px,5vw,72px);overflow:hidden}
+.berth::before{content:"";position:absolute;inset:0;background:radial-gradient(circle at 1px 1px,rgba(255,255,255,.12) 1px,transparent 1.5px) 0 0/22px 22px;pointer-events:none}
+.berth>*{position:relative}
+.berth h2{font-size:clamp(38px,5.6vw,80px)}
+.berth .lede{color:var(--night-2);max-width:56ch}
+.berth .btn-g{color:var(--night-ink);border-color:#2b3a48}
+.berth .btn-g:hover{border-color:var(--night-ink)}
+.berth .btn-p{background:var(--night-mag);border-color:var(--night-mag);color:#1a0410}
+.berth :focus-visible{outline-color:var(--night-mag)}
+footer{background:var(--night);color:var(--night-2);padding:28px 0 calc(28px + env(safe-area-inset-bottom,0px))}
+footer :focus-visible{outline-color:var(--night-mag)}
+.foot{display:flex;flex-wrap:wrap;justify-content:space-between;align-items:center;gap:16px 24px;font-size:15px}
+.foot nav{display:flex;flex-wrap:wrap;gap:0 18px;max-width:640px}
+.foot a{color:var(--night-2);text-decoration:none;display:inline-flex;align-items:center;min-height:44px}
+.foot a:hover{color:var(--night-ink)}
+.foot .logo{color:var(--night-ink)}
+body::after{content:"";position:fixed;inset:0;z-index:70;pointer-events:none;opacity:.05;background:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='180' height='180'%3E%3Cfilter id='n'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='.85' numOctaves='3' stitchTiles='stitch'/%3E%3CfeColorMatrix values='0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 .9 0'/%3E%3C/filter%3E%3Crect width='100%25' height='100%25' filter='url(%23n)'/%3E%3C/svg%3E")}
+@media (prefers-reduced-motion:reduce){html{scroll-behavior:auto}.scene.go,.segs i.on::after{animation:none}.segs i.on::after{width:100%}.cap .w{transition:none}.phone{transform:none}}
+</style>
+</head>
+<body>
+<a class="skip" href="#top">Skip to content</a>
+<header class="nav">
+  <div class="wrap">
+    <a href="index.html" class="logo" aria-label="Mindhelm AI home"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="8.5" fill="none" stroke="currentColor" stroke-width="2.4"/><circle cx="12" cy="12" r="3.2" fill="var(--mag)"/></svg>Mindhelm</a>
+    <nav aria-label="Main" style="margin-left:auto"><ul class="links">
+      <li><a href="index.html#ai-setup">AI services</a></li>
+      <li><a href="ai-ads.html" aria-current="page">AI video ads</a></li>
+      <li><a href="index.html#websites">Websites</a></li>
+      <li><a href="index.html#revops">RevOps</a></li>
+      <li><a href="index.html#pricing">Pricing</a></li>
+      <li><a href="/imadeit/">I Made It</a></li>
+    </ul></nav>
+    <a href="#sample" class="btn btn-p">Get a free sample</a>
+    <button class="burger" type="button" aria-label="Open menu" aria-expanded="false" aria-controls="mnav"><svg width="22" height="22" viewBox="0 0 22 22" aria-hidden="true"><path d="M3 6h16M3 11h16M3 16h16" stroke="currentColor" stroke-width="2.2" stroke-linecap="round"/></svg></button>
+  </div>
+  <nav class="mnav" id="mnav" aria-label="Menu" hidden>
+    <a href="index.html#ai-setup">AI services</a><a href="ai-ads.html" aria-current="page">AI video ads</a><a href="index.html#websites">Websites</a><a href="index.html#revops">RevOps</a><a href="index.html#pricing">Pricing</a><a href="/imadeit/">I Made It</a>
+    <a href="#sample" class="btn btn-p">Get a free sample</a>
+  </nav>
+</header>
+
+<main id="top" tabindex="-1">
+<section class="ad-hero" aria-labelledby="h1">
+  <div class="wrap ad-hero-in">
+    <div class="ad-copy">
+      <p class="kicker">AI video ads · Tampa Bay</p>
+      <h1 id="h1">Scroll-stopping video ads, without filming a thing.</h1>
+      <p class="lede">Send us your photos. Our AI spokespeople, Grace and Dan, turn them into 15 to 30-second vertical ads for TikTok, Reels and Facebook. Every ad is reviewed twice and approved before you see it.</p>
+      <div class="cta-row">
+        <a href="#sample" class="btn btn-p">Get a free sample</a>
+        <a href="#how" class="btn btn-g">See how it works</a>
+      </div>
+      <ul class="facts">
+        <li><svg viewBox="0 0 16 16" aria-hidden="true"><path d="M3 8.5l3 3 7-7" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"/></svg>3 business days to a sample, 4 to first drafts</li>
+        <li><svg viewBox="0 0 16 16" aria-hidden="true"><path d="M3 8.5l3 3 7-7" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"/></svg>Labeled as AI, every time</li>
+      </ul>
+    </div>
+
+    <figure class="player" id="player">
+      <div class="p-tabs" role="tablist" aria-label="Demo ads">
+        <button role="tab" type="button" aria-selected="true" data-d="0">Grace · Real estate</button>
+        <button role="tab" type="button" aria-selected="false" data-d="1">Grace · Boats</button>
+        <button role="tab" type="button" aria-selected="false" data-d="2">Dan · Home services</button>
+      </div>
+      <div class="phone">
+        <div class="screen" id="screen" role="tabpanel" aria-roledescription="demo ad" aria-live="polite">
+          <div class="segs" id="segs" aria-hidden="true"></div>
+          <div class="demo-tag">Demo ad. Fictional business.</div>
+          <div class="scene" id="scene" aria-hidden="true"><span class="slot" id="slot"></span></div>
+          <p class="cap" id="cap"></p>
+          <p class="onscreen" id="onscreen"></p>
+          <div class="who"><span class="av" id="av">G</span><span><b id="whoName">Grace</b><small>AI spokesperson</small></span></div>
+        </div>
+      </div>
+      <div class="p-ctl">
+        <button type="button" class="pbtn" id="prev" aria-label="Previous shot">‹</button>
+        <button type="button" class="pbtn" id="play" aria-label="Pause">❚❚</button>
+        <button type="button" class="pbtn" id="next" aria-label="Next shot">›</button>
+        <span class="p-len" id="plen"></span>
+      </div>
+      <figcaption>A storyboard of a demo ad for a made-up business. Real ads use your own photos.</figcaption>
+    </figure>
+  </div>
+</section>
+
+<section class="band" aria-labelledby="meet-h">
+  <div class="wrap">
+    <h2 id="meet-h">Meet Grace and Dan</h2>
+    <p class="lede">Two AI spokespeople with their own look and voice. They're not real people, and every ad says so on screen.</p>
+    <div class="duo">
+      <article class="host">
+        <div class="host-top"><span class="av big">G</span><div><h3>Grace</h3><p>Real estate listings, boat and watersports rentals</p></div></div>
+        <ul class="kinds">
+          <li><b>Real estate:</b> Just Listed, Open House and Meet the Agent.</li>
+          <li><b>Boats:</b> Sunset or signature trip, half-day rental and guided tour.</li>
+        </ul>
+      </article>
+      <article class="host">
+        <div class="host-top"><span class="av big d">D</span><div><h3>Dan</h3><p>Home-service companies across Tampa Bay</p></div></div>
+        <ul class="kinds">
+          <li><b>Home services:</b> your main service, a seasonal offer, and a before and after built from your own job photos.</li>
+        </ul>
+      </article>
+    </div>
+  </div>
+</section>
+
+<section class="band water" id="how" aria-labelledby="how-h">
+  <div class="wrap">
+    <h2 id="how-h">How it works</h2>
+    <p class="lede">3 business days to a sample, 4 to first drafts.</p>
+    <ol class="steps">
+      <li><span class="n">1</span><h3>Send your photos</h3><p>Tell us about your business and send 4 to 10 photos you own.</p></li>
+      <li><span class="n">2</span><h3>Get a free sample</h3><p>A 10-second sample ad within 3 business days. Nothing to sign.</p></li>
+      <li><span class="n">3</span><h3>We make your pack</h3><p>Like it? First drafts of your full ads within 4 business days.</p></li>
+      <li><span class="n">4</span><h3>Approve and post</h3><p>Ask for changes, approve the final cut, then post it anywhere.</p></li>
+    </ol>
+  </div>
+</section>
+
+<section class="band" aria-labelledby="get-h">
+  <div class="wrap">
+    <h2 id="get-h">What every ad gets</h2>
+    <div class="grid3">
+      <div><h3>Reviewed twice</h3><p>Every ad is reviewed twice and approved before you see it: facts, faces, captions and sound.</p></div>
+      <div><h3>Built for the scroll</h3><p>Vertical 9:16, 15 to 30 seconds, a hook in the first two seconds and captions burned in for muted viewing.</p></div>
+      <div><h3>Labeled as AI</h3><p>"AI spokesperson" on screen, and any changed photo marked as AI-enhanced. Nobody is misled.</p></div>
+      <div><h3>The lines Florida requires</h3><p>Your brokerage name next to your contact details, or your license number, wherever your industry requires it.</p></div>
+      <div><h3>Your real business</h3><p>Ads show your own home, boat or job photos. Nothing is added or removed that changes what's really there.</p></div>
+      <div><h3>Files you own</h3><p>You own the finished ad files for your own marketing, in 9:16 for TikTok and Reels and 1:1 for Facebook if you want it.</p></div>
+    </div>
+  </div>
+</section>
+
+<section class="band water" aria-labelledby="faq-h">
+  <div class="wrap">
+    <h2 id="faq-h">Questions owners ask</h2>
+    <div class="qa">
+      <div><h3>Is she a real person?</h3><p>No. Grace and Dan are AI spokespeople, and every ad says so.</p></div>
+      <div><h3>Do I need to film anything?</h3><p>No. Photos you own or have licensed are enough.</p></div>
+      <div><h3>Will my brokerage name or license number be on it?</h3><p>Yes. Every ad carries what Florida requires for your industry.</p></div>
+      <div><h3>Can you guarantee more leads?</h3><p>No one honestly can. You get ads built to stop the scroll, and you can track them with your own link.</p></div>
+    </div>
+  </div>
+</section>
+
+<section class="band" id="sample" aria-labelledby="s-h">
+  <div class="wrap">
+    <div class="berth">
+      <h2 id="s-h">Get a free sample</h2>
+      <p class="lede">Email us your business name, what you want to advertise and 4 to 10 photos. We make up to three free samples a week, and packages come with your sample.</p>
+      <div class="cta-row">
+        <a href="mailto:hello@streakbizsolutions.com?subject=Free%20AI%20video%20ad%20sample" class="btn btn-p">Email for a free sample</a>
+        <a href="tel:+18135863236" class="btn btn-g">Call (813) 586-3236</a>
+      </div>
+    </div>
+  </div>
+</section>
+</main>
+
+<footer>
+  <div class="wrap foot">
+    <div>
+      <a href="index.html" class="logo"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="8.5" fill="none" stroke="currentColor" stroke-width="2.4"/><circle cx="12" cy="12" r="3.2" fill="var(--night-mag)"/></svg>Mindhelm</a>
+      <p style="margin-top:8px">AI setup, websites, AI video ads and fractional RevOps. Tampa, FL. © 2026 Mindhelm AI.</p>
+    </div>
+    <nav aria-label="Footer">
+      <a href="index.html#ai-setup">AI services</a><a href="ai-ads.html">AI video ads</a><a href="index.html#websites">Websites</a><a href="index.html#revops">RevOps</a><a href="index.html#pricing">Pricing</a><a href="/imadeit/terms.html">Terms</a><a href="/imadeit/privacy.html">Privacy</a>
+    </nav>
+  </div>
+</footer>
+
+<script>
+const $ = (s, r = document) => r.querySelector(s), $$ = (s, r = document) => [...r.querySelectorAll(s)];
+const RM = matchMedia('(prefers-reduced-motion: reduce)');
+
+/* phone menu */
+const burger = $('.burger'), mnav = $('#mnav');
+const setMenu = open => { burger.setAttribute('aria-expanded', open); burger.setAttribute('aria-label', open ? 'Close menu' : 'Open menu'); mnav.hidden = !open; };
+burger.addEventListener('click', () => setMenu(mnav.hidden));
+mnav.addEventListener('click', e => { if (e.target.closest('a')) setMenu(false); });
+addEventListener('keydown', e => { if (e.key === 'Escape' && !mnav.hidden) { setMenu(false); burger.focus(); } });
+
+/* demo ads, scripted from the demo storyboards (fictional businesses) */
+const DEMOS = [
+  { who: 'Grace', av: 'G', len: '20 seconds', shots: [
+    { t: 2, bg: 'linear-gradient(160deg,#9bc4a8,#4f7d62 55%,#1e3a2c)', slot: 'Grace on the front walk', say: 'Agents, this ad took six photos.', hi: 'six photos', os: '' },
+    { t: 4, bg: 'linear-gradient(170deg,#f4e3c8,#c9a77c 50%,#6b5136)', slot: 'Your photo: kitchen', say: 'Just listed: three bedrooms, two baths and a screened pool in Tampa.', hi: 'Just listed', os: '3 bd · 2 ba · pool' },
+    { t: 4, bg: 'linear-gradient(170deg,#bfe6f2,#4fa3c2 50%,#164a63)', slot: 'Your photo: screened pool', say: 'Open kitchen, big island, and a primary suite with room to breathe.', hi: 'room to breathe', os: 'Sample Realty · Agent name · phone' },
+    { t: 3, bg: 'linear-gradient(170deg,#e9d8e6,#a785a3 50%,#4a3248)', slot: 'Your photo: primary suite', say: 'Tour it Saturday.', hi: 'Saturday', os: 'Sample Realty · Agent name · phone' },
+    { t: 4, bg: 'linear-gradient(160deg,#ffb38a,#c4577a 55%,#3b1d3e)', slot: 'Grace smiles to camera', say: 'Want one for your next listing? Free sample this week.', hi: 'Free sample', os: 'Free sample, link in bio. AI spokesperson.' } ] },
+  { who: 'Grace', av: 'G', len: '20 seconds', shots: [
+    { t: 2, bg: 'linear-gradient(170deg,#ffcf8a,#e0763c 50%,#5a2a2a)', slot: 'Grace on a dock at golden hour', say: "Boat rental owners, this one's for your slow weeknights.", hi: 'slow weeknights', os: '' },
+    { t: 5, bg: 'linear-gradient(175deg,#ffb36b,#d0567c 45%,#1f3a5a)', slot: 'Your photo: pontoon at sunset', say: 'Two hours on the bay at sunset. Captain included, room for ten.', hi: 'at sunset', os: 'Sample Boat Co. · Book online' },
+    { t: 4, bg: 'linear-gradient(175deg,#9ed3e6,#3c86a8 50%,#123a52)', slot: 'Your photo: friends on deck', say: 'Bring your own snacks. Weeknight spots still open.', hi: 'still open', os: 'Sample Boat Co. · Book online' },
+    { t: 4, bg: 'linear-gradient(160deg,#ffb38a,#c4577a 55%,#3b1d3e)', slot: 'Grace points to camera', say: 'Want this for your fleet? Free sample this week.', hi: 'Free sample', os: 'Link in bio. AI spokesperson.' } ] },
+  { who: 'Dan', av: 'D', len: '20 seconds', shots: [
+    { t: 2, bg: 'linear-gradient(170deg,#cfe0ea,#7d98a8 50%,#2c3d48)', slot: 'Dan beside an outdoor AC unit', say: 'AC running nonstop?', hi: 'nonstop', os: '' },
+    { t: 5, bg: 'linear-gradient(170deg,#e6eef3,#9db6c4 50%,#3d5563)', slot: 'Your photo: thermostat', say: 'If it runs all day and the house still feels sticky, a tune-up checks refrigerant, coils and drains.', hi: 'tune-up', os: 'Tune-up · Sample Air · License # here' },
+    { t: 4, bg: 'linear-gradient(170deg,#d8e4d0,#8aa37c 50%,#34472c)', slot: 'Your photo: AC condenser', say: 'Before it quits on you. Sample Air does it in about an hour.', hi: 'about an hour', os: 'Tune-up · Sample Air · License # here' },
+    { t: 4, bg: 'linear-gradient(160deg,#8ac4ff,#3f6fb0 55%,#162a4a)', slot: 'Dan nods to camera', say: "HVAC owners, I'll make yours. Free sample.", hi: 'Free sample', os: 'Link in bio. AI spokesperson.' } ] }
+];
+
+const screen = $('#screen'), scene = $('#scene'), slot = $('#slot'), cap = $('#cap'), os = $('#onscreen'), segs = $('#segs');
+const av = $('#av'), whoName = $('#whoName'), plen = $('#plen'), playBtn = $('#play'), tabs = $$('.p-tabs [role=tab]');
+let d = 0, k = 0, timer = 0, wordT = [], playing = !RM.matches, inView = true;
+
+function words(text, hi) {
+  cap.textContent = '';
+  const hiWords = new Set((hi || '').split(' '));
+  const parts = text.split(' ');
+  parts.forEach((w, i) => {
+    const s = document.createElement('span'); s.className = 'w' + (hiWords.has(w.replace(/[.,?!:]/g, '')) ? ' hi' : '');
+    s.textContent = w + (i < parts.length - 1 ? ' ' : '');
+    cap.append(s);
+  });
+  const ws = $$('.w', cap);
+  wordT.forEach(clearTimeout); wordT = [];
+  if (RM.matches) { ws.forEach(s => s.classList.add('in')); return; }
+  ws.forEach((s, i) => wordT.push(setTimeout(() => s.classList.add('in'), 90 * i)));
+}
+
+function show(i) {
+  const demo = DEMOS[d]; k = (i + demo.shots.length) % demo.shots.length;
+  const sh = demo.shots[k];
+  screen.style.setProperty('--dur', sh.t + 's');
+  scene.style.setProperty('--bg', sh.bg);
+  scene.classList.remove('go'); void scene.offsetWidth; scene.classList.add('go');
+  slot.textContent = sh.slot;
+  words(sh.say, sh.hi);
+  os.textContent = sh.os;
+  $$('i', segs).forEach((el, j) => { el.className = j < k ? 'done' : j === k ? 'on' : ''; });
+  clearTimeout(timer);
+  if (playing && inView) timer = setTimeout(() => show(k + 1), sh.t * 1000);
+}
+
+function load(n) {
+  d = n; const demo = DEMOS[d];
+  tabs.forEach((t, j) => { t.setAttribute('aria-selected', j === d); t.tabIndex = j === d ? 0 : -1; });
+  av.textContent = demo.av; av.classList.toggle('d', demo.av === 'D'); whoName.textContent = demo.who;
+  plen.textContent = demo.len;
+  segs.textContent = ''; demo.shots.forEach(() => segs.append(document.createElement('i')));
+  show(0);
+}
+
+function setPlaying(p) {
+  playing = p; screen.classList.toggle('paused', !p);
+  playBtn.textContent = p ? '❚❚' : '▶'; playBtn.setAttribute('aria-label', p ? 'Pause' : 'Play');
+  clearTimeout(timer); if (p) show(k);
+}
+
+tabs.forEach((t, j) => t.addEventListener('click', () => load(j)));
+$('.p-tabs').addEventListener('keydown', e => {
+  const m = { ArrowRight: 1, ArrowLeft: -1 }[e.key]; if (!m) return;
+  e.preventDefault(); const n = (d + m + DEMOS.length) % DEMOS.length; load(n); tabs[n].focus();
+});
+$('#prev').addEventListener('click', () => show(k - 1));
+$('#next').addEventListener('click', () => show(k + 1));
+playBtn.addEventListener('click', () => setPlaying(!playing));
+new IntersectionObserver(es => { inView = es[0].isIntersecting; clearTimeout(timer); if (inView && playing) show(k); }).observe(screen);
+document.addEventListener('visibilitychange', () => { if (document.hidden) clearTimeout(timer); else if (playing && inView) show(k); });
+setPlaying(playing);
+load(0);
+</script>
+</body>
+</html>

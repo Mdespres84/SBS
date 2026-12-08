@@ -80,13 +80,13 @@ p{margin:0}
 .links a:hover::after,.links a[aria-current]::after{transform:scaleX(1)}
 .nav .btn{min-height:44px;padding:0 20px;font-size:15px}
 .burger{display:none;margin-left:auto;width:44px;height:44px;border:1px solid var(--rule);border-radius:10px;background:transparent;color:var(--ink);cursor:pointer;align-items:center;justify-content:center}
-@media (max-width:900px){.links{display:none}.burger{display:inline-flex}.nav .btn{display:none}}
+@media (max-width:1060px){.links{display:none}.burger{display:inline-flex}.nav .btn{display:none}}
 /* phone menu: drops down under the bar */
 .mnav{position:absolute;left:0;right:0;top:100%;display:grid;padding:6px max(5vw,16px) 20px;background:var(--paper);border-bottom:1px solid var(--rule);box-shadow:0 24px 40px -30px rgba(0,0,0,.6)}
 .mnav[hidden]{display:none}
 .mnav a:not(.btn){display:flex;align-items:center;min-height:54px;font:700 21px var(--display);font-stretch:108%;text-decoration:none;color:var(--ink);border-bottom:1px solid var(--rule)}
 .mnav .btn{margin-top:18px}
-@media (min-width:901px){.mnav{display:none!important}}
+@media (min-width:1061px){.mnav{display:none!important}}
 
 /* hero */
 .hero{position:relative;overflow:hidden;border-bottom:1px solid var(--rule)}
@@ -323,10 +323,10 @@ body::after{content:"";position:fixed;inset:0;z-index:70;pointer-events:none;opa
 .log li.dust .e{visibility:hidden}
 .log.with .e{opacity:.55}
 /* exploded view of the AI stack */
-.xv{position:relative;height:250vh;margin-top:8px}
-.xv-in{position:sticky;top:var(--nav);height:calc(100svh - var(--nav));display:flex;flex-direction:column;align-items:center;justify-content:center;gap:6px}
-.xv-fig{position:relative;width:min(100%,920px);height:min(74svh,660px)}
-.xv-stage{--s:clamp(118px,24vw,240px);position:absolute;left:34%;top:52%;width:0;height:0;transform-style:preserve-3d;transform:rotateX(58deg) rotateZ(var(--rz,-38deg))}
+.xv{position:relative;margin-top:8px}
+.xv-in{position:relative;display:flex;flex-direction:column;align-items:center;justify-content:center;gap:4px}
+.xv-fig{position:relative;width:min(100%,880px);height:clamp(340px,46vw,470px)}
+.xv-stage{--s:clamp(92px,17vw,176px);position:absolute;left:34%;top:52%;width:0;height:0;transform-style:preserve-3d;transform:rotateX(58deg) rotateZ(var(--rz,-38deg))}
 .plate{position:absolute;left:calc(var(--s) / -2);top:calc(var(--s) / -2);width:var(--s);height:var(--s);display:grid;place-items:center;border:2px solid var(--ink);border-radius:14px;background:var(--paper);box-shadow:7px 7px 0 var(--water2);transform:translateZ(var(--z,0px))}
 .plate svg{width:44%;height:auto;color:var(--ink)}
 .plate:last-child{border-color:var(--mag)}
@@ -384,6 +384,7 @@ body::after{content:"";position:fixed;inset:0;z-index:70;pointer-events:none;opa
     <a href="/" class="logo" aria-label="Mindhelm AI home"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="8.5" fill="none" stroke="currentColor" stroke-width="2.4"/><circle cx="12" cy="12" r="3.2" fill="var(--mag)"/></svg>Mindhelm</a>
     <nav aria-label="Main" style="margin-left:auto"><ul class="links">
       <li><a href="#ai-setup">AI services</a></li>
+      <li><a href="ai-ads.html">AI video ads</a></li>
       <li><a href="#websites">Websites</a></li>
       <li><a href="#revops">RevOps</a></li>
       <li><a href="#pricing">Pricing</a></li>
@@ -393,7 +394,7 @@ body::after{content:"";position:fixed;inset:0;z-index:70;pointer-events:none;opa
     <button class="burger" type="button" aria-label="Open menu" aria-expanded="false" aria-controls="mnav"><svg width="22" height="22" viewBox="0 0 22 22" aria-hidden="true"><path d="M3 6h16M3 11h16M3 16h16" stroke="currentColor" stroke-width="2.2" stroke-linecap="round"/></svg></button>
   </div>
   <nav class="mnav" id="mnav" aria-label="Menu" hidden>
-    <a href="#ai-setup">AI services</a><a href="#websites">Websites</a><a href="#revops">RevOps</a><a href="#pricing">Pricing</a><a href="/imadeit/">I Made It</a>
+    <a href="#ai-setup">AI services</a><a href="ai-ads.html">AI video ads</a><a href="#websites">Websites</a><a href="#revops">RevOps</a><a href="#pricing">Pricing</a><a href="/imadeit/">I Made It</a>
     <a href="#contact" class="btn btn-p">Book a free call</a>
   </nav>
 </header>
@@ -461,7 +462,7 @@ body::after{content:"";position:fixed;inset:0;z-index:70;pointer-events:none;opa
           <svg class="xv-lines" id="xv-lines"></svg>
           <ol class="xv-labels" id="xv-labels"></ol>
         </div>
-        <p class="xv-cap" id="xv-cap" aria-hidden="true">Six parts, one system. Keep scrolling to take it apart.</p>
+        <p class="xv-cap" id="xv-cap" aria-hidden="true">Six parts, one system.</p>
       </div>
     </div>
     <ul class="svc">
@@ -695,7 +696,7 @@ body::after{content:"";position:fixed;inset:0;z-index:70;pointer-events:none;opa
       <p style="margin-top:8px">AI setup, websites and fractional RevOps. Tampa, FL. © 2026 Mindhelm AI.</p>
     </div>
     <nav aria-label="Footer">
-      <a href="#ai-setup">AI services</a><a href="#websites">Websites</a><a href="#revops">RevOps</a><a href="#pricing">Pricing</a><a href="/imadeit/">I Made It</a><a href="/imadeit/terms.html">Terms</a><a href="/imadeit/privacy.html">Privacy</a><a href="https://pagespeed.web.dev/analysis?url=https%3A%2F%2Fstreakbizsolutions.com%2F" target="_blank" rel="noopener">Test this site's speed</a>
+      <a href="#ai-setup">AI services</a><a href="ai-ads.html">AI video ads</a><a href="#websites">Websites</a><a href="#revops">RevOps</a><a href="#pricing">Pricing</a><a href="/imadeit/">I Made It</a><a href="/imadeit/terms.html">Terms</a><a href="/imadeit/privacy.html">Privacy</a><a href="https://pagespeed.web.dev/analysis?url=https%3A%2F%2Fstreakbizsolutions.com%2F" target="_blank" rel="noopener">Test this site's speed</a>
     </nav>
   </div>
 </footer>
@@ -1143,12 +1144,13 @@ const labs = order.map((ci, i) => { const li = document.createElement('li'); li.
 plates.reverse(); /* top plate first, to match the labels */
 let xvP = -1;
 function updateXV() {
-  const r = xv.getBoundingClientRect(), nav = parseFloat(getComputedStyle(document.documentElement).getPropertyValue('--nav')) || 68, span = r.height - (innerHeight - nav);
+  const r = xv.getBoundingClientRect();
   if (!reduce && (r.bottom < -200 || r.top > innerHeight + 200) && xvP >= 0) return;
-  const raw = reduce ? 1 : Math.min(1, Math.max(0, (nav - r.top) / Math.max(1, span)));
-  const p = raw < .12 ? 0 : raw > .78 ? 1 : sm((raw - .12) / .66);
+  /* it opens while it scrolls through the screen: no pinning, no extra scroll */
+  const raw = reduce ? 1 : Math.min(1, Math.max(0, (innerHeight * .92 - r.top) / (innerHeight * .5)));
+  const p = sm(raw);
   xvP = p;
-  const sz = plates[0].offsetWidth || 200, gap = 12 + p * sz * .36;
+  const sz = plates[0].offsetWidth || 200, gap = 10 + p * sz * .3;
   stage.style.setProperty('--rz', (-40 + p * 8) + 'deg');
   plates.forEach((pl, k) => pl.style.setProperty('--z', ((2.5 - k) * gap).toFixed(1) + 'px'));
   /* labels follow their plates, never closer than 40px apart */
@@ -1160,7 +1162,7 @@ function updateXV() {
     if (p > .05) { const x0 = pr.right - fr.left - 4;
       el('line', { x1: x0, y1: cy, x2: lx - 10, y2: y, style: `opacity:${p}` }, xlines); el('circle', { cx: x0, cy, r: 3.5, style: `opacity:${p}` }, xlines); }
   });
-  xcap.textContent = p > .92 ? 'Use one part, or the whole stack.' : 'Six parts, one system. Keep scrolling to take it apart.';
+  xcap.textContent = p > .92 ? 'Use one part, or the whole stack.' : 'Six parts, one system.';
 }
 updateXV(); addEventListener('resize', updateXV);
 
