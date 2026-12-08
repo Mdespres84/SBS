@@ -4,7 +4,7 @@
 <meta charset="UTF-8" />
 <meta name="viewport" content="width=device-width, initial-scale=1" />
 <title>Mindhelm AI — AI Setup, Websites &amp; Fractional RevOps</title>
-<meta name="claude:search" content="A one-page website for a small consulting business that sets up AI tools, builds websites and offers fractional revenue operations. Styled like a nautical chart, with a plotted course, depth soundings and a stippled compass rose, plus a split-flap headline, stacking service cards, a before-and-after slider and a pricing calculator." />
+<meta name="claude:search" content="A one-page website for a small consulting business that sets up AI tools, builds websites and offers fractional revenue operations. Styled like a nautical chart, with a plotted course, depth soundings and a stippled compass rose, drawn behind the whole page, with a ship's course that follows the visitor down the page, plus a split-flap headline, a ship's log with a before-and-after switch, a before-and-after website slider and a pricing calculator." />
 <meta name="description" content="Practical AI setup for growing businesses in Tampa Bay and beyond: AI chatbots, automated follow-ups, Google Business Profile management, tool integrations and team training. Custom websites and booking sites. Fractional RevOps when you need it." />
 <meta property="og:title" content="Mindhelm AI — AI Setup, Websites & Fractional RevOps" />
 <meta property="og:description" content="Chatbots that answer customers, follow-ups that send themselves, and tools that finally talk to each other. Tampa, FL." />
@@ -21,7 +21,8 @@
    PICTURE the hero chart: dithered coast, depth soundings, stippled compass rose, a magenta course that draws itself
    COLOUR  white chart paper, chart-water blues, buff land, NOAA magenta for the course and every action; night chart in dark
    TYPE    Archivo (wide, heavy) for headings + Public Sans for text + Plex Mono only for soundings and numbers
-   LAYOUT  laptop: chart full-bleed, copy in the open water top-left; phone: copy, then the chart in its own box */
+   LAYOUT  laptop: chart full-bleed, copy in the open water top-left; phone: copy, then the chart in its own box
+   VOYAGE  below the hero the chart runs behind the whole page; the course follows the visitor down the margins and moors at the contact berth */
 :root{color-scheme:light dark;
   --paper:light-dark(#ffffff,#070b10);
   --water:light-dark(#e6f2fa,#0c1823);
@@ -66,23 +67,26 @@ p{margin:0}
 .btn-p:hover{background:color-mix(in srgb,var(--mag) 86%,var(--ink))}
 .btn-g{background:transparent;color:var(--ink);border-color:var(--rule)}
 .btn-g:hover{border-color:var(--ink)}
-.roll{display:inline-block;overflow:hidden;height:1.15em;line-height:1.15}
-.roll>span{display:block;transition:transform .35s cubic-bezier(.7,0,.2,1)}
-.roll>span::after{content:attr(data-t);content:attr(data-t) / "";display:block}
-@media (hover:hover) and (pointer:fine){.btn:hover .roll>span,a:hover>.roll>span{transform:translateY(-50%)}}
-.mag{will-change:transform;transition:transform .45s cubic-bezier(.2,.8,.2,1)}
-
 /* nav */
 .nav{position:sticky;top:0;z-index:50;height:var(--nav);background:color-mix(in srgb,var(--paper) 88%,transparent);backdrop-filter:blur(10px);-webkit-backdrop-filter:blur(10px);border-bottom:1px solid var(--rule)}
 .nav .wrap{height:100%;display:flex;align-items:center;gap:20px}
 .logo{display:inline-flex;align-items:center;gap:9px;font:800 21px/1 var(--display);font-stretch:118%;letter-spacing:-.02em;text-decoration:none;color:var(--ink)}
 .logo svg{width:22px;height:22px;flex:none}
 .links{display:flex;gap:4px;list-style:none;padding:0;margin-block:0}
-.links a{display:inline-flex;align-items:center;min-height:44px;padding:0 13px;font-weight:600;font-size:15px;text-decoration:none;color:var(--ink2);border-radius:8px}
-.links a:hover{color:var(--ink)}
+.links a{position:relative;display:inline-flex;align-items:center;min-height:44px;padding:0 13px;font-weight:600;font-size:15px;text-decoration:none;color:var(--ink2);border-radius:8px}
+.links a:hover,.links a[aria-current]{color:var(--ink)}
+/* a dashed chart line draws under a link on hover, and stays under the section you're in */
+.links a::after{content:"";position:absolute;left:13px;right:13px;bottom:8px;height:2px;background:repeating-linear-gradient(90deg,var(--mag) 0 6px,transparent 6px 10px);transform:scaleX(0);transform-origin:left;transition:transform .3s cubic-bezier(.3,.8,.2,1)}
+.links a:hover::after,.links a[aria-current]::after{transform:scaleX(1)}
 .nav .btn{min-height:44px;padding:0 20px;font-size:15px}
 .burger{display:none;margin-left:auto;width:44px;height:44px;border:1px solid var(--rule);border-radius:10px;background:transparent;color:var(--ink);cursor:pointer;align-items:center;justify-content:center}
 @media (max-width:900px){.links{display:none}.burger{display:inline-flex}.nav .btn{display:none}}
+/* phone menu: drops down under the bar */
+.mnav{position:absolute;left:0;right:0;top:100%;display:grid;padding:6px max(5vw,16px) 20px;background:var(--paper);border-bottom:1px solid var(--rule);box-shadow:0 24px 40px -30px rgba(0,0,0,.6)}
+.mnav[hidden]{display:none}
+.mnav a:not(.btn){display:flex;align-items:center;min-height:54px;font:700 21px var(--display);font-stretch:108%;text-decoration:none;color:var(--ink);border-bottom:1px solid var(--rule)}
+.mnav .btn{margin-top:18px}
+@media (min-width:901px){.mnav{display:none!important}}
 
 /* hero */
 .hero{position:relative;overflow:hidden;border-bottom:1px solid var(--rule)}
@@ -107,45 +111,61 @@ h1{font-size:clamp(40px,5.4vw,74px);font-weight:800}
   .hero-copy::before{content:"";position:absolute;inset:-40px -80px -40px -200px;z-index:-1;background:radial-gradient(closest-side,var(--paper) 55%,color-mix(in srgb,var(--paper) 0%,transparent));pointer-events:none}
 }
 
-/* problem: scroll text reveal */
-.say{font:700 clamp(26px,3.3vw,44px)/1.22 var(--display);font-stretch:108%;letter-spacing:-.015em;max-width:24em;margin-top:22px;text-wrap:pretty}
-.say .w{transition:opacity .25s linear}
-.js .say .w{opacity:.16}
-.js .say .w.on{opacity:1}
-.say .k{color:var(--mag)}
+/* problem: a ship's log with a without / with switch */
 .lbl{font-weight:700;color:var(--mag);font-size:16px;font-family:var(--text);font-stretch:100%;letter-spacing:0}
+.log{margin-top:30px;background:var(--paper);border:1px solid var(--rule);border-radius:22px;overflow:hidden;max-width:880px}
+.log-top{display:flex;flex-wrap:wrap;align-items:center;justify-content:space-between;gap:8px 20px;padding:10px clamp(16px,3vw,28px);border-bottom:1px solid var(--rule);background:var(--water)}
+.log-top span{font:500 14px var(--mono);color:var(--ink2)}
+.sw{display:inline-flex;align-items:center;gap:12px;min-height:44px;padding:0;border:0;background:none;font:700 16px var(--text);color:var(--ink);cursor:pointer}
+.sw .tr{position:relative;flex:none;width:52px;height:30px;border-radius:999px;background:var(--ink2);transition:background .25s}
+.sw .tr::after{content:"";position:absolute;top:3px;left:3px;width:24px;height:24px;border-radius:50%;background:var(--paper);transition:transform .3s cubic-bezier(.3,.8,.2,1)}
+.sw[aria-checked=true] .tr{background:var(--mag)}
+.sw[aria-checked=true] .tr::after{transform:translateX(22px)}
+.log ol{list-style:none;margin:0;padding:0}
+.log li{display:grid;grid-template-columns:3.6em minmax(0,1fr);gap:2px 16px;padding:15px clamp(16px,3vw,28px);border-bottom:1px solid var(--rule)}
+.log li:last-child{border-bottom:0}
+.log time{font:500 15px/1.65 var(--mono);color:var(--ink2);grid-row:span 2}
+.log .ew{font-weight:600}
+.log .e{-webkit-box-decoration-break:clone;box-decoration-break:clone;background:linear-gradient(var(--mag),var(--mag)) no-repeat 0 58%/0 2px;transition:background-size .45s cubic-bezier(.3,.8,.2,1) calc(var(--n) * 60ms),color .3s calc(var(--n) * 60ms)}
+.log .o{display:grid;font-size:16px}
+.log .o>span{grid-area:1/1;transition:opacity .3s calc(var(--n) * 60ms),visibility .3s calc(var(--n) * 60ms)}
+.log .o0{color:var(--ink2)}
+.log .o1{color:var(--mag);font-weight:700;opacity:0;visibility:hidden}
+.log .o1::before{content:"✓ ";content:"✓ " / ""}
+.log.with .e{background-size:100% 2px;color:var(--ink2)}
+.log.with .o0{opacity:0;visibility:hidden}
+.log.with .o1{opacity:1;visibility:visible}
+.close{font:700 clamp(24px,2.8vw,36px)/1.2 var(--display);font-stretch:108%;letter-spacing:-.015em;margin-top:30px}
 
-/* stacking service cards */
+/* services: a chart legend; each entry lights as the ship passes it */
 .svc-head{display:grid;gap:18px;grid-template-columns:minmax(0,1fr)}
 @media (min-width:900px){.svc-head{grid-template-columns:minmax(0,1.1fr) minmax(0,1fr);align-items:end}}
-.stack{list-style:none;margin:48px 0 0;padding:0;display:grid;gap:22px}
-.card{position:sticky;top:calc(var(--nav) + 18px + var(--i) * 14px);display:grid;grid-template-columns:auto minmax(0,1fr);gap:8px 28px;align-items:start;background:var(--paper);border:1px solid var(--rule);border-radius:22px;padding:clamp(22px,3.4vw,40px);min-height:220px;box-shadow:0 -1px 0 var(--rule),0 18px 40px -30px color-mix(in srgb,var(--ink) 55%,transparent)}
-.card svg{width:clamp(56px,7vw,84px);height:auto;color:var(--ink)}
-.card h3{font-size:clamp(22px,2.4vw,30px)}
-.card p{color:var(--ink2);margin-top:10px;max-width:56ch}
-.card .tag{grid-column:2;display:flex;flex-wrap:wrap;gap:8px;margin-top:10px}
+.svc{list-style:none;margin:44px 0 0;padding:0;display:grid;gap:16px;grid-template-columns:repeat(auto-fit,minmax(min(100%,440px),1fr))}
+.svc li{display:grid;grid-template-columns:auto minmax(0,1fr);gap:6px 22px;align-items:start;background:var(--paper);border:1px solid var(--rule);border-radius:20px;padding:clamp(20px,2.6vw,30px);transition:border-color .5s}
+.svc svg{width:clamp(50px,5vw,64px);height:auto;color:var(--ink);transition:color .5s}
+.svc h3{font-size:clamp(20px,2vw,24px)}
+.svc p{color:var(--ink2);margin-top:8px}
+.svc .tag{grid-column:2;display:flex;flex-wrap:wrap;gap:8px;margin-top:8px}
+.svc li.lit{border-color:var(--mag)}
+.svc li.lit svg{color:var(--mag)}
 .chip{display:inline-flex;align-items:center;min-height:30px;padding:0 12px;border-radius:999px;background:var(--water);font-size:14px;font-weight:600;color:var(--ink)}
-@media (max-width:600px){.card{grid-template-columns:minmax(0,1fr);top:calc(var(--nav) + 10px + var(--i) * 8px)}.card .tag{grid-column:1}}
-@media (max-height:600px){.card{position:relative;top:auto}}
+@media (max-width:600px){.svc li{grid-template-columns:minmax(0,1fr)}.svc .tag{grid-column:1}}
 
-/* course / stepper scrollytelling */
-.course{display:grid;gap:40px;grid-template-columns:minmax(0,1fr)}
-@media (min-width:900px){.course{grid-template-columns:minmax(0,.9fr) minmax(0,1.1fr);gap:72px}.course-map{position:sticky;top:calc(var(--nav) + 40px);align-self:start}}
-.course-map svg{width:100%;height:auto;display:block}
-.course-map .trk{fill:none;stroke:var(--rule);stroke-width:3;stroke-dasharray:8 8}
-.course-map .run{fill:none;stroke:var(--mag);stroke-width:4;stroke-dasharray:var(--len);stroke-dashoffset:calc(var(--len) * (1 - var(--p,0)));transition:stroke-dashoffset .6s cubic-bezier(.3,0,.2,1)}
-.course-map .wp circle{fill:var(--paper);stroke:var(--ink2);stroke-width:3;transition:fill .3s,stroke .3s}
-.course-map .wp.on circle{stroke:var(--mag)}
-.course-map .wp.on circle.c{fill:var(--mag)}
-.course-map text{font:600 15px var(--text);fill:var(--ink);paint-order:stroke;stroke:var(--water);stroke-width:5px}
-.steps{list-style:none;margin:0;padding:0}
-.steps li{position:relative;padding:0 0 clamp(36px,8vh,88px) 46px;border-left:2px dashed var(--rule);margin-left:11px}
-.steps li:last-child{border-color:transparent;padding-bottom:0}
-.steps li::before{content:"";position:absolute;left:-13px;top:2px;width:24px;height:24px;border-radius:50%;background:var(--paper);border:3px solid var(--ink2);transition:background .3s,border-color .3s}
-.steps li[aria-current=step]::before,.steps li.past::before{border-color:var(--mag);background:var(--mag)}
-.steps h3{font-size:clamp(22px,2.2vw,28px)}
-.steps p{color:var(--ink2);margin-top:8px;max-width:52ch}
-.steps .when{display:block;font-weight:700;font-size:15px;color:var(--mag);margin-bottom:6px}
+/* how it works: four waypoints in a row */
+.wps{list-style:none;margin:40px 0 0;padding:clamp(22px,3vw,36px);display:grid;gap:26px;grid-template-columns:minmax(0,1fr);background:var(--paper);border:1px solid var(--rule);border-radius:22px}
+.wps li{position:relative;padding-left:62px}
+.wps li::before{content:"";position:absolute;left:21px;top:50px;bottom:-22px;border-left:2px dashed var(--rule)}
+.wps li:last-child::before{display:none}
+.wps .n{position:absolute;left:0;top:0;width:44px;height:44px;border-radius:50%;display:grid;place-items:center;background:var(--paper);border:3px solid var(--mag);font:500 17px var(--mono);color:var(--ink)}
+.wps li:first-child .n{background:var(--mag);color:var(--mag-ink)}
+.wps .when{display:block;font-weight:700;font-size:15px;color:var(--mag);margin-bottom:4px}
+.wps h3{font-size:clamp(20px,2vw,24px)}
+.wps p{color:var(--ink2);margin-top:8px}
+@media (min-width:900px){
+  .wps{grid-template-columns:repeat(4,minmax(0,1fr));gap:32px}
+  .wps li{padding:66px 0 0}
+  .wps li::before{left:52px;right:-28px;top:21px;bottom:auto;border-left:0;border-top:2px dashed var(--rule)}
+}
 
 /* before / after */
 .ba-wrap{margin-top:44px}
@@ -195,13 +215,12 @@ h1{font-size:clamp(40px,5.4vw,74px);font-weight:800}
 .examples p a{font-weight:700;color:var(--mag)}
 
 /* pricing */
-.seg{position:relative;display:inline-flex;gap:0;padding:5px;border-radius:999px;background:var(--paper);border:1px solid var(--rule);margin-top:36px;max-width:100%;overflow-x:auto}
-.seg button{position:relative;z-index:1;min-height:44px;padding:0 20px;outline-offset:-3px;border:0;background:transparent;font:700 15px/1 var(--text);color:var(--ink2);cursor:pointer;border-radius:999px;white-space:nowrap;transition:color .25s}
-.seg button[aria-selected=true]{color:var(--tile-ink)}
-.seg .ind{position:absolute;z-index:0;top:5px;bottom:5px;left:0;border-radius:999px;background:var(--tile);transition:transform .35s cubic-bezier(.3,.8,.2,1),width .35s cubic-bezier(.3,.8,.2,1)}
-.panel{margin-top:34px}
-@media (max-width:420px){.seg button{padding:0 14px}}
-.panel[hidden]{display:none}
+.jump{display:flex;flex-wrap:wrap;gap:8px;margin-top:28px}
+.jump a{display:inline-flex;align-items:center;min-height:44px;padding:0 18px;border-radius:999px;border:1px solid var(--rule);background:var(--paper);font-weight:700;font-size:15px;text-decoration:none}
+.jump a:hover{border-color:var(--mag)}
+.ph{display:flex;flex-wrap:wrap;align-items:baseline;gap:4px 14px;margin:56px 0 18px;font-size:clamp(24px,2.6vw,30px)}
+.ph small{font:500 16px var(--text);color:var(--ink2);letter-spacing:0}
+.ph:first-of-type{margin-top:40px}
 .calc{display:grid;gap:28px;grid-template-columns:minmax(0,1fr);background:var(--paper);border:1px solid var(--rule);border-radius:22px;padding:clamp(22px,3.4vw,40px)}
 @media (min-width:860px){.calc{grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:56px}}
 .calc label{display:block;font-weight:700;font-size:17px}
@@ -239,65 +258,62 @@ tr.best td{background:color-mix(in srgb,var(--mag) 7%,var(--paper))}
 .ret li::before{content:"";position:absolute;left:2px;top:.55em;width:9px;height:9px;border-radius:50%;border:2px solid var(--mag)}
 @media (max-width:600px){table{font-size:14px}th,td{padding:10px 12px}.stack-t thead{display:none}.stack-t tr{display:grid;padding-block:8px;border-bottom:1px solid var(--rule)}.stack-t tr:last-child{border-bottom:0}.stack-t td{display:flex;justify-content:space-between;gap:12px;border:0;padding:4px 14px;text-align:right}.stack-t td::before{content:attr(data-l);color:var(--ink2);font:600 13px var(--text);text-align:left}}
 
-/* faq accordion */
-.faq{margin-top:40px;border-top:1px solid var(--rule)}
-.faq details{border-bottom:1px solid var(--rule)}
-.faq summary{display:flex;justify-content:space-between;align-items:center;gap:16px;min-height:64px;padding:14px 0;font:700 19px/1.3 var(--text);cursor:pointer;list-style:none}
-.faq summary::-webkit-details-marker{display:none}
-.faq summary::after{content:"";flex:none;width:12px;height:12px;border-right:3px solid var(--mag);border-bottom:3px solid var(--mag);transform:rotate(45deg) translate(-3px,-3px);transition:transform .3s}
-.faq details[open] summary::after{transform:rotate(225deg) translate(-3px,-3px)}
-.faq details p{color:var(--ink2);padding:0 0 22px;max-width:68ch}
-@supports (interpolate-size:allow-keywords){:root{interpolate-size:allow-keywords}.faq details::details-content{block-size:0;overflow:hidden;transition:block-size .3s,content-visibility .3s allow-discrete}.faq details[open]::details-content{block-size:auto}}
+/* questions: all open, in a grid */
+.qa{display:grid;gap:16px;grid-template-columns:repeat(auto-fit,minmax(min(100%,380px),1fr));margin-top:40px}
+.qa>div{background:var(--paper);border:1px solid var(--rule);border-radius:18px;padding:22px 24px}
+.qa h3{font:700 18px/1.35 var(--text);letter-spacing:0}
+.qa p{color:var(--ink2);margin-top:8px}
 
-/* main sheet + reveal footer (curved bottom edge lifts away) */
-main{position:relative;z-index:1;overflow:clip;background:var(--paper);border-radius:0 0 clamp(28px,5vw,64px) clamp(28px,5vw,64px);box-shadow:0 30px 60px -40px rgba(0,0,0,.6)}
-footer{position:relative;z-index:0;background:var(--night);color:var(--night-ink);padding:clamp(72px,10vw,140px) 0 calc(36px + env(safe-area-inset-bottom,0px))}
-footer.reveal{position:sticky;bottom:0}
-footer h2{font-size:clamp(40px,6.4vw,92px);max-width:12em}
-footer .lede{color:var(--night-2);max-width:56ch}
-footer .btn-g{color:var(--night-ink);border-color:#2b3a48}
-footer .btn-g:hover{border-color:var(--night-ink)}
-footer .btn-p{background:var(--night-mag);border-color:var(--night-mag);color:#1a0410}
-footer :focus-visible{outline-color:var(--night-mag)}
+/* the voyage: the chart behind every section after the hero, and the course over it */
+main{position:relative;overflow:clip}
+.voyage{position:relative;isolation:isolate}
+.voyage>section{position:relative;z-index:1}
+#sea{position:absolute;left:0;top:0;width:100%;height:100%;z-index:-3;image-rendering:pixelated}
+#route{position:absolute;left:0;top:0;z-index:-1;overflow:visible;pointer-events:none}
+.r-plan{fill:none;stroke:var(--ink2);stroke-width:2;stroke-dasharray:2 8;stroke-linecap:round;opacity:.75}
+.r-made{fill:none;stroke:var(--mag);stroke-width:3.5;stroke-linecap:round;stroke-linejoin:round}
+.buoy circle{fill:var(--paper);stroke:var(--ink2);stroke-width:2.5;transition:fill .3s,stroke .3s}
+.buoy.on circle{fill:var(--mag);stroke:var(--mag)}
+.buoy text,.snd{font:500 11px var(--mono);fill:var(--ink2)}
+.snd{opacity:.8}
+.anchor path,.anchor circle{fill:none;stroke:var(--ink);stroke-width:2.2;stroke-linecap:round}
+.r-lab{font:600 14px var(--text);fill:var(--ink);paint-order:stroke;stroke:var(--paper);stroke-width:5px;stroke-linejoin:round}
+#vessel path{fill:var(--mag);stroke:var(--paper);stroke-width:2}
+/* neatline: the alternating latitude scale down both edges of a printed chart */
+.voyage::before,.voyage::after{content:"";position:absolute;top:0;bottom:0;z-index:-2;width:6px;border:1px solid var(--ink);background:repeating-linear-gradient(to bottom,var(--ink) 0 64px,var(--paper) 64px 128px);display:none}
+.voyage::before{left:8px}.voyage::after{right:8px}
+@media (min-width:1280px){.voyage::before,.voyage::after{display:block}}
+@media (max-width:899px){.voyage .wrap{padding-left:44px}#sea{opacity:.7}}
+
+/* contact: the berth where the course ends */
+.berth{position:relative;background:var(--night);color:var(--night-ink);border-radius:clamp(22px,3vw,32px);padding:clamp(28px,6vw,80px) clamp(22px,5vw,72px)}
+.berth h2{font-size:clamp(38px,5.6vw,80px);max-width:12em}
+.berth .lede{color:var(--night-2);max-width:56ch}
+.berth .btn-g{color:var(--night-ink);border-color:#2b3a48}
+.berth .btn-g:hover{border-color:var(--night-ink)}
+.berth .btn-p{background:var(--night-mag);border-color:var(--night-mag);color:#1a0410}
+.berth :focus-visible{outline-color:var(--night-mag)}
 .direct{margin-top:22px;font-size:16px;color:var(--night-2);display:flex;flex-wrap:wrap;gap:8px 16px;align-items:center}
 .direct a{color:var(--night-ink);font-weight:600}
 .copy{min-height:44px;padding:0 16px;border-radius:999px;border:1px solid #2b3a48;background:transparent;color:var(--night-ink);font:600 15px var(--text);cursor:pointer}
-.foot{display:flex;flex-wrap:wrap;justify-content:space-between;gap:24px;margin-top:clamp(56px,8vw,110px);padding-top:28px;border-top:1px solid #1f2b37;font-size:15px;color:var(--night-2)}
-.foot nav{display:flex;flex-wrap:wrap;gap:4px 18px;max-width:640px}
+footer{background:var(--night);color:var(--night-2);padding:28px 0 calc(28px + env(safe-area-inset-bottom,0px))}
+footer :focus-visible{outline-color:var(--night-mag)}
+.foot{display:flex;flex-wrap:wrap;justify-content:space-between;align-items:center;gap:16px 24px;font-size:15px}
+.foot nav{display:flex;flex-wrap:wrap;gap:0 18px;max-width:640px}
 .foot a{color:var(--night-2);text-decoration:none;display:inline-flex;align-items:center;min-height:44px}
 .foot a:hover{color:var(--night-ink)}
 .foot .logo{color:var(--night-ink)}
 
-/* dialogs: drawer, modal / bottom sheet, toast */
-dialog{border:0;padding:0;color:var(--ink);background:var(--paper)}
-dialog::backdrop{background:rgba(7,11,16,.55)}
-.sheet{width:min(520px,calc(100vw - 32px));border-radius:24px;padding:28px}
-.sheet h2{font-size:30px;padding-right:48px}
-.sheet .opts{display:grid;gap:10px;margin-top:20px}
-.sheet .opts .btn{width:100%;min-height:64px;flex-direction:column;align-items:flex-start;justify-content:center;gap:4px;border-radius:16px;text-align:left}
-.sheet .opts small{display:block;font-weight:500;font-size:14px;opacity:.85}
-.x{position:absolute;top:14px;right:14px;width:44px;height:44px;border-radius:50%;border:1px solid var(--rule);background:var(--paper);color:var(--ink);font:400 26px/1 var(--text);cursor:pointer}
-@media (max-width:600px){.sheet{margin:auto 0 0;width:100%;max-width:100%;border-radius:24px 24px 0 0;padding:22px 16px calc(22px + env(safe-area-inset-bottom,0px))}.sheet[open]{animation:up .32s cubic-bezier(.2,.8,.2,1)}.sheet::before{content:"";display:block;width:44px;height:5px;border-radius:5px;background:var(--rule);margin:0 auto 14px}}
-@keyframes up{from{transform:translateY(100%)}}
-.drawer{margin:0 0 0 auto;height:100%;max-height:100%;width:min(360px,88vw);padding:76px 22px 22px}
-.drawer[open]{animation:inR .3s cubic-bezier(.2,.8,.2,1)}
-@keyframes inR{from{transform:translateX(100%)}}
-.drawer nav a{display:flex;align-items:center;min-height:56px;font:700 22px var(--display);text-decoration:none;border-bottom:1px solid var(--rule)}
-.drawer .btn{margin-top:22px;width:100%;font-size:17px}
-.toast{position:fixed;left:50%;bottom:calc(92px + env(safe-area-inset-bottom,0px));z-index:200;transform:translate(-50%,20px);opacity:0;pointer-events:none;background:var(--tile);color:var(--tile-ink);padding:12px 18px;border-radius:14px;font-weight:600;font-size:15px;max-width:calc(100vw - 32px);transition:opacity .25s,transform .25s;display:flex;gap:12px;align-items:center;flex-wrap:wrap}
-.toast.show{opacity:1;transform:translate(-50%,0);pointer-events:auto}
-.toast button{background:var(--mag);color:var(--mag-ink);border:0;border-radius:999px;min-height:40px;padding:0 14px;font:700 14px var(--text);cursor:pointer}
-@media (min-width:761px){.toast{bottom:28px}}
+/* phone book bar */
 .bar{position:fixed;left:0;right:0;bottom:0;z-index:40;display:none;gap:10px;padding:10px 16px calc(10px + env(safe-area-inset-bottom,0px));background:color-mix(in srgb,var(--paper) 92%,transparent);backdrop-filter:blur(10px);-webkit-backdrop-filter:blur(10px);border-top:1px solid var(--rule);transform:translateY(110%);transition:transform .3s;visibility:hidden}
 .bar.show{transform:none;visibility:visible}
 .bar .btn{flex:1;min-height:50px}
 .bar .btn-g{flex:0 0 auto;padding:0 22px}
-@media (max-width:760px){html{scroll-padding-bottom:84px}.bar{display:flex}footer{padding-bottom:calc(100px + env(safe-area-inset-bottom,0px))}}
+@media (max-width:760px){html{scroll-padding-bottom:84px}.bar{display:flex}footer{padding-bottom:calc(96px + env(safe-area-inset-bottom,0px))}}
 
 @media (prefers-reduced-motion:reduce){
   html{scroll-behavior:auto}
   *,*::before,*::after{animation:none!important;transition:none!important}
-  .js .say .w{opacity:1}
 }
 </style>
 </head>
@@ -308,15 +324,19 @@ dialog::backdrop{background:rgba(7,11,16,.55)}
   <div class="wrap">
     <a href="/" class="logo" aria-label="Mindhelm AI home"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="8.5" fill="none" stroke="currentColor" stroke-width="2.4"/><circle cx="12" cy="12" r="3.2" fill="var(--mag)"/></svg>Mindhelm</a>
     <nav aria-label="Main" style="margin-left:auto"><ul class="links">
-      <li><a href="#ai-setup"><span class="roll"><span data-t="AI services">AI services</span></span></a></li>
-      <li><a href="#websites"><span class="roll"><span data-t="Websites">Websites</span></span></a></li>
-      <li><a href="#revops"><span class="roll"><span data-t="RevOps">RevOps</span></span></a></li>
-      <li><a href="#pricing"><span class="roll"><span data-t="Pricing">Pricing</span></span></a></li>
-      <li><a href="/imadeit/"><span class="roll"><span data-t="I Made It">I Made It</span></span></a></li>
+      <li><a href="#ai-setup">AI services</a></li>
+      <li><a href="#websites">Websites</a></li>
+      <li><a href="#revops">RevOps</a></li>
+      <li><a href="#pricing">Pricing</a></li>
+      <li><a href="/imadeit/">I Made It</a></li>
     </ul></nav>
-    <a href="#contact" class="btn btn-p" data-book><span class="roll"><span data-t="Book a call">Book a call</span></span></a>
-    <button class="burger" type="button" aria-label="Open menu" aria-haspopup="dialog" data-open="menu"><svg width="22" height="22" viewBox="0 0 22 22" aria-hidden="true"><path d="M3 6h16M3 11h16M3 16h16" stroke="currentColor" stroke-width="2.2" stroke-linecap="round"/></svg></button>
+    <a href="#contact" class="btn btn-p">Book a call</a>
+    <button class="burger" type="button" aria-label="Open menu" aria-expanded="false" aria-controls="mnav"><svg width="22" height="22" viewBox="0 0 22 22" aria-hidden="true"><path d="M3 6h16M3 11h16M3 16h16" stroke="currentColor" stroke-width="2.2" stroke-linecap="round"/></svg></button>
   </div>
+  <nav class="mnav" id="mnav" aria-label="Menu" hidden>
+    <a href="#ai-setup">AI services</a><a href="#websites">Websites</a><a href="#revops">RevOps</a><a href="#pricing">Pricing</a><a href="/imadeit/">I Made It</a>
+    <a href="#contact" class="btn btn-p">Book a free call</a>
+  </nav>
 </header>
 
 <main id="top" tabindex="-1">
@@ -328,7 +348,7 @@ dialog::backdrop{background:rgba(7,11,16,.55)}
       <div class="flap" id="flap" aria-hidden="true"></div>
       <p class="lede">Chatbots that answer customers, follow-ups that send themselves, and tools that finally talk to each other. We set up practical AI around how you already work, then train your team to use it.</p>
       <div class="cta-row">
-        <a href="#contact" class="btn btn-p mag" data-book><span class="roll"><span data-t="Book a free AI setup call">Book a free AI setup call</span></span></a>
+        <a href="#contact" class="btn btn-p">Book a free AI setup call</a>
         <a href="#ai-setup" class="btn btn-g">See what we set up</a>
       </div>
       <ul class="facts">
@@ -341,82 +361,93 @@ dialog::backdrop{background:rgba(7,11,16,.55)}
   <div class="hero-art" aria-hidden="true"><canvas id="chart"></canvas></div>
 </section>
 
-<!-- PROBLEM: scroll text reveal -->
+<div class="voyage" id="voyage">
+<canvas id="sea" aria-hidden="true"></canvas>
+<svg id="route" aria-hidden="true" focusable="false"></svg>
+
+<!-- PROBLEM: a ship's log, without and with -->
 <section class="band" aria-labelledby="p-h">
   <div class="wrap">
     <h2 id="p-h" class="lbl">Sound familiar?</h2>
-    <p class="say" data-say>A customer asks a question at 9 p.m. and hears back the next afternoon, if at all. Quotes go unchased. Review requests never go out. Your team types the same details into the CRM, the inbox and a spreadsheet, answers the same questions about hours and pricing all day, and nobody has had a spare hour to work out which AI tools would fix any of it. <span class="k">That's the work we take off your plate.</span></p>
+    <p class="lede" style="color:var(--ink)">A usual day at a busy small business. Flip the switch to see the same day with the busywork handled.</p>
+    <div class="log" id="log">
+      <div class="log-top">
+        <span>Ship's log · a usual Tuesday</span>
+        <button class="sw" type="button" role="switch" aria-checked="false" id="sw"><span class="tr" aria-hidden="true"></span>With Mindhelm</button>
+      </div>
+      <ol>
+        <li style="--n:0"><time>21:04</time><p class="ew"><span class="e">A customer asks about pricing on your website.</span></p><p class="o"><span class="o0">They hear back the next afternoon, if at all.</span><span class="o1">The chatbot answers and takes their details.</span></p></li>
+        <li style="--n:1"><time>09:10</time><p class="ew"><span class="e">Last week's quote still has no reply.</span></p><p class="o"><span class="o0">Nobody has chased it.</span><span class="o1">A follow-up went out on schedule.</span></p></li>
+        <li style="--n:2"><time>11:30</time><p class="ew"><span class="e">A job wraps up with a happy customer.</span></p><p class="o"><span class="o0">Nobody asks for a review.</span><span class="o1">A review request goes out on its own.</span></p></li>
+        <li style="--n:3"><time>13:45</time><p class="ew"><span class="e">The same customer details go into the CRM, the inbox and a spreadsheet.</span></p><p class="o"><span class="o0">Typed three times, by hand.</span><span class="o1">The form sends them to your CRM by itself.</span></p></li>
+        <li style="--n:4"><time>15:20</time><p class="ew"><span class="e">The fourth call today asking about your hours.</span></p><p class="o"><span class="o0">Someone stops what they're doing to answer.</span><span class="o1">Your hours are right on Google, and the chatbot answers too.</span></p></li>
+        <li style="--n:5"><time>17:00</time><p class="ew"><span class="e">Which AI tools would fix any of this?</span></p><p class="o"><span class="o0">Nobody has had a spare hour to find out.</span><span class="o1">Set up, connected, and your team trained to use it.</span></p></li>
+      </ol>
+    </div>
+    <p class="close">That's the work we take off your plate.</p>
   </div>
 </section>
 
-<!-- AI SERVICES: stacking cards -->
-<section class="band water" id="ai-setup" aria-labelledby="ai-h">
+<!-- AI SERVICES: a chart legend that lights as the ship passes -->
+<section class="band" id="ai-setup" aria-labelledby="ai-h">
   <div class="wrap">
     <div class="svc-head">
       <h2 id="ai-h">Practical AI for your business</h2>
       <p class="lede">We set up AI tools that fit how you already work, connect them to the software you use, and train your team. Remote by default, with on-site help for Tampa Bay businesses. You get working systems, not a slide deck.</p>
     </div>
-    <ol class="stack">
-      <li class="card" style="--i:0">
+    <ul class="svc">
+      <li>
         <svg viewBox="0 0 80 80" aria-hidden="true"><path d="M32 70h16l-3-40h-10z" fill="none" stroke="currentColor" stroke-width="3" stroke-linejoin="round"/><rect x="33" y="20" width="14" height="10" rx="2" fill="none" stroke="currentColor" stroke-width="3"/><path d="M40 12v8" stroke="currentColor" stroke-width="3"/><path d="M50 25l18-8M50 25l18 8M30 25l-18-8M30 25l-18 8" stroke="var(--mag)" stroke-width="3" stroke-linecap="round"/><path d="M24 70h32" stroke="currentColor" stroke-width="3" stroke-linecap="round"/></svg>
         <div><h3>AI chatbots</h3><p>Answer customer questions on your website around the clock, capture leads, and hand off to your team when a person is needed.</p></div>
         <div class="tag"><span class="chip">Answers at 9 p.m.</span><span class="chip">Captures the lead</span><span class="chip">Hands off to a person</span></div>
       </li>
-      <li class="card" style="--i:1">
+      <li>
         <svg viewBox="0 0 80 80" aria-hidden="true"><path d="M40 14l14 40H26z" fill="none" stroke="currentColor" stroke-width="3" stroke-linejoin="round"/><path d="M20 62q20 10 40 0" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round"/><circle cx="40" cy="40" r="5" fill="var(--mag)"/><path d="M60 24q6 6 0 12M66 20q10 10 0 20" fill="none" stroke="var(--mag)" stroke-width="3" stroke-linecap="round"/></svg>
         <div><h3>Automated follow-ups</h3><p>Quote follow-ups, appointment reminders, and review requests that go out on time without anyone remembering to send them.</p></div>
         <div class="tag"><span class="chip">Quotes</span><span class="chip">Reminders</span><span class="chip">Review requests</span></div>
       </li>
-      <li class="card" style="--i:2">
+      <li>
         <svg viewBox="0 0 80 80" aria-hidden="true"><path d="M26 70V12" stroke="currentColor" stroke-width="3" stroke-linecap="round"/><path d="M26 14h34l-8 12 8 12H26" fill="none" stroke="currentColor" stroke-width="3" stroke-linejoin="round"/><path d="M38 26l3 6 6 1-4.5 4 1 6-5.5-3-5.5 3 1-6-4.5-4 6-1z" fill="var(--mag)"/><path d="M16 70h22" stroke="currentColor" stroke-width="3" stroke-linecap="round"/></svg>
         <div><h3>Google Business Profile management</h3><p>Review responses, regular posts, accurate hours and services, and a monthly report on how customers find you.</p></div>
         <div class="tag"><span class="chip">Reviews answered</span><span class="chip">Regular posts</span><span class="chip">Monthly report</span></div>
       </li>
-      <li class="card" style="--i:3">
+      <li>
         <svg viewBox="0 0 80 80" aria-hidden="true"><circle cx="40" cy="40" r="26" fill="none" stroke="currentColor" stroke-width="3"/><path d="M40 18l6 22-6 22-6-22z" fill="none" stroke="currentColor" stroke-width="3" stroke-linejoin="round"/><path d="M40 18l6 22H34z" fill="var(--mag)"/><path d="M40 8v6M40 66v6M8 40h6M66 40h6" stroke="currentColor" stroke-width="3" stroke-linecap="round"/></svg>
         <div><h3>AI training for your team</h3><p>Hands-on sessions so your people use AI for email, writing, and research safely and well.</p></div>
         <div class="tag"><span class="chip">Hands-on</span><span class="chip">Email and writing</span><span class="chip">Safe use</span></div>
       </li>
-      <li class="card" style="--i:4">
+      <li>
         <svg viewBox="0 0 80 80" aria-hidden="true"><circle cx="16" cy="40" r="7" fill="none" stroke="currentColor" stroke-width="3"/><circle cx="64" cy="20" r="7" fill="none" stroke="currentColor" stroke-width="3"/><circle cx="64" cy="60" r="7" fill="none" stroke="currentColor" stroke-width="3"/><path d="M23 40c18 0 16-20 34-20M23 40c18 0 16 20 34 20" fill="none" stroke="var(--mag)" stroke-width="3" stroke-dasharray="5 5"/></svg>
         <div><h3>Connect your tools</h3><p>Link AI to your CRM, inbox, calendar, and forms so information moves on its own instead of by copy and paste.</p></div>
         <div class="tag"><span class="chip">CRM</span><span class="chip">Inbox</span><span class="chip">Calendar</span><span class="chip">Forms</span></div>
       </li>
-      <li class="card" style="--i:5">
+      <li>
         <svg viewBox="0 0 80 80" aria-hidden="true"><circle cx="40" cy="16" r="6" fill="none" stroke="currentColor" stroke-width="3"/><path d="M40 22v44M28 32h24" stroke="currentColor" stroke-width="3" stroke-linecap="round"/><path d="M16 46q2 20 24 20t24-20" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round"/><path d="M12 50l4-6 6 4M68 50l-4-6-6 4" fill="none" stroke="var(--mag)" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/></svg>
         <div><h3>Support after launch</h3><p>We monitor, fix, and improve what we set up so it keeps working as your business changes.</p></div>
         <div class="tag"><span class="chip">Monitoring</span><span class="chip">Fixes</span><span class="chip">Improvements</span></div>
       </li>
-    </ol>
+    </ul>
   </div>
 </section>
 
-<!-- HOW IT WORKS: pinned course map + stepper -->
+<!-- HOW IT WORKS: four waypoints -->
 <section class="band" aria-labelledby="how-h">
-  <div class="wrap course">
-    <div class="course-map">
+  <div class="wrap">
+    <div class="svc-head">
       <h2 id="how-h">From the first call to running on its own</h2>
       <p class="lede">Every engagement starts with a conversation. We shape the work around where your hours go, one piece at a time or as a package.</p>
-      <svg viewBox="0 0 520 300" aria-hidden="true" style="margin-top:28px;background:var(--water);border-radius:20px">
-        <path class="trk" d="M40 250 C120 250 130 170 200 160 S300 190 340 120 S430 60 480 50"/>
-        <path class="run" id="run" d="M40 250 C120 250 130 170 200 160 S300 190 340 120 S430 60 480 50"/>
-        <g class="wp"><circle r="13" cx="40" cy="250"/><circle class="c" r="5" cx="40" cy="250"/><text x="40" y="284" text-anchor="middle">Call</text></g>
-        <g class="wp"><circle r="13" cx="200" cy="160"/><circle class="c" r="5" cx="200" cy="160"/><text x="200" y="135" text-anchor="middle">Plan</text></g>
-        <g class="wp"><circle r="13" cx="340" cy="120"/><circle class="c" r="5" cx="340" cy="120"/><text x="340" y="160" text-anchor="middle">Build</text></g>
-        <g class="wp"><circle r="13" cx="480" cy="50"/><circle class="c" r="5" cx="480" cy="50"/><text x="468" y="90" text-anchor="end">Train and support</text></g>
-      </svg>
     </div>
-    <ol class="steps" id="steps">
-      <li><span class="when">Free</span><h3>Talk it through</h3><p>A call about where the hours go: the questions your team answers all day, the follow-ups that slip, the tools that don't talk to each other.</p></li>
-      <li><span class="when">Before any work starts</span><h3>Agree on the plan</h3><p>We scope the work together and settle the price before anything starts. No long-term contract.</p></li>
-      <li><span class="when">Around your tools</span><h3>Build and connect</h3><p>We set up the AI around how you already work and connect it to the software you use. Remote by default, on-site across Tampa Bay.</p></li>
-      <li><span class="when">And after</span><h3>Train and support</h3><p>Hands-on training so your team uses it well, then we monitor, fix and improve it as your business changes.</p></li>
+    <ol class="wps">
+      <li><span class="n" aria-hidden="true">1</span><span class="when">Free</span><h3>Talk it through</h3><p>A call about where the hours go: the questions your team answers all day, the follow-ups that slip, the tools that don't talk to each other.</p></li>
+      <li><span class="n" aria-hidden="true">2</span><span class="when">Before any work starts</span><h3>Agree on the plan</h3><p>We scope the work together and settle the price before anything starts. No long-term contract.</p></li>
+      <li><span class="n" aria-hidden="true">3</span><span class="when">Around your tools</span><h3>Build and connect</h3><p>We set up the AI around how you already work and connect it to the software you use. Remote by default, on-site across Tampa Bay.</p></li>
+      <li><span class="n" aria-hidden="true">4</span><span class="when">And after</span><h3>Train and support</h3><p>Hands-on training so your team uses it well, then we monitor, fix and improve it as your business changes.</p></li>
     </ol>
   </div>
 </section>
 
 <!-- WEBSITES: before/after -->
-<section class="band water" id="websites" aria-labelledby="web-h">
+<section class="band" id="websites" aria-labelledby="web-h">
   <div class="wrap">
     <div class="svc-head">
       <h2 id="web-h">Websites that turn visitors into bookings</h2>
@@ -462,7 +493,7 @@ dialog::backdrop{background:rgba(7,11,16,.55)}
       <a class="ex" href="https://tampa-dads-meetup.tampadads.workers.dev/" target="_blank" rel="noopener">Tampa Dads Meetups <span>Meetup listings for local dads</span></a>
       <a class="ex" href="https://yakinventures.com" target="_blank" rel="noopener">Yakinventures <span>Kayak and paddleboard rentals</span></a>
       <a class="ex" href="https://streakbizsolutions.com/">Mindhelm AI <span>This site</span></a>
-      <a href="#contact" class="btn btn-p" data-book data-subject="Website for my business">Talk about a website</a>
+      <a href="#contact" class="btn btn-p">Talk about a website</a>
       <p>Need a personal website for your career instead? <a href="/imadeit/">See I Made It</a>.</p>
     </div>
   </div>
@@ -487,20 +518,16 @@ dialog::backdrop{background:rgba(7,11,16,.55)}
 </section>
 
 <!-- PRICING -->
-<section class="band water" id="pricing" aria-labelledby="pr-h">
+<section class="band" id="pricing" aria-labelledby="pr-h">
   <div class="wrap">
     <div class="svc-head">
       <h2 id="pr-h">RevOps pricing, up front</h2>
       <p class="lede">AI setup and websites are scoped on a call. For RevOps work, use these as a starting point: every engagement is a conversation first, and the final scope and price are set together.</p>
     </div>
-    <div class="seg" role="tablist" aria-label="Pricing models" id="seg">
-      <span class="ind" aria-hidden="true"></span>
-      <button type="button" role="tab" id="t-hourly" aria-controls="p-hourly" aria-selected="true">Hourly</button>
-      <button type="button" role="tab" id="t-project" aria-controls="p-project" aria-selected="false" tabindex="-1">Project</button>
-      <button type="button" role="tab" id="t-monthly" aria-controls="p-monthly" aria-selected="false" tabindex="-1">Monthly retainer</button>
-    </div>
+    <nav class="jump" aria-label="Pricing models"><a href="#pr-hourly">Hourly</a><a href="#pr-project">Projects</a><a href="#pr-monthly">Monthly retainers</a></nav>
 
-    <div class="panel" role="tabpanel" id="p-hourly" aria-labelledby="t-hourly">
+    <h3 class="ph" id="pr-hourly">Hourly <small>Estimate a month of work</small></h3>
+    <div>
       <div class="calc">
         <div>
           <label for="hrs">Hours you expect each month</label>
@@ -518,13 +545,14 @@ dialog::backdrop{background:rgba(7,11,16,.55)}
             <span class="big" id="o-total">$1,980</span>
             <span class="sub" style="font-weight:500;color:var(--ink2)">a month for <span id="o-hrs">12</span> hours, as an estimate</span>
           </div>
-          <a href="#contact" class="btn btn-p mag" data-book data-subject="RevOps question" style="align-self:flex-start;margin-top:16px"><span class="roll"><span data-t="Talk through the scope">Talk through the scope</span></span></a>
+          <a href="#contact" class="btn btn-p" style="align-self:flex-start;margin-top:16px">Talk through the scope</a>
         </div>
       </div>
       <p class="note">Minimum billing: 2 hours per engagement. Invoiced every two weeks. No travel time billed for remote work.</p>
     </div>
 
-    <div class="panel" role="tabpanel" id="p-project" aria-labelledby="t-project" tabindex="0" hidden>
+    <h3 class="ph" id="pr-project">Projects <small>Fixed price, one deliverable at a time</small></h3>
+    <div>
       <div class="tbl">
         <table class="stack-t">
           <thead><tr><th>Deliverable</th><th class="n">Entry price</th><th class="n">Standard price</th><th class="n">Timeline</th></tr></thead>
@@ -541,7 +569,8 @@ dialog::backdrop{background:rgba(7,11,16,.55)}
       <p class="note">Entry price for early-stage companies or limited budgets. Standard price for full-scope delivery. 50% deposit required to start. Balance due on delivery.</p>
     </div>
 
-    <div class="panel" role="tabpanel" id="p-monthly" aria-labelledby="t-monthly" tabindex="0" hidden>
+    <h3 class="ph" id="pr-monthly">Monthly retainers <small>Month-to-month</small></h3>
+    <div>
       <div class="ret">
         <div><h3>Essentials</h3><div class="price">$1,500</div><div class="per">per month, about 10 hours</div>
           <ul><li>Monthly reporting review</li><li>CRM governance and hygiene</li><li>1 dashboard refresh per month</li><li>Email support</li></ul></div>
@@ -555,75 +584,58 @@ dialog::backdrop{background:rgba(7,11,16,.55)}
   </div>
 </section>
 
-<!-- FAQ -->
+
+<!-- FAQ: open questions -->
 <section class="band" aria-labelledby="faq-h">
   <div class="wrap">
     <h2 id="faq-h">Questions people ask first</h2>
-    <div class="faq">
-      <details><summary>Do I have to sign a long-term contract?</summary><p>No. Retainers are month-to-month, and projects are scoped one piece at a time or as a package. You can start small and add more when the first piece is working.</p></details>
-      <details><summary>What does AI setup or a website cost?</summary><p>Both are scoped on a free call, because the price depends on what you need connected and built. You'll know the scope and the price before any work starts. RevOps pricing is listed above as a starting point.</p></details>
-      <details><summary>Do you work on-site or remotely?</summary><p>Remote by default. On-site help is available for businesses across Tampa Bay.</p></details>
-      <details><summary>Which CRM and tools do you work with?</summary><p>Whatever you already run. We set up AI around your current CRM, inbox, calendar and forms instead of asking you to switch.</p></details>
-      <details><summary>Do I own my website?</summary><p>Yes. Your site runs on low-cost hosting under your own domain, and you own the files and the address, with no lock-in.</p></details>
-      <details><summary>How do payment and billing work?</summary><p>Project work takes a 50% deposit to start, with the balance due on delivery. Hourly work is invoiced every two weeks, with a 2-hour minimum per engagement.</p></details>
+    <div class="qa">
+      <div><h3>Do I have to sign a long-term contract?</h3><p>No. Retainers are month-to-month, and projects are scoped one piece at a time or as a package. You can start small and add more when the first piece is working.</p></div>
+      <div><h3>What does AI setup or a website cost?</h3><p>Both are scoped on a free call, because the price depends on what you need connected and built. You'll know the scope and the price before any work starts. RevOps pricing is listed above as a starting point.</p></div>
+      <div><h3>Do you work on-site or remotely?</h3><p>Remote by default. On-site help is available for businesses across Tampa Bay.</p></div>
+      <div><h3>Which CRM and tools do you work with?</h3><p>Whatever you already run. We set up AI around your current CRM, inbox, calendar and forms instead of asking you to switch.</p></div>
+      <div><h3>Do I own my website?</h3><p>Yes. Your site runs on low-cost hosting under your own domain, and you own the files and the address, with no lock-in.</p></div>
+      <div><h3>How do payment and billing work?</h3><p>Project work takes a 50% deposit to start, with the balance due on delivery. Hourly work is invoiced every two weeks, with a 2-hour minimum per engagement.</p></div>
     </div>
   </div>
 </section>
+
+<!-- CONTACT: the berth where the course ends -->
+<section class="band" id="contact" aria-labelledby="c-h">
+  <div class="wrap">
+    <div class="berth">
+      <h2 id="c-h">Let's put AI to work for you</h2>
+      <p class="lede">Tell us where the hours are going and we'll shape the work around it, one piece at a time or as a package. No long-term commitment required.</p>
+      <div class="cta-row">
+        <a href="mailto:hello@streakbizsolutions.com?subject=AI%20setup%20for%20my%20business" class="btn btn-p">Book an AI setup call</a>
+        <a href="mailto:hello@streakbizsolutions.com?subject=RevOps%20question" class="btn btn-g">Ask about RevOps</a>
+        <a href="tel:+18135863236" class="btn btn-g">Call (813) 586-3236</a>
+        <a href="sms:+18135863236" class="btn btn-g">Text us</a>
+      </div>
+      <p class="direct">Or email <a href="mailto:hello@streakbizsolutions.com" id="addr">hello@streakbizsolutions.com</a> <button type="button" class="copy" data-copy="hello@streakbizsolutions.com">Copy address</button><span class="sr" role="status" id="copied"></span></p>
+    </div>
+  </div>
+</section>
+</div>
 </main>
 
-<!-- CONTACT: reveal footer -->
-<footer id="contact" aria-labelledby="c-h">
-  <div class="wrap">
-    <h2 id="c-h">Let's put AI to work for you</h2>
-    <p class="lede">Tell us where the hours are going and we'll shape the work around it, one piece at a time or as a package. No long-term commitment required.</p>
-    <div class="cta-row">
-      <a href="mailto:hello@streakbizsolutions.com?subject=AI%20setup%20for%20my%20business" class="btn btn-p mag"><span class="roll"><span data-t="Book an AI setup call">Book an AI setup call</span></span></a>
-      <a href="mailto:hello@streakbizsolutions.com?subject=RevOps%20question" class="btn btn-g">Ask about RevOps</a>
-      <a href="tel:+18135863236" class="btn btn-g">Call (813) 586-3236</a>
-      <a href="sms:+18135863236" class="btn btn-g">Text us</a>
+<footer>
+  <div class="wrap foot">
+    <div>
+      <a href="/" class="logo"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="8.5" fill="none" stroke="currentColor" stroke-width="2.4"/><circle cx="12" cy="12" r="3.2" fill="var(--night-mag)"/></svg>Mindhelm</a>
+      <p style="margin-top:8px">AI setup, websites and fractional RevOps. Tampa, FL. © 2026 Mindhelm AI.</p>
     </div>
-    <p class="direct">Or email <a href="mailto:hello@streakbizsolutions.com">hello@streakbizsolutions.com</a> <button type="button" class="copy" data-copy="hello@streakbizsolutions.com">Copy address</button></p>
-    <div class="foot">
-      <div>
-        <a href="/" class="logo"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="8.5" fill="none" stroke="currentColor" stroke-width="2.4"/><circle cx="12" cy="12" r="3.2" fill="var(--night-mag)"/></svg>Mindhelm</a>
-        <p style="margin-top:10px">AI setup, websites and fractional RevOps. Tampa, FL.<br/>© 2026 Mindhelm AI. All rights reserved.</p>
-      </div>
-      <nav aria-label="Footer">
-        <a href="#ai-setup">AI services</a><a href="#websites">Websites</a><a href="#revops">RevOps</a><a href="#pricing">Pricing</a><a href="/imadeit/">I Made It</a><a href="/imadeit/terms.html">Terms</a><a href="/imadeit/privacy.html">Privacy</a><a href="https://pagespeed.web.dev/analysis?url=https%3A%2F%2Fstreakbizsolutions.com%2F" target="_blank" rel="noopener">Test this site's speed</a>
-      </nav>
-    </div>
+    <nav aria-label="Footer">
+      <a href="#ai-setup">AI services</a><a href="#websites">Websites</a><a href="#revops">RevOps</a><a href="#pricing">Pricing</a><a href="/imadeit/">I Made It</a><a href="/imadeit/terms.html">Terms</a><a href="/imadeit/privacy.html">Privacy</a><a href="https://pagespeed.web.dev/analysis?url=https%3A%2F%2Fstreakbizsolutions.com%2F" target="_blank" rel="noopener">Test this site's speed</a>
+    </nav>
   </div>
 </footer>
 
-<!-- mobile book bar -->
+<!-- phone book bar -->
 <div class="bar" id="bar">
-  <a href="#contact" class="btn btn-p" data-book>Book a free call</a>
+  <a href="#contact" class="btn btn-p">Book a free call</a>
   <a href="tel:+18135863236" class="btn btn-g" aria-label="Call (813) 586-3236">Call</a>
 </div>
-
-<!-- book dialog: modal on desktop, bottom sheet on phones -->
-<dialog class="sheet" id="book" aria-labelledby="book-h">
-  <button class="x" type="button" data-close aria-label="Close">×</button>
-  <h2 id="book-h">Book a free call</h2>
-  <p style="color:var(--ink2);margin-top:8px">Pick whatever's easiest and we'll set up a time.</p>
-  <div class="opts">
-    <a class="btn btn-p" id="book-mail" href="mailto:hello@streakbizsolutions.com?subject=AI%20setup%20for%20my%20business">Email to book<small>hello@streakbizsolutions.com</small></a>
-    <a class="btn btn-g" href="tel:+18135863236">Call<small>(813) 586-3236</small></a>
-    <a class="btn btn-g" href="sms:+18135863236">Text<small>(813) 586-3236</small></a>
-    <button class="btn btn-g" type="button" data-copy="hello@streakbizsolutions.com">Copy the email address<small>Paste it into any mail app</small></button>
-  </div>
-</dialog>
-
-<!-- menu drawer (phones) -->
-<dialog class="drawer" id="menu" aria-label="Menu">
-  <button class="x" type="button" data-close aria-label="Close menu">×</button>
-  <nav aria-label="Menu">
-    <a href="#ai-setup">AI services</a><a href="#websites">Websites</a><a href="#revops">RevOps</a><a href="#pricing">Pricing</a><a href="/imadeit/">I Made It</a>
-  </nav>
-  <a href="#contact" class="btn btn-p" data-book>Book a free call</a>
-</dialog>
-
-<div class="toast" id="toast" role="status" aria-live="polite"></div>
 
 <!--
 =============================================================================
@@ -681,52 +693,28 @@ const fine = matchMedia('(hover: hover) and (pointer: fine)').matches;
 const $ = (s, r = document) => r.querySelector(s);
 const $$ = (s, r = document) => [...r.querySelectorAll(s)];
 
-/* ---------- toast ---------- */
-const toast = $('#toast'); let tt;
-function say(msg, action) {
-  const host = document.querySelector('dialog[open]') || document.body; if (toast.parentNode !== host) host.append(toast);
-  toast.textContent = msg;
-  if (action) { const b = document.createElement('button'); b.type = 'button'; b.textContent = action.label; b.onclick = action.run; toast.append(b); }
-  toast.classList.add('show'); clearTimeout(tt); tt = setTimeout(() => toast.classList.remove('show'), action ? 7000 : 3200);
-}
-function copy(text) {
-  const done = () => say('Email address copied: ' + text), fail = () => say('Our email: ' + text);
-  try { navigator.clipboard.writeText(text).then(done, fail); } catch (e) { fail(); }
-}
-document.addEventListener('click', e => { const c = e.target.closest('[data-copy]'); if (c) copy(c.dataset.copy); });
+/* ---------- phone menu: drops down under the bar ---------- */
+const burger = $('.burger'), mnav = $('#mnav');
+const setMenu = open => { burger.setAttribute('aria-expanded', open); burger.setAttribute('aria-label', open ? 'Close menu' : 'Open menu'); mnav.hidden = !open; };
+burger.addEventListener('click', () => setMenu(mnav.hidden));
+mnav.addEventListener('click', e => { if (e.target.closest('a')) setMenu(false); });
+addEventListener('keydown', e => { if (e.key === 'Escape' && !mnav.hidden) { setMenu(false); burger.focus(); } });
+matchMedia('(min-width: 901px)').addEventListener('change', e => { if (e.matches) setMenu(false); });
 
-/* ---------- dialogs: book (modal / bottom sheet) and menu (drawer) ---------- */
-const book = $('#book'), menu = $('#menu'), mail = $('#book-mail');
-const openD = d => { if (typeof d.showModal !== 'function') return false; if (!d.open) d.showModal(); return true; };
+/* ---------- copy the email address: the button itself says it worked ---------- */
 document.addEventListener('click', e => {
-  const b = e.target.closest('[data-book]');
-  if (b) {
-    if (menu.open) menu.close();
-    mail.href = 'mailto:hello@streakbizsolutions.com?subject=' + encodeURIComponent(b.dataset.subject || 'AI setup for my business');
-    if (openD(book)) e.preventDefault();
-    return;
-  }
-  const o = e.target.closest('[data-open]'); if (o) openD($('#' + o.dataset.open));
-  const x = e.target.closest('[data-close]'); if (x) x.closest('dialog').close();
-  if (e.target.closest('#menu nav a')) menu.close();
-});
-[book, menu].forEach(d => d.addEventListener('click', e => { if (e.target !== d || !e.clientX) return; const r = d.getBoundingClientRect(); if (e.clientX < r.left || e.clientX > r.right || e.clientY < r.top || e.clientY > r.bottom) d.close(); }));
-[book, menu].forEach(d => d.addEventListener('close', () => { if (toast.parentNode === d) document.body.append(toast); }));
-
-/* mailto fallback: if no mail app opened, offer to copy the address */
-document.addEventListener('click', e => {
-  const a = e.target.closest('a[href^="mailto:"]'); if (!a) return;
-  const to = decodeURIComponent(a.href.slice(7).split('?')[0]);
-  let t; const left = () => clearTimeout(t);
-  addEventListener('blur', left, { once: true }); document.addEventListener('visibilitychange', left, { once: true });
-  t = setTimeout(() => { if (document.hasFocus() && !document.hidden) say('No mail app opened? Our email is ' + to, { label: 'Copy', run: () => copy(to) }); }, 900);
+  const c = e.target.closest('[data-copy]'); if (!c) return;
+  const label = c.dataset.label || (c.dataset.label = c.textContent), live = $('#copied');
+  const show = msg => { c.textContent = msg; live.textContent = msg; clearTimeout(c._t); c._t = setTimeout(() => { c.textContent = label; live.textContent = ''; }, 2400); };
+  const fail = () => { getSelection().selectAllChildren($('#addr')); show('Selected, copy it'); };
+  try { navigator.clipboard.writeText(c.dataset.copy).then(() => show('Copied'), fail); } catch (err) { fail(); }
 });
 
-/* ---------- magnetic buttons ---------- */
-if (fine && !reduce) $$('.mag').forEach(el => {
-  el.addEventListener('pointermove', e => { const r = el.getBoundingClientRect(); el.style.transform = `translate(${(e.clientX - r.left - r.width / 2) * .22}px,${(e.clientY - r.top - r.height / 2) * .32}px)`; });
-  el.addEventListener('pointerleave', () => { el.style.transform = ''; });
-});
+/* ---------- nav: the dashed line sits under the section you're in ---------- */
+const navLinks = $$('.links a[href^="#"]');
+const spy = new IntersectionObserver(es => es.forEach(e => { if (!e.isIntersecting) return;
+  navLinks.forEach(a => a.hash === '#' + e.target.id ? a.setAttribute('aria-current', 'location') : a.removeAttribute('aria-current')); }), { rootMargin: '-45% 0px -50% 0px' });
+$$('#voyage > section').forEach(sec => spy.observe(sec));
 
 /* ---------- split-flap headline ---------- */
 const flap = $('#flap'), words = ['FOLLOW-UPS', 'BOOKINGS', 'REVIEWS', 'INBOX', 'SCHEDULING', 'PIPELINE'], N = 10, ABC = ' ABCDEFGHIJKLMNOPQRSTUVWXYZ-';
@@ -883,26 +871,9 @@ if (fine && !reduce) {
   hero.addEventListener('pointerleave', () => { ptr = null; });
 }
 
-/* ---------- scroll text reveal ---------- */
-const sayEl = $('[data-say]');
-(function wrapWords(node) { for (const n of [...node.childNodes]) {
-  if (n.nodeType === 3) { const f = document.createDocumentFragment(); n.textContent.split(/(\s+)/).forEach(w => { if (!w) return; if (/^\s+$/.test(w)) f.append(w); else { const s = document.createElement('span'); s.className = 'w'; s.textContent = w; f.append(s); } }); n.replaceWith(f); }
-  else if (n.nodeType === 1) wrapWords(n); } })(sayEl);
-const sw = $$('.w', sayEl); let sayRaf = 0;
-function sayUpdate() { sayRaf = 0; const r = sayEl.getBoundingClientRect(), vh = innerHeight;
-  const p = Math.min(1, Math.max(0, (vh * .85 - r.top) / (r.height + vh * .3))); const k = Math.round(p * sw.length);
-  sw.forEach((w, i) => w.classList.toggle('on', i < k)); }
-if (reduce) sw.forEach(w => w.classList.add('on'));
-else { addEventListener('scroll', () => { if (!sayRaf) sayRaf = requestAnimationFrame(sayUpdate); }, { passive: true }); sayUpdate(); }
-
-/* ---------- course stepper (scrollytelling) ---------- */
-const run = $('#run'), steps = $$('#steps li'), wpEls = $$('.course-map .wp');
-run.style.setProperty('--len', run.getTotalLength() + 'px');
-function setStep(k) { steps.forEach((s, i) => { s.removeAttribute('aria-current'); s.classList.toggle('past', i < k); }); steps[k].setAttribute('aria-current', 'step');
-  wpEls.forEach((w, i) => w.classList.toggle('on', i <= k)); run.style.setProperty('--p', k / (steps.length - 1)); }
-setStep(0);
-const stepObs = new IntersectionObserver(es => es.forEach(e => { if (e.isIntersecting) setStep(steps.indexOf(e.target)); }), { rootMargin: '-45% 0px -45% 0px' });
-steps.forEach(s => stepObs.observe(s));
+/* ---------- ship's log: without / with Mindhelm ---------- */
+const sw = $('#sw'), logEl = $('#log');
+sw.addEventListener('click', () => { const on = sw.getAttribute('aria-checked') !== 'true'; sw.setAttribute('aria-checked', on); logEl.classList.toggle('with', on); });
 
 /* ---------- before / after ---------- */
 const ba = $('#ba'), handle = $('.ba-handle', ba);
@@ -923,16 +894,6 @@ ba.addEventListener('pointerup', endDrag); ba.addEventListener('pointercancel', 
 handle.addEventListener('keydown', e => { const v = +handle.getAttribute('aria-valuenow'), m = { ArrowLeft: -5, ArrowDown: -5, ArrowRight: 5, ArrowUp: 5, PageDown: -20, PageUp: 20 };
   if (e.key in m) { setPos(v + m[e.key]); e.preventDefault(); } else if (e.key === 'Home') { setPos(0); e.preventDefault(); } else if (e.key === 'End') { setPos(100); e.preventDefault(); } });
 
-/* ---------- pricing: segmented control with sliding indicator ---------- */
-const seg = $('#seg'), tabs = $$('[role=tab]', seg), ind = $('.ind', seg);
-const moveInd = t => { ind.style.width = t.offsetWidth + 'px'; ind.style.transform = `translateX(${t.offsetLeft}px)`; };
-function pick(t, focus) { tabs.forEach(x => { const on = x === t; x.setAttribute('aria-selected', on); x.tabIndex = on ? 0 : -1; $('#' + x.getAttribute('aria-controls')).hidden = !on; }); moveInd(t); if (focus) t.focus(); }
-tabs.forEach((t, i) => { t.addEventListener('click', () => pick(t)); t.addEventListener('keydown', e => {
-  const d = e.key === 'ArrowRight' ? 1 : e.key === 'ArrowLeft' ? -1 : 0;
-  if (d) { pick(tabs[(i + d + tabs.length) % tabs.length], true); e.preventDefault(); }
-  else if (e.key === 'Home') { pick(tabs[0], true); e.preventDefault(); } else if (e.key === 'End') { pick(tabs[tabs.length - 1], true); e.preventDefault(); } }); });
-new ResizeObserver(() => moveInd(tabs.find(t => t.getAttribute('aria-selected') === 'true'))).observe(seg);
-
 /* ---------- hours calculator (range slider) ---------- */
 const hrs = $('#hrs'), tierEls = $$('#tiers li'), fmt = n => '$' + n.toLocaleString('en-US');
 function calc() { const h = +hrs.value, rate = h >= 20 ? 150 : h >= 10 ? 165 : 185, name = h >= 20 ? 'Standard' : h >= 10 ? 'Mid-volume' : 'Low volume';
@@ -941,12 +902,121 @@ function calc() { const h = +hrs.value, rate = h >= 20 ? 150 : h >= 10 ? 165 : 1
   hrs.style.setProperty('--f', ((h - 2) / 38 * 100) + '%'); hrs.setAttribute('aria-valuetext', `${h} hours, about ${fmt(h * rate)} a month`); }
 hrs.addEventListener('input', calc); calc();
 
-/* ---------- reveal footer: only when the whole footer fits on screen ---------- */
-const foot = $('#contact');
-const fitFoot = () => foot.classList.toggle('reveal', innerWidth >= 760 && foot.offsetHeight <= innerHeight - 40);
-fitFoot(); addEventListener('resize', fitFoot); new ResizeObserver(fitFoot).observe(foot);
+/* ---------- the voyage: chart behind the page, course that follows the reader ---------- */
+const voy = $('#voyage'), sea = $('#sea'), route = $('#route'), NS = 'http://www.w3.org/2000/svg';
+const svcEls = $$('.svc li');
+let V = null, made = null, vessel = null, total = 0, LS = null, YS = null, buoys = [], lits = [], seaKey = '', vRaf = 0;
+const ih = (x, y) => { let h = (Math.imul(x | 0, 374761393) + Math.imul(y | 0, 668265263)) | 0; h = Math.imul(h ^ (h >>> 13), 1274126177); return ((h ^ (h >>> 16)) >>> 0) / 4294967296; };
+function vn2(x, y) { const xi = Math.floor(x), yi = Math.floor(y), u = sm(x - xi), v = sm(y - yi);
+  const a = ih(xi, yi), b = ih(xi + 1, yi), c = ih(xi, yi + 1), d = ih(xi + 1, yi + 1); return a + (b - a) * u + (c - a) * v + (a - b - c + d) * u * v; }
+function fb2(x, y) { let s = 0, a = .5, f = 1; for (let o = 0; o < 4; o++) { s += a * vn2(x * f, y * f); f *= 2.03; a *= .5; } return s / .9375; }
+/* depth: open water behind the text, coast and shoals in the margins, a dredged channel down each lane, more land toward the harbour */
+function seaElev(x, y) {
+  const n = fb2(x / 240 + 1.3, y / 240 + 4.2) - .5;
+  if (!V.alt || (x >= V.cl - 8 && x <= V.cr + 8)) return Math.min(n * .75 - .2, -.02);
+  const o = (x < V.cl ? V.cl - x : x - V.cr) / Math.max(40, V.cl);
+  let e = n * .95 - .3 + o * .62 + Math.max(0, (y - (V.H - 1100)) / 1100) * .3;
+  if (Math.abs(x - V.laneL) < 16 || Math.abs(x - V.laneR) < 16) e = Math.min(e, -.1);
+  return e;
+}
+function drawSea() {
+  const cs = 3, cols = Math.ceil(V.W / cs), rows = Math.ceil(V.H / cs);
+  sea.width = cols; sea.height = rows;
+  const c = sea.getContext('2d'), img = c.createImageData(cols, rows), px = img.data;
+  const probe = document.createElement('canvas').getContext('2d', { willReadFrequently: true });
+  const rgb = v => { probe.clearRect(0, 0, 1, 1); probe.fillStyle = resolve(v); probe.fillRect(0, 0, 1, 1); return [...probe.getImageData(0, 0, 1, 1).data]; };
+  const P = { paper: rgb('--paper'), water: rgb('--water'), water2: rgb('--water2'), land: rgb('--land'), ink: rgb('--ink'), ink2: rgb('--ink2') };
+  const mix = (a, b, t) => a.map((v, i) => Math.round(v + (b[i] - v) * t));
+  const fills = [P.paper, P.water, P.water2, P.land], soft = fills.map(f => mix(f, P.ink2, .3));
+  const E = new Float32Array(cols * rows);
+  for (let j = 0; j < rows; j++) for (let i = 0; i < cols; i++) E[j * cols + i] = seaElev(i * cs + 1, j * cs + 1);
+  const band = e => e > 0 ? 3 : e > -.07 ? 2 : e > -.16 ? 1 : 0;
+  for (let j = 0; j < rows; j++) for (let i = 0; i < cols; i++) {
+    const e = E[j * cols + i], kk = band(e), x = i * cs;
+    const r = i + 1 < cols ? band(E[j * cols + i + 1]) : kk, d = j + 1 < rows ? band(E[(j + 1) * cols + i]) : kk, edge = r !== kk || d !== kk;
+    let col = fills[kk];
+    if (edge && Math.max(r, d, kk) === 3) col = P.ink; /* coastline */
+    else if (kk === 3) { if ((Math.min(1, e * 2.2) * .75 + .08) * 16 > B4[(j & 3) * 4 + (i & 3)]) col = P.ink2; } /* 1-bit dither of the land */
+    else if (edge && (i + j) % 3 === 0) col = (V.alt && (x < V.cl - 8 || x > V.cr + 8)) ? P.ink2 : soft[kk]; /* dotted depth contour, fainter behind text */
+    const o = (j * cols + i) * 4; px[o] = col[0]; px[o + 1] = col[1]; px[o + 2] = col[2]; px[o + 3] = 255;
+  }
+  c.putImageData(img, 0, 0);
+}
+const el = (tag, at, parent) => { const n = document.createElementNS(NS, tag); for (const k in at) n.setAttribute(k, at[k]); if (parent) parent.append(n); return n; };
+function layoutVoyage(force) {
+  const vr = voy.getBoundingClientRect(), W = voy.clientWidth, H = voy.offsetHeight; if (!W || !H) return;
+  const wr = $('.wrap', voy), wc = getComputedStyle(wr), rr = wr.getBoundingClientRect();
+  const cl = rr.left - vr.left + parseFloat(wc.paddingLeft), cr = rr.right - vr.left - parseFloat(wc.paddingRight);
+  const alt = innerWidth >= 900, laneL = Math.max(14, cl / 2), laneR = W - laneL;
+  V = { W, H, cl, cr, alt, laneL, laneR, top: vr.top + scrollY };
+  const key = [W, Math.round(H / 240), Math.round(cl), document.documentElement.dataset.theme || '', matchMedia('(prefers-color-scheme: dark)').matches].join();
+  if (force || key !== seaKey) { seaKey = key; drawSea(); }
+  /* the course: down one margin, across in the gap between sections, down the other, into the berth */
+  const secs = $$(':scope > section', voy).map(sec => { const c = getComputedStyle(sec); return { top: sec.offsetTop, bot: sec.offsetTop + sec.offsetHeight, pt: parseFloat(c.paddingTop), pb: parseFloat(c.paddingBottom) }; });
+  let side = 0, x = laneL, d = `M${x} 0`; const bys = [];
+  const berth = $('.berth').getBoundingClientRect(), bt = berth.top - vr.top, bl = berth.left - vr.left, br = berth.right - vr.left;
+  let end;
+  secs.forEach((sc, i) => {
+    x = side ? laneR : laneL;
+    bys.push({ x, y: sc.top + sc.pt + 16, n: i + 1 });
+    if (i < secs.length - 1) {
+      const nx = secs[i + 1], yA = sc.bot - sc.pb * .55, yB = nx.top + nx.pt * .45;
+      if (alt) { const x2 = side ? laneL : laneR, ym = (yA + yB) / 2; d += ` L${x} ${yA} C${x} ${ym} ${x2} ${ym} ${x2} ${yB}`; side ^= 1; }
+    } else {
+      const ey = bt + 64, ex = side ? br + 12 : bl - 12; end = { x: ex, y: ey, side };
+      d += ` L${x} ${ey - 34} Q${x} ${ey} ${ex} ${ey}`;
+    }
+  });
+  route.setAttribute('width', W); route.setAttribute('height', H); route.setAttribute('viewBox', `0 0 ${W} ${H}`);
+  route.textContent = '';
+  /* soundings in the margins, where there's room */
+  if (alt && cl > 110) {
+    const g = el('g', {}, route);
+    for (let y = 40; y < H - 40; y += 62) for (const [x0, x1] of [[26, cl - 20], [cr + 20, W - 26]]) for (let xx = x0; xx < x1; xx += 54) {
+      const sx = xx + (ih(xx, y) - .5) * 30, sy = y + (ih(y, xx) - .5) * 30;
+      if (sx < x0 || sx > x1 || Math.abs(sx - laneL) < 14 || Math.abs(sx - laneR) < 14) continue;
+      const e = seaElev(sx, sy); if (e > -.04) continue;
+      el('text', { x: sx.toFixed(1), y: sy.toFixed(1), class: 'snd', 'text-anchor': 'middle' }, g).textContent = Math.max(2, Math.round(-e * 60));
+    }
+  }
+  el('path', { d, class: 'r-plan' }, route);
+  made = el('path', { d, class: 'r-made' }, route);
+  buoys = bys.map(b => { const g = el('g', { class: 'buoy', transform: `translate(${b.x} ${b.y})` }, route); el('circle', { r: 7 }, g);
+    if (alt) el('text', { x: b.x < W / 2 ? 14 : -14, y: 4, 'text-anchor': b.x < W / 2 ? 'start' : 'end' }, g).textContent = b.n; return { g, y: b.y }; });
+  const an = el('g', { class: 'anchor', transform: `translate(${end.x} ${end.y + 2})` }, route);
+  el('circle', { cy: -10, r: 3 }, an); el('path', { d: 'M0 -7V10M-6 -2H6M-9 3Q-8 10 0 11Q8 10 9 3' }, an);
+  if (alt && cl > 120) el('text', { x: end.side ? end.x + 20 : end.x - 20, y: end.y - 22, class: 'r-lab', 'text-anchor': end.side ? 'start' : 'end' }, route).textContent = 'Handled';
+  vessel = el('g', { id: 'vessel' }, route); el('path', { d: 'M0 -12C5 -7 6 1 5 9H-5C-6 1 -5 -7 0 -12Z' }, vessel);
+  if (reduce) vessel.style.display = 'none';
+  /* sample the course so a scroll position maps to a distance along it */
+  total = made.getTotalLength(); made.style.strokeDasharray = `${total} ${total}`;
+  const n = Math.ceil(total / 8) + 1; LS = new Float32Array(n); YS = new Float32Array(n);
+  let my = -Infinity; for (let k = 0; k < n; k++) { const L = Math.min(total, k * 8), pt = made.getPointAtLength(L); LS[k] = L; my = Math.max(my, pt.y); YS[k] = my; }
+  const lenAtY = y => { let lo = 0, hi = n - 1; if (y < YS[0]) return 0; while (lo < hi) { const mid = (lo + hi + 1) >> 1; if (YS[mid] <= y) lo = mid; else hi = mid - 1; }
+    if (lo >= n - 1) return total; const f = YS[lo + 1] > YS[lo] ? (y - YS[lo]) / (YS[lo + 1] - YS[lo]) : 0; return LS[lo] + f * (LS[lo + 1] - LS[lo]); };
+  V.lenAtY = lenAtY;
+  buoys.forEach(b => b.len = lenAtY(b.y));
+  lits = svcEls.map(li => li.getBoundingClientRect().top - vr.top + 70);
+  updateVoyage();
+}
+function updateVoyage() {
+  vRaf = 0; if (!V || !V.lenAtY) return;
+  const y = scrollY + innerHeight * .62 - V.top, len = reduce ? total : V.lenAtY(y);
+  made.style.strokeDashoffset = total - len;
+  if (!reduce) { const p = made.getPointAtLength(len), q = made.getPointAtLength(Math.max(0, len - 6));
+    const ang = len < 6 ? 180 : Math.atan2(p.y - q.y, p.x - q.x) * 180 / Math.PI + 90;
+    vessel.setAttribute('transform', `translate(${p.x.toFixed(1)} ${p.y.toFixed(1)}) rotate(${ang.toFixed(1)})`); }
+  buoys.forEach(b => b.g.classList.toggle('on', len >= b.len - 1));
+  svcEls.forEach((li, i) => li.classList.toggle('lit', reduce || y >= lits[i]));
+}
+addEventListener('scroll', () => { if (!vRaf) vRaf = requestAnimationFrame(updateVoyage); }, { passive: true });
+let vT; const relayout = force => { clearTimeout(vT); vT = setTimeout(() => layoutVoyage(force), 150); };
+new ResizeObserver(() => relayout(false)).observe(voy);
+matchMedia('(prefers-color-scheme: dark)').addEventListener('change', () => relayout(true));
+new MutationObserver(() => relayout(true)).observe(document.documentElement, { attributes: true, attributeFilter: ['data-theme'] });
+(document.fonts && document.fonts.ready ? document.fonts.ready : Promise.resolve()).then(() => layoutVoyage(false));
 
-/* ---------- mobile book bar: shows after the hero, hides at the contact footer ---------- */
+/* ---------- phone book bar: shows after the hero, hides at the contact berth ---------- */
 const bar = $('#bar'); let pastHero = false, atFoot = false;
 const barSet = () => bar.classList.toggle('show', pastHero && !atFoot);
 new IntersectionObserver(es => { pastHero = !es[0].isIntersecting; barSet(); }).observe(hero);
