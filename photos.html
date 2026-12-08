@@ -1,0 +1,271 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1" />
+<title>Marketing photos — Mindhelm AI</title>
+<meta name="description" content="Product shots, lifestyle scenes and ad images built from photos of your real product. Made with AI tools and labeled as AI-made." />
+<meta property="og:title" content="Marketing photos — Mindhelm AI" />
+<meta property="og:description" content="Product shots, lifestyle scenes and ad images built from photos of your real product. Made with AI tools and labeled as AI-made." />
+<meta property="og:type" content="website" />
+<meta name="color-scheme" content="light dark" />
+<meta name="theme-color" content="#eef1f6" media="(prefers-color-scheme: light)" />
+<meta name="theme-color" content="#0b0e15" media="(prefers-color-scheme: dark)" />
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns=%22http://www.w3.org/2000/svg%22 viewBox=%220 0 64 64%22%3E%3Crect width=%2264%22 height=%2264%22 rx=%2214%22 fill=%22%230b0e15%22/%3E%3Ctext x=%2214%22 y=%2246%22 font-family=%22Arial,sans-serif%22 font-weight=%22900%22 font-size=%2240%22 fill=%22%23fff%22%3ES%3C/text%3E%3Ccircle cx=%2248%22 cy=%2243%22 r=%225%22 fill=%22%23f97316%22/%3E%3C/svg%3E" />
+<link rel="preconnect" href="https://fonts.googleapis.com" />
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800;900&family=IBM+Plex+Mono:wght@500&display=swap" rel="stylesheet" />
+<style>
+:root{color-scheme:light dark;
+  --paper:light-dark(#eef1f6,#0b0e15);
+  --water:light-dark(#e3eaf4,#10141e);
+  --water2:light-dark(#cbd8ea,#161b28);
+  --land:light-dark(#f5e6cf,#1a1712);
+  --ink:light-dark(#0b0e15,#f1f5f9);
+  --ink2:light-dark(#3b4252,#94a3b8);
+  --rule:light-dark(#d9dee8,#1e2436);
+  --mag:#f97316;
+  --mag-text:light-dark(#c2410c,#fb923c);
+  --mag-ink:#0b0e15;
+  --tile:light-dark(#0b0e15,#f1f5f9);
+  --tile-ink:light-dark(#ffffff,#0b0e15);
+  --night:light-dark(#0b0e15,#10141e);--night-ink:#f1f5f9;--night-2:#94a3b8;--night-mag:#f97316;
+  --display:'Inter',system-ui,-apple-system,'Segoe UI',sans-serif;
+  --text:'Inter',system-ui,-apple-system,'Segoe UI',sans-serif;
+  --mono:'IBM Plex Mono',ui-monospace,Menlo,monospace;
+  --nav:68px}
+:root[data-theme=light]{color-scheme:light}
+:root[data-theme=dark]{color-scheme:dark}
+@supports not (color:light-dark(#000,#fff)){:root{--paper:#eef1f6;--water:#e3eaf4;--water2:#cbd8ea;--land:#f5e6cf;--ink:#0b0e15;--ink2:#3b4252;--rule:#d9dee8;--mag:#f97316;--mag-text:#c2410c;--mag-ink:#0b0e15;--tile:#0b0e15;--tile-ink:#fff;--night:#0b0e15}}
+*,*::before,*::after{box-sizing:border-box;min-width:0}
+html{scroll-behavior:smooth;scroll-padding-top:calc(var(--nav) + 12px)}
+body{margin:0;background:var(--paper);color:var(--ink);font:17px/1.6 var(--text);overflow-x:clip;-webkit-font-smoothing:antialiased}
+img,svg{max-width:100%}
+a{color:inherit}
+h1,h2,h3{font-family:var(--display);letter-spacing:-.03em;line-height:1.05;margin:0;text-wrap:balance}
+h2{font-size:clamp(32px,4.4vw,52px);font-weight:800}
+h3{font-size:21px;font-weight:700;letter-spacing:-.01em;line-height:1.2}
+p{margin:0}
+.sr{position:absolute!important;width:1px;height:1px;overflow:hidden;clip-path:inset(50%);white-space:nowrap}
+.skip{position:absolute;left:12px;top:-60px;z-index:100;background:var(--mag);color:var(--mag-ink);padding:10px 16px;border-radius:10px;font-weight:700}
+.skip:focus{top:12px}
+.wrap{max-width:1240px;margin:0 auto;padding:0 max(5vw,16px)}
+.band{padding-block:clamp(64px,9vw,128px)}
+.lede{font-size:clamp(17px,1.5vw,19px);color:var(--ink2);max-width:62ch;margin-top:18px}
+.water{background:var(--water)}
+:focus-visible{outline:3px solid var(--mag);outline-offset:3px;border-radius:4px}
+
+/* buttons: magenta for every action */
+.btn{display:inline-flex;align-items:center;justify-content:center;gap:10px;min-height:52px;padding:0 26px;border-radius:10px;font:700 16px/1 var(--text);text-decoration:none;cursor:pointer;border:2px solid var(--mag);transition:background .2s,color .2s}
+.btn-p{background:var(--mag);color:var(--mag-ink)}
+.btn-p:hover{background:color-mix(in srgb,var(--mag) 86%,var(--ink))}
+.btn-g{background:transparent;color:var(--ink);border-color:var(--rule)}
+.btn-g:hover{border-color:var(--ink)}
+/* nav */
+.nav{position:sticky;top:0;z-index:50;height:var(--nav);background:color-mix(in srgb,var(--paper) 88%,transparent);backdrop-filter:blur(10px);-webkit-backdrop-filter:blur(10px);border-bottom:1px solid var(--rule)}
+.nav .wrap{height:100%;display:flex;align-items:center;gap:20px}
+.logo{display:inline-flex;align-items:baseline;font:800 20px/1 var(--display);letter-spacing:-.03em;text-decoration:none;color:var(--ink)}
+.logo span{color:var(--mag)}
+.links{display:flex;gap:4px;list-style:none;padding:0;margin-block:0}
+.links a{position:relative;display:inline-flex;align-items:center;min-height:44px;padding:0 13px;font-weight:600;font-size:15px;text-decoration:none;color:var(--ink2);border-radius:8px}
+.links a:hover,.links a[aria-current]{color:var(--ink)}
+/* a dashed chart line draws under a link on hover, and stays under the section you're in */
+.links a::after{content:"";position:absolute;left:13px;right:13px;bottom:8px;height:2px;background:repeating-linear-gradient(90deg,var(--mag) 0 6px,transparent 6px 10px);transform:scaleX(0);transform-origin:left;transition:transform .3s cubic-bezier(.3,.8,.2,1)}
+.links a:hover::after,.links a[aria-current]::after{transform:scaleX(1)}
+.nav .btn{min-height:44px;padding:0 20px;font-size:15px}
+.burger{display:none;margin-left:auto;width:44px;height:44px;border:1px solid var(--rule);border-radius:10px;background:transparent;color:var(--ink);cursor:pointer;align-items:center;justify-content:center}
+@media (max-width:1200px){.links{display:none}.burger{display:inline-flex}.nav .btn{display:none}}
+/* phone menu: drops down under the bar */
+.mnav{position:absolute;left:0;right:0;top:100%;display:grid;padding:6px max(5vw,16px) 20px;background:var(--paper);border-bottom:1px solid var(--rule);box-shadow:0 24px 40px -30px rgba(0,0,0,.6)}
+.mnav[hidden]{display:none}
+.mnav a:not(.btn){display:flex;align-items:center;min-height:54px;font:700 21px var(--display);text-decoration:none;color:var(--ink);border-bottom:1px solid var(--rule)}
+.mnav .btn{margin-top:18px}
+@media (min-width:1201px){.mnav{display:none!important}}
+
+/* ---- Marketing photos page ---- */
+.kicker{font:500 13px/1 var(--mono);letter-spacing:.08em;text-transform:uppercase;color:var(--mag-text);margin-bottom:16px}
+.ph-hero{position:relative;overflow:hidden;border-bottom:1px solid var(--rule);background:radial-gradient(circle at 1px 1px,color-mix(in srgb,var(--ink) 14%,transparent) 1px,transparent 1.5px) 0 0/22px 22px,var(--paper)}
+.ph-hero::before{content:"";position:absolute;inset:auto -10% -40% 30%;height:80%;background:radial-gradient(closest-side,color-mix(in srgb,var(--mag) 16%,transparent),transparent);pointer-events:none}
+.ph-hero-in{position:relative;display:grid;gap:44px;padding-block:48px 64px}
+@media (min-width:960px){.ph-hero-in{grid-template-columns:minmax(0,1.05fr) minmax(0,.95fr);align-items:center;padding-block:72px 96px}}
+.ph-copy .lede{color:var(--ink)}
+h1{font-size:clamp(40px,5.2vw,70px);font-weight:800;letter-spacing:-.045em}
+.cta-row{display:flex;flex-wrap:wrap;gap:12px;margin-top:30px}
+.facts{display:flex;flex-wrap:wrap;gap:10px 26px;margin:28px 0 0;padding:0;list-style:none;font-size:15px;font-weight:600}
+.facts li{display:flex;align-items:center;gap:9px}
+.facts svg{flex:none;width:16px;height:16px;color:var(--mag-text)}
+/* contact sheet: four frames, each a style, each built around the same product outline */
+.sheet{position:relative;display:grid;grid-template-columns:1fr 1fr;gap:12px;padding:14px;background:var(--night);border-radius:22px;box-shadow:0 40px 80px -40px rgba(11,14,21,.7);transform:rotate(-1.5deg)}
+.frame{position:relative;aspect-ratio:4/5;border-radius:10px;overflow:hidden;color:#fff;display:flex;align-items:flex-end;padding:10px;transition:transform .5s cubic-bezier(.2,.8,.2,1)}
+.frame:nth-child(1){background:linear-gradient(180deg,#f5f6f8,#dfe3ea);color:#0b0e15}
+.frame:nth-child(2){background:linear-gradient(165deg,#f6d9b6,#d79a62 55%,#7a4a2c)}
+.frame:nth-child(3){background:linear-gradient(160deg,#1e2436,#3b2a52 50%,#f97316 140%)}
+.frame:nth-child(4){background:linear-gradient(170deg,#fb923c,#ea580c 60%,#7c2d12)}
+.frame::before{content:"";position:absolute;left:50%;top:44%;width:34%;height:46%;transform:translate(-50%,-50%);border:2px dashed currentColor;border-radius:14px 14px 10px 10px;opacity:.75}
+.frame::after{content:"";position:absolute;left:50%;top:70%;width:46%;height:6%;transform:translateX(-50%);border-radius:50%;background:radial-gradient(closest-side,rgba(0,0,0,.35),transparent)}
+.frame b{position:relative;font:600 11px/1.2 var(--mono);letter-spacing:.05em;text-transform:uppercase;background:rgba(11,14,21,.55);color:#fff;padding:5px 8px;border-radius:6px}
+.frame:nth-child(1) b{background:rgba(11,14,21,.8)}
+.sheet-cap{margin-top:14px;font-size:14px;color:var(--ink2);text-align:center}
+@media (hover:hover) and (pointer:fine){.sheet:hover .frame:nth-child(1){transform:translate(-4px,-4px) rotate(-1deg)}.sheet:hover .frame:nth-child(2){transform:translate(4px,-4px) rotate(1deg)}.sheet:hover .frame:nth-child(3){transform:translate(-4px,4px) rotate(1deg)}.sheet:hover .frame:nth-child(4){transform:translate(4px,4px) rotate(-1deg)}}
+/* steps */
+.steps{list-style:none;margin:44px 0 0;padding:0;display:grid;gap:28px;grid-template-columns:repeat(auto-fit,minmax(min(100%,230px),1fr));counter-reset:s}
+.steps li{position:relative;padding-top:58px}
+.steps .n{position:absolute;top:0;left:0;display:grid;place-items:center;width:44px;height:44px;border-radius:50%;border:2px solid var(--ink);font:500 17px var(--mono);background:var(--paper)}
+.steps li:first-child .n{background:var(--mag);border-color:var(--mag-text);color:var(--mag-ink)}
+.steps p{color:var(--ink2);margin-top:8px}
+@media (min-width:900px){.steps li::before{content:"";position:absolute;left:52px;right:-20px;top:21px;border-top:2px dashed var(--rule)}.steps li:last-child::before{display:none}}
+
+/* shared */
+.grid3{display:grid;gap:34px 40px;grid-template-columns:repeat(auto-fit,minmax(min(100%,300px),1fr));margin-top:48px}
+.grid3>div{border-top:2px solid var(--ink);padding-top:18px}
+.grid3 p{color:var(--ink2);margin-top:8px}
+.qa{display:grid;gap:16px;grid-template-columns:repeat(auto-fit,minmax(min(100%,380px),1fr));margin-top:40px}
+.qa>div{background:var(--paper);border:1px solid var(--rule);border-radius:18px;padding:22px 24px}
+.qa h3{font:700 18px/1.35 var(--text);letter-spacing:0}
+.qa p{color:var(--ink2);margin-top:8px}
+.berth{position:relative;background:var(--night);color:var(--night-ink);border-radius:clamp(22px,3vw,32px);padding:clamp(28px,6vw,80px) clamp(22px,5vw,72px);overflow:hidden}
+.berth::before{content:"";position:absolute;inset:0;background:radial-gradient(circle at 1px 1px,rgba(255,255,255,.12) 1px,transparent 1.5px) 0 0/22px 22px;pointer-events:none}
+.berth>*{position:relative}
+.berth h2{font-size:clamp(38px,5.6vw,80px)}
+.berth .lede{color:var(--night-2);max-width:56ch}
+.berth .btn-g{color:var(--night-ink);border-color:#2a3249}
+.berth .btn-g:hover{border-color:var(--night-ink)}
+.berth .btn-p{background:var(--night-mag);border-color:var(--night-mag);color:#0b0e15}
+.berth :focus-visible{outline-color:var(--night-mag)}
+footer{background:var(--night);color:var(--night-2);padding:28px 0 calc(28px + env(safe-area-inset-bottom,0px))}
+footer :focus-visible{outline-color:var(--night-mag)}
+.foot{display:flex;flex-wrap:wrap;justify-content:space-between;align-items:center;gap:16px 24px;font-size:15px}
+.foot nav{display:flex;flex-wrap:wrap;gap:0 18px;max-width:640px}
+.foot a{color:var(--night-2);text-decoration:none;display:inline-flex;align-items:center;min-height:44px}
+.foot a:hover{color:var(--night-ink)}
+.foot .logo{color:var(--night-ink)}
+body::after{content:"";position:fixed;inset:0;z-index:70;pointer-events:none;opacity:.05;background:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='180' height='180'%3E%3Cfilter id='n'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='.85' numOctaves='3' stitchTiles='stitch'/%3E%3CfeColorMatrix values='0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 .9 0'/%3E%3C/filter%3E%3Crect width='100%25' height='100%25' filter='url(%23n)'/%3E%3C/svg%3E")}
+@media (prefers-reduced-motion:reduce){html{scroll-behavior:auto}*{animation:none!important;transition:none!important}}
+</style>
+</head>
+<body>
+<a class="skip" href="#top">Skip to content</a>
+<header class="nav">
+  <div class="wrap">
+    <a href="index.html" class="logo" aria-label="Mindhelm AI home">Mindhelm<span>.</span></a>
+    <nav aria-label="Main" style="margin-left:auto"><ul class="links">
+      <li><a href="index.html#ai-setup">AI services</a></li>
+      <li><a href="ai-ads.html">AI video ads</a></li>
+      <li><a href="photos.html" aria-current="page">Marketing photos</a></li>
+      <li><a href="index.html#websites">Websites</a></li>
+      <li><a href="index.html#revops">RevOps</a></li>
+      <li><a href="index.html#pricing">Pricing</a></li>
+      <li><a href="/imadeit/">I Made It</a></li>
+    </ul></nav>
+    <a href="start.html?service=Marketing%20photos" class="btn btn-p">Start a photo request</a>
+    <button class="burger" type="button" aria-label="Open menu" aria-expanded="false" aria-controls="mnav"><svg width="22" height="22" viewBox="0 0 22 22" aria-hidden="true"><path d="M3 6h16M3 11h16M3 16h16" stroke="currentColor" stroke-width="2.2" stroke-linecap="round"/></svg></button>
+  </div>
+  <nav class="mnav" id="mnav" aria-label="Menu" hidden>
+    <a href="index.html#ai-setup">AI services</a><a href="ai-ads.html">AI video ads</a><a href="photos.html" aria-current="page">Marketing photos</a><a href="index.html#websites">Websites</a><a href="index.html#revops">RevOps</a><a href="index.html#pricing">Pricing</a><a href="/imadeit/">I Made It</a>
+    <a href="start.html?service=Marketing%20photos" class="btn btn-p">Start a photo request</a>
+  </nav>
+</header>
+
+<main id="top" tabindex="-1">
+<section class="ph-hero" aria-labelledby="h1">
+  <div class="wrap ph-hero-in">
+    <div class="ph-copy">
+      <p class="kicker">Marketing photos · Tampa Bay</p>
+      <h1 id="h1">Marketing photos of your real product, without a photo shoot.</h1>
+      <p class="lede">Send a few photos of the real product. We build product shots, lifestyle scenes and ad images around it, and the product itself is never redrawn.</p>
+      <div class="cta-row">
+        <a href="start.html?service=Marketing%20photos" class="btn btn-p">Start a photo request</a>
+        <a href="#how" class="btn btn-g">See how it works</a>
+      </div>
+      <ul class="facts">
+        <li><svg viewBox="0 0 16 16" aria-hidden="true"><path d="M3 8.5l3 3 7-7" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"/></svg>A set back in a few days</li>
+        <li><svg viewBox="0 0 16 16" aria-hidden="true"><path d="M3 8.5l3 3 7-7" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"/></svg>Two rounds of changes included</li>
+        <li><svg viewBox="0 0 16 16" aria-hidden="true"><path d="M3 8.5l3 3 7-7" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"/></svg>Made with AI tools and labeled as AI-made</li>
+      </ul>
+    </div>
+    <figure style="margin:0">
+      <div class="sheet" aria-hidden="true">
+        <div class="frame"><b>Clean product shot</b></div>
+        <div class="frame"><b>Lifestyle scene</b></div>
+        <div class="frame"><b>Creative concept</b></div>
+        <div class="frame"><b>Ad image</b></div>
+      </div>
+      <figcaption class="sheet-cap">The four styles. Your set is built from photos of your own product.</figcaption>
+    </figure>
+  </div>
+</section>
+
+<section class="band" aria-labelledby="get-h">
+  <div class="wrap">
+    <h2 id="get-h">What you can get</h2>
+    <p class="lede">Pick one style or mix them. Every image comes in the sizes you need.</p>
+    <div class="grid3">
+      <div><h3>Product shots</h3><p>Clean, bright images on simple backgrounds for your website, Amazon listing or menu.</p></div>
+      <div><h3>Lifestyle scenes</h3><p>Your product where it gets used: a kitchen counter, a dock at sunset, a backyard patio.</p></div>
+      <div><h3>Creative and ad images</h3><p>Bold concepts sized for Instagram, Facebook and paid ads, with room for your offer.</p></div>
+    </div>
+  </div>
+</section>
+
+<section class="band water" id="how" aria-labelledby="how-h">
+  <div class="wrap">
+    <h2 id="how-h">How it works</h2>
+    <ol class="steps">
+      <li><span class="n">1</span><h3>Tell us what you need</h3><p>A two-minute form. Upload a few clear photos of the real product from different angles.</p></li>
+      <li><span class="n">2</span><h3>We build the set</h3><p>Your product is cut from your own photos, then placed in scenes lit to match.</p></li>
+      <li><span class="n">3</span><h3>Checked before you see it</h3><p>Every image is reviewed twice, and Mike approves the set before it reaches you.</p></li>
+      <li><span class="n">4</span><h3>Two rounds of changes</h3><p>Tell us what to adjust. Then you get every image, ready to post.</p></li>
+    </ol>
+  </div>
+</section>
+
+<section class="band" aria-labelledby="faq-h">
+  <div class="wrap">
+    <h2 id="faq-h">Questions owners ask</h2>
+    <div class="qa">
+      <div><h3>Is it really my product?</h3><p>Yes. It comes from your own photos. Its shape, color, label and text are never generated or redrawn.</p></div>
+      <div><h3>Do I need a good camera?</h3><p>No. Clear phone photos in even light, from a few angles, are enough.</p></div>
+      <div><h3>Will the images say they're AI-made?</h3><p>Yes. They're made with AI tools and labeled as AI-made.</p></div>
+      <div><h3>Can I see work you've done?</h3><p>Not yet. We only show real client work here, and only with the client's written OK.</p></div>
+    </div>
+  </div>
+</section>
+
+<section class="band water" id="go" aria-labelledby="s-h">
+  <div class="wrap">
+    <div class="berth">
+      <h2 id="s-h">Tell us what to shoot</h2>
+      <p class="lede">It takes about two minutes, and Mike personally approves every reply.</p>
+      <div class="cta-row">
+        <a href="start.html?service=Marketing%20photos" class="btn btn-p">Start a photo request</a>
+        <a href="tel:+18135863236" class="btn btn-g">Call (813) 586-3236</a>
+        <a href="mailto:hello@streakbizsolutions.com?subject=Marketing%20photos" class="btn btn-g">Email us</a>
+      </div>
+    </div>
+  </div>
+</section>
+</main>
+<footer>
+  <div class="wrap foot">
+    <div>
+      <a href="index.html" class="logo">Mindhelm<span>.</span></a>
+      <p style="margin-top:8px">AI setup, websites, AI video ads, marketing photos and fractional RevOps. Tampa, FL. © 2026 Mindhelm AI.</p>
+    </div>
+    <nav aria-label="Footer">
+      <a href="index.html#ai-setup">AI services</a><a href="ai-ads.html">AI video ads</a><a href="photos.html">Marketing photos</a><a href="index.html#websites">Websites</a><a href="index.html#revops">RevOps</a><a href="index.html#pricing">Pricing</a><a href="start.html">Start a project</a><a href="/imadeit/terms.html">Terms</a><a href="privacy.html">Privacy</a>
+    </nav>
+  </div>
+</footer>
+<script>
+const $ = (s, r = document) => r.querySelector(s);
+/* phone menu */
+const burger = $('.burger'), mnav = $('#mnav');
+const setMenu = open => { burger.setAttribute('aria-expanded', open); burger.setAttribute('aria-label', open ? 'Close menu' : 'Open menu'); mnav.hidden = !open; };
+burger.addEventListener('click', () => setMenu(mnav.hidden));
+mnav.addEventListener('click', e => { if (e.target.closest('a')) setMenu(false); });
+addEventListener('keydown', e => { if (e.key === 'Escape' && !mnav.hidden) { setMenu(false); burger.focus(); } });
+
+</script>
+
+</body>
+</html>

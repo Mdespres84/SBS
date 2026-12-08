@@ -72,7 +72,7 @@ p{margin:0}
 .nav{position:sticky;top:0;z-index:50;height:var(--nav);background:color-mix(in srgb,var(--paper) 88%,transparent);backdrop-filter:blur(10px);-webkit-backdrop-filter:blur(10px);border-bottom:1px solid var(--rule)}
 .nav .wrap{height:100%;display:flex;align-items:center;gap:20px}
 .logo{display:inline-flex;align-items:baseline;font:800 20px/1 var(--display);letter-spacing:-.03em;text-decoration:none;color:var(--ink)}
-.logo span{color:var(--mag-text)}
+.logo span{color:var(--mag)}
 .links{display:flex;gap:4px;list-style:none;padding:0;margin-block:0}
 .links a{position:relative;display:inline-flex;align-items:center;min-height:44px;padding:0 13px;font-weight:600;font-size:15px;text-decoration:none;color:var(--ink2);border-radius:8px}
 .links a:hover,.links a[aria-current]{color:var(--ink)}
@@ -81,13 +81,13 @@ p{margin:0}
 .links a:hover::after,.links a[aria-current]::after{transform:scaleX(1)}
 .nav .btn{min-height:44px;padding:0 20px;font-size:15px}
 .burger{display:none;margin-left:auto;width:44px;height:44px;border:1px solid var(--rule);border-radius:10px;background:transparent;color:var(--ink);cursor:pointer;align-items:center;justify-content:center}
-@media (max-width:1060px){.links{display:none}.burger{display:inline-flex}.nav .btn{display:none}}
+@media (max-width:1200px){.links{display:none}.burger{display:inline-flex}.nav .btn{display:none}}
 /* phone menu: drops down under the bar */
 .mnav{position:absolute;left:0;right:0;top:100%;display:grid;padding:6px max(5vw,16px) 20px;background:var(--paper);border-bottom:1px solid var(--rule);box-shadow:0 24px 40px -30px rgba(0,0,0,.6)}
 .mnav[hidden]{display:none}
 .mnav a:not(.btn){display:flex;align-items:center;min-height:54px;font:700 21px var(--display);text-decoration:none;color:var(--ink);border-bottom:1px solid var(--rule)}
 .mnav .btn{margin-top:18px}
-@media (min-width:1061px){.mnav{display:none!important}}
+@media (min-width:1201px){.mnav{display:none!important}}
 
 /* hero */
 .hero{position:relative;overflow:hidden;border-bottom:1px solid var(--rule)}
@@ -386,17 +386,18 @@ body::after{content:"";position:fixed;inset:0;z-index:70;pointer-events:none;opa
     <nav aria-label="Main" style="margin-left:auto"><ul class="links">
       <li><a href="#ai-setup">AI services</a></li>
       <li><a href="ai-ads.html">AI video ads</a></li>
+      <li><a href="photos.html">Marketing photos</a></li>
       <li><a href="#websites">Websites</a></li>
       <li><a href="#revops">RevOps</a></li>
       <li><a href="#pricing">Pricing</a></li>
       <li><a href="/imadeit/">I Made It</a></li>
     </ul></nav>
-    <a href="#contact" class="btn btn-p">Book a call</a>
+    <a href="start.html" class="btn btn-p">Start a project</a>
     <button class="burger" type="button" aria-label="Open menu" aria-expanded="false" aria-controls="mnav"><svg width="22" height="22" viewBox="0 0 22 22" aria-hidden="true"><path d="M3 6h16M3 11h16M3 16h16" stroke="currentColor" stroke-width="2.2" stroke-linecap="round"/></svg></button>
   </div>
   <nav class="mnav" id="mnav" aria-label="Menu" hidden>
-    <a href="#ai-setup">AI services</a><a href="ai-ads.html">AI video ads</a><a href="#websites">Websites</a><a href="#revops">RevOps</a><a href="#pricing">Pricing</a><a href="/imadeit/">I Made It</a>
-    <a href="#contact" class="btn btn-p">Book a free call</a>
+    <a href="#ai-setup">AI services</a><a href="ai-ads.html">AI video ads</a><a href="photos.html">Marketing photos</a><a href="#websites">Websites</a><a href="#revops">RevOps</a><a href="#pricing">Pricing</a><a href="/imadeit/">I Made It</a>
+    <a href="start.html" class="btn btn-p">Start a project</a>
   </nav>
 </header>
 
@@ -409,7 +410,7 @@ body::after{content:"";position:fixed;inset:0;z-index:70;pointer-events:none;opa
       <div class="flap" id="flap" aria-hidden="true"></div>
       <p class="lede">Chatbots that answer customers, follow-ups that send themselves, and tools that finally talk to each other. We set up practical AI around how you already work, then train your team to use it.</p>
       <div class="cta-row">
-        <a href="#contact" class="btn btn-p">Book a free AI setup call</a>
+        <a href="start.html?service=RevOps%20consulting" class="btn btn-p">Book a free AI setup call</a>
         <a href="#ai-setup" class="btn btn-g">See what we set up</a>
       </div>
       <ul class="facts">
@@ -563,7 +564,7 @@ body::after{content:"";position:fixed;inset:0;z-index:70;pointer-events:none;opa
       <a class="ex" href="https://tampa-dads-meetup.tampadads.workers.dev/" target="_blank" rel="noopener">Tampa Dads Meetups <span>Meetup listings for local dads</span></a>
       <a class="ex" href="https://yakinventures.com" target="_blank" rel="noopener">Yakinventures <span>Kayak and paddleboard rentals</span></a>
       <a class="ex" href="https://streakbizsolutions.com/">Mindhelm AI <span>This site</span></a>
-      <a href="#contact" class="btn btn-p">Talk about a website</a>
+      <a href="start.html?service=Website" class="btn btn-p">Talk about a website</a>
       <p>Need a personal website for your career instead? <a href="/imadeit/">See I Made It</a>.</p>
     </div>
   </div>
@@ -615,7 +616,7 @@ body::after{content:"";position:fixed;inset:0;z-index:70;pointer-events:none;opa
             <span class="big" id="o-total">$1,980</span>
             <span class="sub" style="font-weight:500;color:var(--ink2)">a month for <span id="o-hrs">12</span> hours, as an estimate</span>
           </div>
-          <a href="#contact" class="btn btn-p" style="align-self:flex-start;margin-top:16px">Talk through the scope</a>
+          <a href="start.html?service=RevOps%20consulting" class="btn btn-p" style="align-self:flex-start;margin-top:16px">Talk through the scope</a>
         </div>
       </div>
       <p class="note">Minimum billing: 2 hours per engagement. Invoiced every two weeks. No travel time billed for remote work.</p>
@@ -678,8 +679,8 @@ body::after{content:"";position:fixed;inset:0;z-index:70;pointer-events:none;opa
       <h2 id="c-h">Let's put AI to work for you</h2>
       <p class="lede">Tell us where the hours are going and we'll shape the work around it, one piece at a time or as a package. No long-term commitment required.</p>
       <div class="cta-row">
-        <a href="mailto:hello@streakbizsolutions.com?subject=AI%20setup%20for%20my%20business" class="btn btn-p">Book an AI setup call</a>
-        <a href="mailto:hello@streakbizsolutions.com?subject=RevOps%20question" class="btn btn-g">Ask about RevOps</a>
+        <a href="start.html" class="btn btn-p">Start a project</a>
+        <a href="start.html?service=RevOps%20consulting" class="btn btn-g">Ask about RevOps</a>
         <a href="tel:+18135863236" class="btn btn-g">Call (813) 586-3236</a>
         <a href="sms:+18135863236" class="btn btn-g">Text us</a>
       </div>
@@ -694,67 +695,20 @@ body::after{content:"";position:fixed;inset:0;z-index:70;pointer-events:none;opa
   <div class="wrap foot">
     <div>
       <a href="/" class="logo">Mindhelm<span>.</span></a>
-      <p style="margin-top:8px">AI setup, websites and fractional RevOps. Tampa, FL. © 2026 Mindhelm AI.</p>
+      <p style="margin-top:8px">AI setup, websites, AI video ads, marketing photos and fractional RevOps. Tampa, FL. © 2026 Mindhelm AI.</p>
     </div>
     <nav aria-label="Footer">
-      <a href="#ai-setup">AI services</a><a href="ai-ads.html">AI video ads</a><a href="#websites">Websites</a><a href="#revops">RevOps</a><a href="#pricing">Pricing</a><a href="/imadeit/">I Made It</a><a href="/imadeit/terms.html">Terms</a><a href="/imadeit/privacy.html">Privacy</a><a href="https://pagespeed.web.dev/analysis?url=https%3A%2F%2Fstreakbizsolutions.com%2F" target="_blank" rel="noopener">Test this site's speed</a>
+      <a href="#ai-setup">AI services</a><a href="ai-ads.html">AI video ads</a><a href="photos.html">Marketing photos</a><a href="#websites">Websites</a><a href="#revops">RevOps</a><a href="#pricing">Pricing</a><a href="/imadeit/">I Made It</a><a href="/imadeit/terms.html">Terms</a><a href="privacy.html">Privacy</a><a href="https://pagespeed.web.dev/analysis?url=https%3A%2F%2Fstreakbizsolutions.com%2F" target="_blank" rel="noopener">Test this site's speed</a>
     </nav>
   </div>
 </footer>
 
 <!-- phone book bar -->
 <div class="bar" id="bar">
-  <a href="#contact" class="btn btn-p">Book a free call</a>
+  <a href="start.html" class="btn btn-p">Start a project</a>
   <a href="tel:+18135863236" class="btn btn-g" aria-label="Call (813) 586-3236">Call</a>
 </div>
 
-<!--
-=============================================================================
-  GOOGLE ADS PAGE — HIDDEN / COMMENTED OUT
-  Original Streak Biz Solutions Google Ads landing page.
-  Uncomment and move to a separate file (e.g. ads.html) to restore.
-=============================================================================
-
-  [TICKER]
-  ★ More Calls. More Jobs. More Revenue.
-  ★ AI-Powered Google Ads For Trades & Service Businesses
-  ★ No Long Contracts
-  ★ Results In 30 Days Or Less
-
-  [HERO]
-  AI-Powered Advertising
-  Stop Losing Jobs To Your Competition
-  We run Google Ads for contractors, tradespeople, and service businesses —
-  powered by AI that works around the clock so you get more calls, more bookings, and more jobs.
-  Stats: 3X More Leads | 24/7 AI Monitoring | 30 Day Results Guarantee
-
-  [HOW IT WORKS]
-  01 - Tell Us About Your Business
-  02 - We Build & Launch Your Ads
-  03 - Answer Your Phone & Get Paid
-
-  [WHO WE WORK WITH]
-  Plumbers, Electricians, HVAC, Roofers, Landscapers, Contractors,
-  Cleaning Services, Auto Repair, Locksmiths
-
-  [WHY STREAK]
-  AI That Never Sleeps | Every Dollar Tracked | We Focus On Calls & Jobs | No Long Contracts
-
-  [TESTIMONIALS]
-  Mike T. — Tampa Bay Plumbing & Drain
-  "I was spending $800 a month on ads and getting maybe 2–3 calls a week.
-  Streak took over and within 30 days I was getting 12–15 calls a week from the same budget."
-
-  Carlos R. — Sunshine State HVAC
-  "Other agencies talked a lot and delivered little. Streak set everything up in a week
-  and the leads started coming in. My guys are booked out 3 weeks now."
-
-  [AUDIT FORM]
-  Business Name | Your Name | Phone | Email | Trade | Budget | Area | Website | Challenge
-  CTA: Get My Free Audit Now
-
-=============================================================================
--->
 
 <script>
 {
