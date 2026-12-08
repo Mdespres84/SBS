@@ -3,10 +3,10 @@
 <head>
 <meta charset="UTF-8" />
 <meta name="viewport" content="width=device-width, initial-scale=1" />
-<title>Mindhelm AI — AI Setup, Websites &amp; Fractional RevOps</title>
+<title>Mindhelm AI — AI Setup, Websites &amp; Automation</title>
 <meta name="claude:search" content="A one-page website for a small consulting business that sets up AI tools, builds websites and offers fractional revenue operations. Styled like a nautical chart, with a plotted course, depth soundings and a stippled compass rose, drawn behind the whole page, with a ship's course that follows the visitor down the page, an exploded view of the AI services stack, log entries that blow apart into particles, a plan that types itself, foil pricing cards, a lighthouse at the contact section, plus a split-flap headline, a before-and-after website slider and a pricing calculator." />
-<meta name="description" content="Practical AI setup for growing businesses in Tampa Bay and beyond: AI chatbots, automated follow-ups, Google Business Profile management, tool integrations and team training. Custom websites and booking sites. Fractional RevOps when you need it." />
-<meta property="og:title" content="Mindhelm AI — AI Setup, Websites & Fractional RevOps" />
+<meta name="description" content="Practical AI setup for growing businesses in Tampa Bay and beyond: AI chatbots, automated follow-ups, Google Business Profile management, tool integrations and team training. Custom websites and booking sites. Tools for RevOps teams." />
+<meta property="og:title" content="Mindhelm AI — AI Setup, Websites & Automation" />
 <meta property="og:description" content="Chatbots that answer customers, follow-ups that send themselves, and tools that finally talk to each other. Tampa, FL." />
 <meta property="og:type" content="website" />
 <meta name="theme-color" content="#eef1f6" media="(prefers-color-scheme: light)" />
@@ -362,6 +362,13 @@ body::after{content:"";position:fixed;inset:0;z-index:70;pointer-events:none;opa
   html{scroll-behavior:auto}
   *,*::before,*::after{animation:none!important;transition:none!important}
 }
+/* RevOps pointer strip */
+.rv-strip{padding-block:0 clamp(48px,6vw,80px)}
+.rv-in{display:flex;flex-wrap:wrap;align-items:center;justify-content:space-between;gap:14px 28px;padding:22px 26px;border:1px dashed var(--rule);border-radius:18px;background:color-mix(in srgb,var(--paper) 80%,transparent)}
+.rv-in p{color:var(--ink2);max-width:72ch}
+.rv-in b{color:var(--ink)}
+.rv-link{display:inline-flex;align-items:center;gap:8px;min-height:44px;font-weight:700;color:var(--mag-text);text-decoration:none}
+.rv-link:hover{text-decoration:underline;text-underline-offset:4px}
 </style>
 </head>
 <body>
@@ -375,15 +382,14 @@ body::after{content:"";position:fixed;inset:0;z-index:70;pointer-events:none;opa
       <li><a href="ai-ads.html">AI video ads</a></li>
       <li><a href="photos.html">Marketing photos</a></li>
       <li><a href="#websites">Websites</a></li>
-      <li><a href="#revops">RevOps</a></li>
-      <li><a href="#pricing">Pricing</a></li>
+      <li><a href="revops.html">RevOps</a></li>
       <li><a href="/imadeit/">I Made It</a></li>
     </ul></nav>
     <a href="start.html" class="btn btn-p">Start a project</a>
     <button class="burger" type="button" aria-label="Open menu" aria-expanded="false" aria-controls="mnav"><svg width="22" height="22" viewBox="0 0 22 22" aria-hidden="true"><path d="M3 6h16M3 11h16M3 16h16" stroke="currentColor" stroke-width="2.2" stroke-linecap="round"/></svg></button>
   </div>
   <nav class="mnav" id="mnav" aria-label="Menu" hidden>
-    <a href="#ai-setup">AI services</a><a href="ai-ads.html">AI video ads</a><a href="photos.html">Marketing photos</a><a href="#websites">Websites</a><a href="#revops">RevOps</a><a href="#pricing">Pricing</a><a href="/imadeit/">I Made It</a>
+    <a href="#ai-setup">AI services</a><a href="ai-ads.html">AI video ads</a><a href="photos.html">Marketing photos</a><a href="#websites">Websites</a><a href="revops.html">RevOps</a><a href="/imadeit/">I Made It</a>
     <a href="start.html" class="btn btn-p">Start a project</a>
   </nav>
 </header>
@@ -401,7 +407,7 @@ body::after{content:"";position:fixed;inset:0;z-index:70;pointer-events:none;opa
         <a href="#ai-setup" class="btn btn-g">See what we set up</a>
       </div>
       <ul class="facts">
-        <li><svg viewBox="0 0 16 16" aria-hidden="true"><circle cx="8" cy="8" r="6" fill="none" stroke="currentColor" stroke-width="2"/><circle cx="8" cy="8" r="2" fill="currentColor"/></svg>15+ years in revenue operations</li>
+        <li><svg viewBox="0 0 16 16" aria-hidden="true"><circle cx="8" cy="8" r="6" fill="none" stroke="currentColor" stroke-width="2"/><circle cx="8" cy="8" r="2" fill="currentColor"/></svg>15+ years building sales and ops systems</li>
         <li><svg viewBox="0 0 16 16" aria-hidden="true"><circle cx="8" cy="8" r="6" fill="none" stroke="currentColor" stroke-width="2"/><circle cx="8" cy="8" r="2" fill="currentColor"/></svg>No long-term contracts</li>
         <li><svg viewBox="0 0 16 16" aria-hidden="true"><circle cx="8" cy="8" r="6" fill="none" stroke="currentColor" stroke-width="2"/><circle cx="8" cy="8" r="2" fill="currentColor"/></svg>Remote, or on-site across Tampa Bay</li>
       </ul>
@@ -551,103 +557,27 @@ body::after{content:"";position:fixed;inset:0;z-index:70;pointer-events:none;opa
   </div>
 </section>
 
-<!-- REVOPS -->
-<section class="band" id="revops" aria-labelledby="rev-h">
+<!-- REVOPS: a quiet pointer to its own page -->
+<section class="rv-strip" aria-labelledby="rv-h">
   <div class="wrap">
-    <div class="svc-head">
-      <h2 id="rev-h">Fractional RevOps, when you're ready</h2>
-      <p class="lede">More than 15 years of revenue operations, in whatever CRM you run. No fixed playbook: we scope each engagement together in a conversation.</p>
-    </div>
-    <div class="grid3">
-      <div><h3>CRM and pipeline foundation</h3><p>Standardized pipeline stages with written definitions, required fields, and lifecycle mapping. Duplicate merges and data cleanup so your team stops second-guessing the numbers.</p></div>
-      <div><h3>Reporting and dashboards</h3><p>Dashboards built for the people who use them: leadership, sales managers, marketing, and reps. Real-time visibility instead of Monday-morning spreadsheets.</p></div>
-      <div><h3>Forecasting and attribution</h3><p>A forecast your leadership can trust, with gap-to-quota in plain view. Revenue tied back to source, campaign, and channel so spend decisions rest on data.</p></div>
-      <div><h3>Lead lifecycle and routing</h3><p>Clear lifecycle stages, automatic routing, and follow-up tasks so no lead sits unassigned while a competitor answers the phone.</p></div>
-      <div><h3>Sales process design</h3><p>A documented sales process your reps can follow, built around how your team actually sells.</p></div>
-      <div><h3>Governance and documentation</h3><p>Every process, definition, and workflow written down in a RunBook your team owns, so a future in-house hire walks into a system, not a mess.</p></div>
+    <div class="rv-in">
+      <p><b id="rv-h">Run revenue operations?</b> We build dashboards, integrations and automations for RevOps teams, and take on fractional RevOps case by case.</p>
+      <a href="revops.html" class="rv-link">RevOps tools <span aria-hidden="true">→</span></a>
     </div>
   </div>
 </section>
-
-<!-- PRICING -->
-<section class="band" id="pricing" aria-labelledby="pr-h">
-  <div class="wrap">
-    <div class="svc-head">
-      <h2 id="pr-h">RevOps pricing, up front</h2>
-      <p class="lede">AI setup and websites are scoped on a call. For RevOps work, use these as a starting point: every engagement is a conversation first, and the final scope and price are set together.</p>
-    </div>
-    <nav class="jump" aria-label="Pricing models"><a href="#pr-hourly">Hourly</a><a href="#pr-project">Projects</a><a href="#pr-monthly">Monthly retainers</a></nav>
-
-    <h3 class="ph" id="pr-hourly">Hourly <small>Estimate a month of work</small></h3>
-    <div>
-      <div class="calc">
-        <div>
-          <label for="hrs">Hours you expect each month</label>
-          <input class="range" type="range" id="hrs" min="2" max="40" step="1" value="12" />
-          <div class="scale" aria-hidden="true"><span style="left:0">2</span><span style="left:21.05%">10</span><span style="left:47.37%">20</span><span style="left:100%">40</span></div>
-          <ul class="tiers" id="tiers">
-            <li data-min="20"><b>Standard</b><span>20+ hours a month. Steady, ongoing work with predictable scope.</span><em>$150/hr</em></li>
-            <li data-min="10"><b>Mid-volume</b><span>10–19 hours a month. Regular work where scope varies week to week.</span><em>$165/hr</em></li>
-            <li data-min="0"><b>Low volume</b><span>Under 10 hours a month. Spot work, one-off asks, advisory sessions.</span><em>$185/hr</em></li>
-          </ul>
-        </div>
-        <div class="out">
-          <div style="display:flex;flex-direction:column;gap:6px">
-            <span class="sub" id="o-tier">Mid-volume at $165 an hour</span>
-            <span class="big" id="o-total">$1,980</span>
-            <span class="sub" style="font-weight:500;color:var(--ink2)">a month for <span id="o-hrs">12</span> hours, as an estimate</span>
-          </div>
-          <a href="start.html?service=RevOps%20consulting" class="btn btn-p" style="align-self:flex-start;margin-top:16px">Talk through the scope</a>
-        </div>
-      </div>
-      <p class="note">Minimum billing: 2 hours per engagement. Invoiced every two weeks. No travel time billed for remote work.</p>
-    </div>
-
-    <h3 class="ph" id="pr-project">Projects <small>Fixed price, one deliverable at a time</small></h3>
-    <div>
-      <div class="tbl">
-        <table class="stack-t">
-          <thead><tr><th>Deliverable</th><th class="n">Entry price</th><th class="n">Standard price</th><th class="n">Timeline</th></tr></thead>
-          <tbody>
-            <tr><td data-l="Deliverable">Dashboard build (per dashboard)</td><td class="n" data-l="Entry price">$800</td><td class="n" data-l="Standard price">$1,500</td><td class="n" data-l="Timeline">3–5 days</td></tr>
-            <tr><td data-l="Deliverable">Pipeline and forecast reporting system</td><td class="n" data-l="Entry price">$2,500</td><td class="n" data-l="Standard price">$4,000</td><td class="n" data-l="Timeline">7–10 days</td></tr>
-            <tr><td data-l="Deliverable">Lead lifecycle and funnel reporting</td><td class="n" data-l="Entry price">$1,800</td><td class="n" data-l="Standard price">$3,000</td><td class="n" data-l="Timeline">5–7 days</td></tr>
-            <tr><td data-l="Deliverable">Attribution model build</td><td class="n" data-l="Entry price">$2,000</td><td class="n" data-l="Standard price">$3,500</td><td class="n" data-l="Timeline">7–10 days</td></tr>
-            <tr><td data-l="Deliverable">CRM architecture and sales process design</td><td class="n" data-l="Entry price">$3,500</td><td class="n" data-l="Standard price">$5,000</td><td class="n" data-l="Timeline">10–14 days</td></tr>
-            <tr class="best"><td data-l="Deliverable"><span>Full RevOps foundation <span class="badge">Best value</span></span></td><td class="n" data-l="Entry price">$10,000</td><td class="n" data-l="Standard price">$15,000</td><td class="n" data-l="Timeline">30–45 days</td></tr>
-          </tbody>
-        </table>
-      </div>
-      <p class="note">Entry price for early-stage companies or limited budgets. Standard price for full-scope delivery. 50% deposit required to start. Balance due on delivery.</p>
-    </div>
-
-    <h3 class="ph" id="pr-monthly">Monthly retainers <small>Month-to-month</small></h3>
-    <div>
-      <div class="ret">
-        <div class="holo"><h3>Essentials</h3><div class="price">$1,500</div><div class="per">per month, about 10 hours</div>
-          <ul><li>Monthly reporting review</li><li>CRM governance and hygiene</li><li>1 dashboard refresh per month</li><li>Email support</li></ul></div>
-        <div class="rec holo"><h3>Growth <span class="badge">Recommended</span></h3><div class="price">$2,800</div><div class="per">per month, about 20 hours</div>
-          <ul><li>Everything in Essentials</li><li>Pipeline reporting and forecasting</li><li>CRM hygiene and data cleanup</li><li>Bi-weekly strategy sessions</li><li>Workflow audit and optimization</li></ul></div>
-        <div class="holo"><h3>Full fractional</h3><div class="price">$5,000</div><div class="per">per month, about 40 hours</div>
-          <ul><li>Everything in Growth</li><li>Full RevOps ownership</li><li>Leadership meeting attendance</li><li>Full build queue management</li><li>Attribution and funnel reporting</li><li>Priority response time</li></ul></div>
-      </div>
-      <p class="note">Month-to-month, no long-term contracts. Scope is agreed together before we start.</p>
-    </div>
-  </div>
-</section>
-
 
 <!-- FAQ: open questions -->
 <section class="band" aria-labelledby="faq-h">
   <div class="wrap">
     <h2 id="faq-h">Questions people ask first</h2>
     <div class="qa">
-      <div><h3>Do I have to sign a long-term contract?</h3><p>No. Retainers are month-to-month, and projects are scoped one piece at a time or as a package. You can start small and add more when the first piece is working.</p></div>
-      <div><h3>What does AI setup or a website cost?</h3><p>Both are scoped on a free call, because the price depends on what you need connected and built. You'll know the scope and the price before any work starts. RevOps pricing is listed above as a starting point.</p></div>
+      <div><h3>Do I have to sign a long-term contract?</h3><p>No. Work is scoped one piece at a time or as a package. You can start small and add more when the first piece is working.</p></div>
+      <div><h3>What does AI setup or a website cost?</h3><p>Both are scoped on a free call, because the price depends on what you need connected and built. You'll know the scope and the price before any work starts.</p></div>
       <div><h3>Do you work on-site or remotely?</h3><p>Remote by default. On-site help is available for businesses across Tampa Bay.</p></div>
       <div><h3>Which CRM and tools do you work with?</h3><p>Whatever you already run. We set up AI around your current CRM, inbox, calendar and forms instead of asking you to switch.</p></div>
       <div><h3>Do I own my website?</h3><p>Yes. Your site runs on low-cost hosting under your own domain, and you own the files and the address, with no lock-in.</p></div>
-      <div><h3>How do payment and billing work?</h3><p>Project work takes a 50% deposit to start, with the balance due on delivery. Hourly work is invoiced every two weeks, with a 2-hour minimum per engagement.</p></div>
+      <div><h3>How do payment and billing work?</h3><p>Project work takes a 50% deposit to start, with the balance due on delivery. The scope and price are agreed before anything starts.</p></div>
     </div>
   </div>
 </section>
@@ -661,7 +591,6 @@ body::after{content:"";position:fixed;inset:0;z-index:70;pointer-events:none;opa
       <p class="lede">Tell us where the hours are going and we'll shape the work around it, one piece at a time or as a package. No long-term commitment required.</p>
       <div class="cta-row">
         <a href="start.html" class="btn btn-p">Start a project</a>
-        <a href="start.html?service=RevOps%20consulting" class="btn btn-g">Ask about RevOps</a>
         <a href="tel:+18135863236" class="btn btn-g">Call (813) 586-3236</a>
         <a href="sms:+18135863236" class="btn btn-g">Text us</a>
       </div>
@@ -676,10 +605,10 @@ body::after{content:"";position:fixed;inset:0;z-index:70;pointer-events:none;opa
   <div class="wrap foot">
     <div>
       <a href="/" class="logo">Mindhelm<span>.</span></a>
-      <p style="margin-top:8px">AI setup, websites, AI video ads, marketing photos and fractional RevOps. Tampa, FL. © 2026 Mindhelm AI.</p>
+      <p style="margin-top:8px">AI setup, websites, AI video ads, marketing photos and tools for RevOps teams. Tampa, FL. © 2026 Mindhelm AI.</p>
     </div>
     <nav aria-label="Footer">
-      <a href="#ai-setup">AI services</a><a href="ai-ads.html">AI video ads</a><a href="photos.html">Marketing photos</a><a href="#websites">Websites</a><a href="#revops">RevOps</a><a href="#pricing">Pricing</a><a href="/imadeit/">I Made It</a><a href="privacy.html">Privacy</a><a href="https://pagespeed.web.dev/analysis?url=https%3A%2F%2Fstreakbizsolutions.com%2F" target="_blank" rel="noopener">Test this site's speed</a>
+      <a href="#ai-setup">AI services</a><a href="ai-ads.html">AI video ads</a><a href="photos.html">Marketing photos</a><a href="#websites">Websites</a><a href="revops.html">RevOps</a><a href="/imadeit/">I Made It</a><a href="privacy.html">Privacy</a><a href="https://pagespeed.web.dev/analysis?url=https%3A%2F%2Fstreakbizsolutions.com%2F" target="_blank" rel="noopener">Test this site's speed</a>
     </nav>
   </div>
 </footer>
@@ -899,14 +828,6 @@ const endDrag = () => { drag = false; pend = null; };
 ba.addEventListener('pointerup', endDrag); ba.addEventListener('pointercancel', endDrag);
 handle.addEventListener('keydown', e => { const v = +handle.getAttribute('aria-valuenow'), m = { ArrowLeft: -5, ArrowDown: -5, ArrowRight: 5, ArrowUp: 5, PageDown: -20, PageUp: 20 };
   if (e.key in m) { setPos(v + m[e.key]); e.preventDefault(); } else if (e.key === 'Home') { setPos(0); e.preventDefault(); } else if (e.key === 'End') { setPos(100); e.preventDefault(); } });
-
-/* ---------- hours calculator (range slider) ---------- */
-const hrs = $('#hrs'), tierEls = $$('#tiers li'), fmt = n => '$' + n.toLocaleString('en-US');
-function calc() { const h = +hrs.value, rate = h >= 20 ? 150 : h >= 10 ? 165 : 185, name = h >= 20 ? 'Standard' : h >= 10 ? 'Mid-volume' : 'Low volume';
-  $('#o-tier').textContent = `${name} at $${rate} an hour`; $('#o-total').textContent = fmt(h * rate); $('#o-hrs').textContent = h;
-  tierEls.forEach(li => li.classList.toggle('on', +li.dataset.min === (h >= 20 ? 20 : h >= 10 ? 10 : 0)));
-  hrs.style.setProperty('--f', ((h - 2) / 38 * 100) + '%'); hrs.setAttribute('aria-valuetext', `${h} hours, about ${fmt(h * rate)} a month`); }
-hrs.addEventListener('input', calc); calc();
 
 /* ---------- the voyage: chart behind the page, course that follows the reader ---------- */
 const voy = $('#voyage'), sea = $('#sea'), route = $('#route'), NS = 'http://www.w3.org/2000/svg';
@@ -1142,7 +1063,7 @@ if (!reduce) {
   $$('#voyage h2').forEach(h => { if (!h.children.length) dec.observe(h); });
 
   /* ---------- blocks wipe in from the left ---------- */
-  const wipes = $$('#websites .grid3 > div, #revops .grid3 > div, .qa > div');
+  const wipes = $$('#websites .grid3 > div, .qa > div');
   const wo = new IntersectionObserver(es => es.forEach(e => { if (!e.isIntersecting) return; wo.unobserve(e.target); e.target.classList.add('in'); }), { threshold: .2 });
   wipes.forEach((w, i) => { w.classList.add('wipe'); w.style.transitionDelay = (i % 3) * 90 + 'ms'; wo.observe(w); });
 }
