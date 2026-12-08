@@ -14,7 +14,7 @@
 <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns=%22http://www.w3.org/2000/svg%22 viewBox=%220 0 64 64%22%3E%3Crect width=%2264%22 height=%2264%22 rx=%2214%22 fill=%22%230e1a26%22/%3E%3Ccircle cx=%2232%22 cy=%2232%22 r=%2215%22 fill=%22none%22 stroke=%22%23ff6cb5%22 stroke-width=%225%22/%3E%3Ccircle cx=%2232%22 cy=%2232%22 r=%225%22 fill=%22%23fff%22/%3E%3C/svg%3E" />
 <link rel="preconnect" href="https://fonts.googleapis.com" />
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
-<link href="https://fonts.googleapis.com/css2?family=Archivo:wdth,wght@100..125,500..800&family=IBM+Plex+Mono:wght@500&family=Public+Sans:wght@400;500;600;700&display=swap" rel="stylesheet" />
+<link href="https://fonts.googleapis.com/css2?family=Archivo:wdth,wght@62..125,500..900&family=IBM+Plex+Mono:wght@500&family=Public+Sans:wght@400;500;600;700&display=swap" rel="stylesheet" />
 <style>
 /* VOICE   occasion: a confident, calm consultant's landing page that has to close
    IDEA    a nautical chart: Mindhelm takes the helm and plots the course from "today" to "handled"
@@ -177,31 +177,35 @@ h1{font-size:clamp(40px,5.4vw,74px);font-weight:800}
 .ba-tag{position:absolute;bottom:12px;padding:5px 11px;border-radius:999px;font-size:13px;font-weight:700;background:rgba(14,26,38,.8);color:#fff;pointer-events:none}
 .ba-tag-l{left:12px}.ba-tag-r{right:12px;background:#a3115e}
 .ba-cap{font-size:14px;color:var(--ink2);margin-top:12px}
+.ba-cap a{color:var(--mag);font-weight:700}
 @media (max-width:600px){.ba{aspect-ratio:4/3}.ba-tag{font-size:12px;padding:3px 8px;bottom:8px}}
-.ba-after{background:#0f3d4c;color:#eaf4f4;font-family:var(--text);padding:2.4cqw 4cqw}
-.m-nav{display:flex;align-items:center;gap:2.6cqw;font-size:1.5cqw;color:#bcd6d6}
-.m-nav b{color:#fff;font-size:2.1cqw;margin-right:auto}
-.m-btn{background:#ffc94a;color:#0f2a33;font-weight:700;padding:.7cqw 1.6cqw;border-radius:.8cqw}
-.m-btn.big{font-size:1.7cqw;padding:1.1cqw 2.4cqw}
-.m-hero{margin:4.5cqw 0 0;max-width:62%}
-.m-tag{display:inline-block;font-size:1.35cqw;color:#ffc94a}
-.m-h{font:800 4.8cqw/1.04 var(--display);letter-spacing:-.03em;color:#fff;margin-top:1.2cqw}
-.m-p{font-size:1.65cqw;color:#bcd6d6;margin-top:1.6cqw;line-height:1.5}
-.m-ctas{display:flex;gap:1.4cqw;align-items:center;margin-top:2.4cqw;font-size:1.5cqw}
-.m-ghost{border:1px solid rgba(255,255,255,.35);padding:1cqw 2cqw;border-radius:.8cqw}
-.m-cards{position:absolute;left:4cqw;right:4cqw;bottom:3cqw;display:grid;grid-template-columns:repeat(3,1fr);gap:1.6cqw}
-.m-cards div{background:rgba(255,255,255,.08);border-radius:1.2cqw;padding:1.6cqw;display:flex;flex-direction:column;gap:.4cqw}
-.m-cards b{font-size:1.6cqw;color:#fff}.m-cards span{font-size:1.3cqw;color:#ffc94a}
-.ba-before{background:#c0c0c0 repeating-linear-gradient(45deg,#c8c8c8 0 6px,#bdbdbd 6px 12px);font-family:"Times New Roman",Times,serif;color:#000;text-align:center;padding:2cqw 3cqw}
-.o-head{font-family:"Comic Sans MS","Comic Sans",cursive;font-size:3.6cqw;color:#0000cc;font-weight:700;text-shadow:2px 2px 0 #ffff00}
-.o-row{font-size:1.7cqw;margin-top:1.4cqw}.o-row span{color:#0000ee;text-decoration:underline}
-.o-body{background:#fff;border:3px ridge #888;margin:2cqw auto 0;width:78%;padding:2cqw}
-.o-construct{background:#ffff00;font-weight:700;font-size:1.8cqw;padding:.6cqw;border:2px dashed #000}
-.o-body p{font-size:1.8cqw;margin-top:1.4cqw;line-height:1.3;text-align:left}
-.o-call{color:#f00!important;font-weight:700;text-align:center!important;font-size:2.4cqw!important;animation:oblink 1.2s steps(1) 3}
-@keyframes oblink{50%{opacity:0}}
-.o-small{font-size:1.3cqw!important;font-style:italic}
-.o-counter{display:inline-block;margin-top:1.2cqw;font-size:1.4cqw;background:#000;color:#0f0;padding:.3cqw 1cqw;font-family:monospace}
+.ba-after{background:#1c2a2e linear-gradient(160deg,#f4a25a 0%,#e0662e 22%,#7a3a3a 48%,#1d3a44 74%,#0f2f38 100%);color:#fff;font-family:'Archivo',system-ui,sans-serif;padding:2.4cqw 4cqw}
+.ba-after::after{content:"";position:absolute;inset:0;background:linear-gradient(to top,rgba(10,20,24,.75),rgba(10,20,24,.1) 60%);pointer-events:none}
+.ba-after>*{position:relative;z-index:1}
+.t-nav{display:flex;align-items:center;gap:2.4cqw;font-size:1.45cqw;font-weight:650;color:rgba(255,255,255,.85)}
+.t-logo{display:flex;align-items:center;gap:.8cqw;margin-right:auto;color:#fff;font-size:2.1cqw;font-weight:850;font-stretch:68%;text-transform:uppercase;letter-spacing:.01em}
+.t-logo svg{width:2.6cqw;height:2.6cqw}
+.t-btn{background:#f05a1a;color:#fff;font-weight:750;padding:.8cqw 1.8cqw;border-radius:999px;box-shadow:0 1cqw 2.4cqw -1cqw rgba(240,90,26,.8)}
+.t-btn.big{font-size:1.7cqw;padding:1.2cqw 2.6cqw}
+.t-hero{position:absolute;left:4cqw;bottom:11cqw;max-width:60%}
+.t-h{font-size:8.6cqw;font-weight:850;font-stretch:68%;text-transform:uppercase;line-height:.88;letter-spacing:-.005em}
+.t-p{font-size:1.6cqw;line-height:1.45;color:rgba(255,255,255,.88);margin-top:1.8cqw;max-width:46cqw}
+.t-ctas{display:flex;gap:1.4cqw;align-items:center;margin-top:2.2cqw;font-size:1.5cqw;font-weight:750}
+.t-ghost{padding:1.2cqw 2.4cqw;border-radius:999px;box-shadow:inset 0 0 0 .15cqw rgba(255,255,255,.75);background:rgba(255,255,255,.12)}
+.t-chips{position:absolute;left:4cqw;right:4cqw;bottom:3.2cqw;display:flex;flex-wrap:wrap;gap:1cqw}
+.t-chips span{font-size:1.35cqw;font-weight:700;padding:.6cqw 1.5cqw;border-radius:999px;background:rgba(255,255,255,.14);border:1px solid rgba(255,255,255,.35)}
+.ba-before{background:#e9ebee;font-family:Helvetica,Arial,sans-serif;color:#1c1e21;padding:0}
+.f-top{display:flex;align-items:center;gap:2cqw;background:#fff;border-bottom:1px solid #ccd0d5;padding:1.6cqw 3cqw;font-size:1.5cqw;color:#606770}
+.f-top b{font-size:2.2cqw;color:#1c1e21}
+.f-search{margin-left:auto;background:#f0f2f5;border-radius:999px;padding:.7cqw 2cqw;color:#8a8d91}
+.f-feed{width:72%;margin:1.8cqw auto 0;display:grid;gap:1.4cqw}
+.f-post{background:#fff;border:1px solid #dddfe2;border-radius:.8cqw;padding:1.4cqw 1.8cqw}
+.f-who{display:flex;align-items:center;gap:.9cqw;font-size:1.35cqw;color:#606770}
+.f-who i{width:2.6cqw;height:2.6cqw;border-radius:50%;background:#c4c9d0}
+.f-who b{color:#1c1e21}
+.f-post p{font-size:1.65cqw;margin-top:.8cqw;line-height:1.35}
+.f-meta{font-size:1.25cqw;color:#8a8d91;margin-top:.8cqw;border-top:1px solid #ebedf0;padding-top:.7cqw}
+.f-new{justify-self:center;background:#1c1e21;color:#fff;font-size:1.3cqw;font-weight:700;padding:.6cqw 1.8cqw;border-radius:999px;margin-top:-.2cqw}
 
 /* lists of offers */
 .grid3{display:grid;gap:34px 40px;grid-template-columns:repeat(auto-fit,minmax(min(100%,300px),1fr));margin-top:48px}
@@ -520,33 +524,30 @@ body::after{content:"";position:fixed;inset:0;z-index:70;pointer-events:none;opa
       <p class="lede">Custom sites for small businesses, rentals and venues, built to load fast, look right on a phone and turn visitors into calls and bookings. Want a chatbot or automatic follow-ups on it? We build those in too.</p>
     </div>
     <div class="ba-wrap">
-      <div class="chrome" aria-hidden="true"><i></i><i></i><i></i><span>baysideplumbing.example</span></div>
+      <div class="chrome" aria-hidden="true"><i></i><i></i><i></i><span>tampa-dads-meetup.tampadads.workers.dev</span></div>
       <div class="ba" id="ba" style="--pos:50%">
         <div class="ba-pane ba-after" aria-hidden="true">
-          <div class="m-nav"><b>Bayside</b><span>Services</span><span>Reviews</span><span class="m-btn">Book now</span></div>
-          <div class="m-hero">
-            <div class="m-tag">★★★★★ 4.9 from 212 local reviews</div>
-            <div class="m-h">Fast, friendly plumbing across Tampa Bay.</div>
-            <div class="m-p">Same-day repairs, upfront pricing, and online booking in under a minute.</div>
-            <div class="m-ctas"><span class="m-btn big">Book a visit</span><span class="m-ghost">Call (555) 010-0199</span></div>
+          <div class="t-nav"><b class="t-logo"><svg viewBox="0 0 30 30"><rect width="30" height="30" rx="8" fill="#fff"/><path d="M6 21l6-10 4 6 3-4 5 8z" fill="#f05a1a"/></svg>Tampa Dads</b><span>Activities</span><span>Meetups</span><span>How it works</span><span class="t-btn">Host a meetup</span></div>
+          <div class="t-hero">
+            <div class="t-h">Dads need<br>friends too.</div>
+            <div class="t-p">Poker nights, dawn fishing, the climbing wall, a paddle through the mangroves, a cigar and a cold one. Meetups hosted by local dads, for local dads.</div>
+            <div class="t-ctas"><span class="t-btn big">+ Host a meetup</span><span class="t-ghost">See what's on</span></div>
           </div>
-          <div class="m-cards"><div><b>Leaks &amp; repairs</b><span>Same day</span></div><div><b>Water heaters</b><span>Install or fix</span></div><div><b>Drain cleaning</b><span>Fixed price</span></div></div>
+          <div class="t-chips"><span>Poker night</span><span>Fishing</span><span>Climbing</span><span>Kayaking</span><span>Biking</span><span>Gaming</span><span>Camping</span></div>
         </div>
         <div class="ba-pane ba-before" aria-hidden="true">
-          <div class="o-head">~*~ WELCOME TO BAYSIDE PLUMBING ~*~</div>
-          <div class="o-row"><span>Home</span> | <span>About Us</span> | <span>Services</span> | <span>Guestbook</span> | <span>Links</span></div>
-          <div class="o-body">
-            <div class="o-construct">🚧 This page is under construction! 🚧</div>
-            <p>We are a family owned plumbing company. Please call us for all of your plumbing needs!!! We do leaks, drains, water heaters and more.</p>
-            <p class="o-call">CALL TODAY: 555-010-0199</p>
-            <p class="o-small">Best viewed in Internet Explorer at 800x600</p>
-            <div class="o-counter">Visitors: <span>000412</span></div>
+          <div class="f-top"><b>Dads group</b><span>94K members</span><span class="f-search">Search this group</span></div>
+          <div class="f-feed">
+            <div class="f-post"><div class="f-who"><i></i><b>Member</b><span>3 d</span></div><p>Anyone in Tampa want to grab a beer this week?? Comment below</p><div class="f-meta">2 comments</div></div>
+            <div class="f-post"><div class="f-who"><i></i><b>Member</b><span>5 d</span></div><p>poker at my place friday, who's in? DM me for the address</p><div class="f-meta">7 comments · <u>View more comments</u></div></div>
+            <div class="f-post"><div class="f-who"><i></i><b>Member</b><span>1 w</span></div><p>Was the fishing trip saturday or sunday? Can't find the post</p><div class="f-meta">1 comment</div></div>
+            <div class="f-new">↑ 186 new posts</div>
           </div>
         </div>
         <div class="ba-line"><button class="ba-handle" type="button" role="slider" aria-label="Compare the old and new website" aria-valuemin="0" aria-valuemax="100" aria-valuenow="50" aria-valuetext="50% old site"><span aria-hidden="true">‹</span><span aria-hidden="true">›</span></button></div>
         <span class="ba-tag ba-tag-l">Before</span><span class="ba-tag ba-tag-r">After</span>
       </div>
-      <p class="ba-cap">Drag or use the arrow keys to compare. A sample redesign for a made-up local business.</p>
+      <p class="ba-cap">Drag or use the arrow keys to compare. Tampa Dads Meetups: meetups that used to get buried in a busy group feed now have a site of their own. <a href="https://tampa-dads-meetup.tampadads.workers.dev/" target="_blank" rel="noopener">Visit the live site</a></p>
     </div>
     <div class="grid3">
       <div><h3>Small-business websites</h3><p>A fast, phone-friendly site built around your services, your area and how customers reach you. Designed for your business, not pulled from a template.</p></div>
