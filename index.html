@@ -14,7 +14,7 @@
 <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns=%22http://www.w3.org/2000/svg%22 viewBox=%220 0 64 64%22%3E%3Crect width=%2264%22 height=%2264%22 rx=%2214%22 fill=%22%230b0e15%22/%3E%3Ctext x=%2214%22 y=%2246%22 font-family=%22Arial,sans-serif%22 font-weight=%22900%22 font-size=%2240%22 fill=%22%23fff%22%3ES%3C/text%3E%3Ccircle cx=%2248%22 cy=%2243%22 r=%225%22 fill=%22%23f97316%22/%3E%3C/svg%3E" />
 <link rel="preconnect" href="https://fonts.googleapis.com" />
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
-<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800;900&family=IBM+Plex+Mono:wght@500&family=Archivo:wdth,wght@62..100,600..900&display=swap" rel="stylesheet" />
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800;900&family=IBM+Plex+Mono:wght@500&display=swap" rel="stylesheet" />
 <style>
 /* VOICE   occasion: a confident, calm consultant's landing page that has to close
    IDEA    a nautical chart: Mindhelm takes the helm and plots the course from "today" to "handled"
@@ -180,21 +180,8 @@ h1{font-size:clamp(40px,5.4vw,74px);font-weight:800;letter-spacing:-.045em}
 .ba-cap{font-size:14px;color:var(--ink2);margin-top:12px}
 .ba-cap a{color:var(--mag-text);font-weight:700}
 @media (max-width:600px){.ba{aspect-ratio:4/3}.ba-tag{font-size:12px;padding:3px 8px;bottom:8px}}
-.ba-after{background:#1c2a2e linear-gradient(160deg,#f4a25a 0%,#e0662e 22%,#7a3a3a 48%,#1d3a44 74%,#0f2f38 100%);color:#fff;font-family:'Archivo',system-ui,sans-serif;padding:2.4cqw 4cqw}
-.ba-after::after{content:"";position:absolute;inset:0;background:linear-gradient(to top,rgba(10,20,24,.75),rgba(10,20,24,.1) 60%);pointer-events:none}
-.ba-after>*{position:relative;z-index:1}
-.t-nav{display:flex;align-items:center;gap:2.4cqw;font-size:1.45cqw;font-weight:650;color:rgba(255,255,255,.85)}
-.t-logo{display:flex;align-items:center;gap:.8cqw;margin-right:auto;color:#fff;font-size:2.1cqw;font-weight:850;font-stretch:68%;text-transform:uppercase;letter-spacing:.01em}
-.t-logo svg{width:2.6cqw;height:2.6cqw}
-.t-btn{background:#f05a1a;color:#fff;font-weight:750;padding:.8cqw 1.8cqw;border-radius:999px;box-shadow:0 1cqw 2.4cqw -1cqw rgba(240,90,26,.8)}
-.t-btn.big{font-size:1.7cqw;padding:1.2cqw 2.6cqw}
-.t-hero{position:absolute;left:4cqw;bottom:11cqw;max-width:60%}
-.t-h{font-size:8.6cqw;font-weight:850;font-stretch:68%;text-transform:uppercase;line-height:.88;letter-spacing:-.005em}
-.t-p{font-size:1.6cqw;line-height:1.45;color:rgba(255,255,255,.88);margin-top:1.8cqw;max-width:46cqw}
-.t-ctas{display:flex;gap:1.4cqw;align-items:center;margin-top:2.2cqw;font-size:1.5cqw;font-weight:750}
-.t-ghost{padding:1.2cqw 2.4cqw;border-radius:999px;box-shadow:inset 0 0 0 .15cqw rgba(255,255,255,.75);background:rgba(255,255,255,.12)}
-.t-chips{position:absolute;left:4cqw;right:4cqw;bottom:3.2cqw;display:flex;flex-wrap:wrap;gap:1cqw}
-.t-chips span{font-size:1.35cqw;font-weight:700;padding:.6cqw 1.5cqw;border-radius:999px;background:rgba(255,255,255,.14);border:1px solid rgba(255,255,255,.35)}
+.ba-after{background:#16181c}
+.ba-after img{display:block;width:100%;height:100%;object-fit:cover;object-position:top left;pointer-events:none}
 .ba-before{background:#e9ebee;font-family:Helvetica,Arial,sans-serif;color:#1c1e21;padding:0}
 .f-top{display:flex;align-items:center;gap:2cqw;background:#fff;border-bottom:1px solid #ccd0d5;padding:1.6cqw 3cqw;font-size:1.5cqw;color:#606770}
 .f-top b{font-size:2.2cqw;color:#1c1e21}
@@ -530,13 +517,7 @@ body::after{content:"";position:fixed;inset:0;z-index:70;pointer-events:none;opa
       <div class="chrome" aria-hidden="true"><i></i><i></i><i></i><span>tampa-dads-meetup.tampadads.workers.dev</span></div>
       <div class="ba" id="ba" style="--pos:50%">
         <div class="ba-pane ba-after" aria-hidden="true">
-          <div class="t-nav"><b class="t-logo"><svg viewBox="0 0 30 30"><rect width="30" height="30" rx="8" fill="#fff"/><path d="M6 21l6-10 4 6 3-4 5 8z" fill="#f05a1a"/></svg>Tampa Dads</b><span>Activities</span><span>Meetups</span><span>How it works</span><span class="t-btn">Host a meetup</span></div>
-          <div class="t-hero">
-            <div class="t-h">Dads need<br>friends too.</div>
-            <div class="t-p">Poker nights, dawn fishing, the climbing wall, a paddle through the mangroves, a cigar and a cold one. Meetups hosted by local dads, for local dads.</div>
-            <div class="t-ctas"><span class="t-btn big">+ Host a meetup</span><span class="t-ghost">See what's on</span></div>
-          </div>
-          <div class="t-chips"><span>Poker night</span><span>Fishing</span><span>Climbing</span><span>Kayaking</span><span>Biking</span><span>Gaming</span><span>Camping</span></div>
+          <img src="images/tampa-dads-after.jpg" alt="" width="1376" height="774" loading="lazy" decoding="async">
         </div>
         <div class="ba-pane ba-before" aria-hidden="true">
           <div class="f-top"><b>Dads group</b><span>94K members</span><span class="f-search">Search this group</span></div>
