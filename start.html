@@ -168,7 +168,7 @@ body::after{content:"";position:fixed;inset:0;z-index:70;pointer-events:none;opa
 </header>
 
 <main id="top" tabindex="-1" class="form-wrap">
-  <p class="preview" id="previewNote" hidden>Preview: this form isn't connected yet, so pressing Send stores nothing.</p>
+  <p class="preview" id="previewNote" hidden>Pressing Send opens your email app with your answers filled in, addressed to hello@streakbizsolutions.com. Press Send there to finish, and attach any photos to that email.</p>
 
   <section id="formView">
     <p class="kicker">Start a project</p>
@@ -308,7 +308,7 @@ body::after{content:"";position:fixed;inset:0;z-index:70;pointer-events:none;opa
   <section class="done" id="doneView" tabindex="-1" aria-live="polite">
     <h2>Got it, thanks.</h2>
     <p>Mike will reply within one business day with next steps. If it's urgent, call or text <a href="tel:+18135863236">(813) 586-3236</a>.</p>
-    <p class="preview" id="donePreview" hidden>Preview: nothing was sent.</p>
+    <p class="preview" id="donePreview" hidden>Your email app should have opened with your request. Press Send there to finish. If it didn't open, email <a href="mailto:hello@streakbizsolutions.com">hello@streakbizsolutions.com</a> or call or text <a href="tel:+18135863236">(813) 586-3236</a>.</p>
     <p><a href="index.html">Back to the home page</a></p>
   </section>
 </main>
@@ -320,7 +320,7 @@ body::after{content:"";position:fixed;inset:0;z-index:70;pointer-events:none;opa
       <p style="margin-top:8px">AI setup, websites, AI video ads, marketing photos and fractional RevOps. Tampa, FL. © 2026 Mindhelm AI.</p>
     </div>
     <nav aria-label="Footer">
-      <a href="index.html#ai-setup">AI services</a><a href="ai-ads.html">AI video ads</a><a href="photos.html">Marketing photos</a><a href="index.html#websites">Websites</a><a href="index.html#revops">RevOps</a><a href="index.html#pricing">Pricing</a><a href="start.html">Start a project</a><a href="/imadeit/terms.html">Terms</a><a href="privacy.html">Privacy</a>
+      <a href="index.html#ai-setup">AI services</a><a href="ai-ads.html">AI video ads</a><a href="photos.html">Marketing photos</a><a href="index.html#websites">Websites</a><a href="index.html#revops">RevOps</a><a href="index.html#pricing">Pricing</a><a href="start.html">Start a project</a><a href="privacy.html">Privacy</a>
     </nav>
   </div>
 </footer>
@@ -345,7 +345,7 @@ const photosIn = document.getElementById('photos');
 const thumbs = document.getElementById('thumbs');
 let photos = [];
 
-if (!LIVE) document.getElementById('previewNote').hidden = false;
+if (!LIVE) { document.getElementById('previewNote').hidden = false; document.getElementById('uploadRow').hidden = true; }
 
 // Pre-pick a service from the link, e.g. /start?service=Marketing%20photos
 const pre = new URLSearchParams(location.search).get('service');
@@ -436,7 +436,18 @@ f.addEventListener('submit', async (e) => {
       // text/plain avoids a CORS preflight; Apps Script reads the JSON body.
       await fetch(ENDPOINT, { method: 'POST', mode: 'no-cors', headers: { 'Content-Type': 'text/plain;charset=utf-8' }, body: JSON.stringify(data) });
     } else {
-      await new Promise(r => setTimeout(r, 600));
+      // Not connected yet: hand the answers to the visitor's email app (bots that fill the hidden field get nothing).
+      if (!data.hp) {
+        const LABELS = { service: 'Service', lane: 'Business type', business: 'Business', location: 'Area', website: 'Website or social',
+          ad_promote: 'Ads should promote', ad_channels: 'Ad channels', ad_footage: 'Photos or video', photo_subject: 'Photos should show',
+          photo_styles: 'Photo styles', photo_count: 'How many images', photo_use: 'Where used', site_current: 'Current site', site_goal: 'Site goal',
+          ops_team: 'Team size', ops_tools: 'Tools', ops_problem: 'Biggest problem', gbp_link: 'Google profile', notes: 'Great result',
+          timing: 'Start', heard: 'Heard about us', name: 'Name', email: 'Email', phone: 'Phone' };
+        const lines = Object.entries(LABELS).filter(([k]) => data[k] && String(data[k]).length).map(([k, l]) => l + ': ' + [].concat(data[k]).join(', '));
+        lines.push('OK to text: ' + (data.sms_consent ? 'Yes' : 'No'), 'Understands AI-made work is labeled: Yes', 'Source: ' + data.source);
+        location.href = 'mailto:hello@streakbizsolutions.com?subject=' + encodeURIComponent('Start a project: ' + data.service + ' for ' + data.business) + '&body=' + encodeURIComponent(lines.join('\n'));
+      }
+      document.querySelector('#doneView h2').textContent = 'Almost done.';
       document.getElementById('donePreview').hidden = false;
     }
     document.getElementById('formView').hidden = true;
