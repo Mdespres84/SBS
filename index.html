@@ -4,7 +4,7 @@
 <meta charset="UTF-8" />
 <meta name="viewport" content="width=device-width, initial-scale=1" />
 <title>Mindhelm AI — AI Setup, Websites &amp; Fractional RevOps</title>
-<meta name="claude:search" content="A one-page website for a small consulting business that sets up AI tools, builds websites and offers fractional revenue operations. Styled like a nautical chart, with a plotted course, depth soundings and a stippled compass rose, drawn behind the whole page, with a ship's course that follows the visitor down the page, plus a split-flap headline, a ship's log with a before-and-after switch, a before-and-after website slider and a pricing calculator." />
+<meta name="claude:search" content="A one-page website for a small consulting business that sets up AI tools, builds websites and offers fractional revenue operations. Styled like a nautical chart, with a plotted course, depth soundings and a stippled compass rose, drawn behind the whole page, with a ship's course that follows the visitor down the page, an exploded view of the AI services stack, log entries that blow apart into particles, a plan that types itself, foil pricing cards, a lighthouse at the contact section, plus a split-flap headline, a before-and-after website slider and a pricing calculator." />
 <meta name="description" content="Practical AI setup for growing businesses in Tampa Bay and beyond: AI chatbots, automated follow-ups, Google Business Profile management, tool integrations and team training. Custom websites and booking sites. Fractional RevOps when you need it." />
 <meta property="og:title" content="Mindhelm AI — AI Setup, Websites & Fractional RevOps" />
 <meta property="og:description" content="Chatbots that answer customers, follow-ups that send themselves, and tools that finally talk to each other. Tampa, FL." />
@@ -311,7 +311,62 @@ footer :focus-visible{outline-color:var(--night-mag)}
 .bar .btn-g{flex:0 0 auto;padding:0 22px}
 @media (max-width:760px){html{scroll-padding-bottom:84px}.bar{display:flex}footer{padding-bottom:calc(96px + env(safe-area-inset-bottom,0px))}}
 
+/* ===== bold effects ===== */
+/* film grain over the whole page */
+body::after{content:"";position:fixed;inset:0;z-index:70;pointer-events:none;opacity:.05;background:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='180' height='180'%3E%3Cfilter id='n'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='.85' numOctaves='3' stitchTiles='stitch'/%3E%3CfeColorMatrix values='0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 .9 0'/%3E%3C/filter%3E%3Crect width='100%25' height='100%25' filter='url(%23n)'/%3E%3C/svg%3E")}
+/* particles: log entries that blow apart, bursts at buoys and the anchor */
+.fx{position:fixed;inset:0;width:100%;height:100%;pointer-events:none;z-index:65}
+.log li.dust .e{visibility:hidden}
+.log.with .e{opacity:.55}
+/* exploded view of the AI stack */
+.xv{position:relative;height:250vh;margin-top:8px}
+.xv-in{position:sticky;top:var(--nav);height:calc(100svh - var(--nav));display:flex;flex-direction:column;align-items:center;justify-content:center;gap:6px}
+.xv-fig{position:relative;width:min(100%,920px);height:min(74svh,660px)}
+.xv-stage{--s:clamp(118px,24vw,240px);position:absolute;left:34%;top:52%;width:0;height:0;transform-style:preserve-3d;transform:rotateX(58deg) rotateZ(var(--rz,-38deg))}
+.plate{position:absolute;left:calc(var(--s) / -2);top:calc(var(--s) / -2);width:var(--s);height:var(--s);display:grid;place-items:center;border:2px solid var(--ink);border-radius:14px;background:var(--paper);box-shadow:7px 7px 0 var(--water2);transform:translateZ(var(--z,0px))}
+.plate svg{width:44%;height:auto;color:var(--ink)}
+.plate:last-child{border-color:var(--mag)}
+.xv-lines{position:absolute;inset:0;width:100%;height:100%;overflow:visible;pointer-events:none}
+.xv-lines line{stroke:var(--ink2);stroke-width:1.5;stroke-dasharray:3 4}
+.xv-lines circle{fill:var(--mag)}
+.xv-labels{position:absolute;left:62%;right:0;top:0;margin:0;padding:0;list-style:none}
+.xv-labels li{position:absolute;left:0;top:0;font:700 clamp(14px,1.6vw,19px)/1.2 var(--display);font-stretch:106%;white-space:nowrap}
+.xv-labels small{display:block;font:500 13px var(--mono);color:var(--ink2);margin-bottom:2px}
+.xv-cap{font-weight:700;color:var(--ink2);text-align:center;min-height:1.6em}
+@media (max-width:899px){.xv-stage{left:30%}.xv-labels{left:57%}.xv-labels li{white-space:normal;width:40vw}}
+/* the plan that types itself */
+.term{margin:40px 0 0;background:var(--night);color:#cfe3f2;border-radius:18px;padding:18px 22px;font:500 clamp(12.5px,1.35vw,15px)/1.75 var(--mono);white-space:pre-wrap;min-height:calc(6 * 1.75em + 36px)}
+.term b{color:var(--night-mag);font-weight:500}
+.term .cur{display:inline-block;width:.6em;height:1.15em;margin-left:2px;background:#cfe3f2;vertical-align:-3px;animation:blink 1s steps(1) infinite}
+@keyframes blink{50%{opacity:0}}
+.wps{margin-top:16px}
+.wps.build li{opacity:0;transform:translateY(16px);clip-path:inset(0 0 100% 0);transition:opacity .45s,transform .55s cubic-bezier(.2,.8,.2,1),clip-path .55s cubic-bezier(.6,0,.2,1)}
+.wps.build li.in{opacity:1;transform:none;clip-path:inset(-20px -40px -20px -20px)}
+/* website: the screen tilts up and zooms in */
+.ba-wrap{transform-origin:50% 100%;will-change:transform}
+.chrome{display:flex;align-items:center;gap:7px;height:38px;padding:0 14px;background:var(--tile);border-radius:20px 20px 0 0}
+.chrome i{width:11px;height:11px;border-radius:50%;background:#ff6159}.chrome i+i{background:#ffbd2e}.chrome i+i+i{background:#28c941}
+.chrome span{margin-left:10px;font:500 12px var(--mono);color:var(--tile-ink);opacity:.75;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.chrome+.ba{border-radius:0 0 20px 20px;border-top:0}
+/* wipes: blocks revealed left to right */
+.wipe{clip-path:inset(0 100% 0 0);transition:clip-path .8s cubic-bezier(.6,0,.2,1)}
+.wipe.in{clip-path:inset(-10px -10px -10px -10px)}
+/* foil pricing cards that tilt with the pointer */
+.holo{transform:perspective(900px) rotateX(var(--rx,0deg)) rotateY(var(--ry,0deg));transition:transform .5s cubic-bezier(.2,.8,.2,1)}
+.holo.live{transition:transform .08s linear}
+.holo::before,.holo::after{content:"";position:absolute;inset:0;border-radius:inherit;pointer-events:none}
+.holo::before{background:linear-gradient(115deg,transparent 28%,rgba(255,64,170,var(--fo,.13)) 40%,rgba(60,200,255,var(--fo,.13)) 50%,rgba(255,214,60,var(--fo,.13)) 60%,transparent 72%);background-size:300% 300%;background-position:var(--mx,50%) var(--my,50%)}
+.holo::after{background:radial-gradient(circle at var(--gx,50%) var(--gy,50%),rgba(255,255,255,.5),transparent 42%);opacity:var(--go,0);transition:opacity .3s}
+.ret>div.rec{--fo:.24}
+@media not ((hover:hover) and (pointer:fine)){.holo::before{animation:foil 7s ease-in-out infinite alternate}}
+@keyframes foil{from{background-position:0% 30%}to{background-position:100% 70%}}
+/* lighthouse at the berth */
+.berth{overflow:hidden;isolation:isolate}
+.berth>canvas{position:absolute;inset:0;width:100%;height:100%;z-index:-1}
+
 @media (prefers-reduced-motion:reduce){
+  .xv{height:auto}.xv-in{position:relative;top:auto;height:auto;padding:20px 0}
+
   html{scroll-behavior:auto}
   *,*::before,*::after{animation:none!important;transition:none!important}
 }
@@ -395,6 +450,16 @@ footer :focus-visible{outline-color:var(--night-mag)}
       <h2 id="ai-h">Practical AI for your business</h2>
       <p class="lede">We set up AI tools that fit how you already work, connect them to the software you use, and train your team. Remote by default, with on-site help for Tampa Bay businesses. You get working systems, not a slide deck.</p>
     </div>
+    <div class="xv" id="xv">
+      <div class="xv-in">
+        <div class="xv-fig" aria-hidden="true">
+          <div class="xv-stage" id="xv-stage"></div>
+          <svg class="xv-lines" id="xv-lines"></svg>
+          <ol class="xv-labels" id="xv-labels"></ol>
+        </div>
+        <p class="xv-cap" id="xv-cap" aria-hidden="true">Six parts, one system. Keep scrolling to take it apart.</p>
+      </div>
+    </div>
     <ul class="svc">
       <li>
         <svg viewBox="0 0 80 80" aria-hidden="true"><path d="M32 70h16l-3-40h-10z" fill="none" stroke="currentColor" stroke-width="3" stroke-linejoin="round"/><rect x="33" y="20" width="14" height="10" rx="2" fill="none" stroke="currentColor" stroke-width="3"/><path d="M40 12v8" stroke="currentColor" stroke-width="3"/><path d="M50 25l18-8M50 25l18 8M30 25l-18-8M30 25l-18 8" stroke="var(--mag)" stroke-width="3" stroke-linecap="round"/><path d="M24 70h32" stroke="currentColor" stroke-width="3" stroke-linecap="round"/></svg>
@@ -437,6 +502,7 @@ footer :focus-visible{outline-color:var(--night-mag)}
       <h2 id="how-h">From the first call to running on its own</h2>
       <p class="lede">Every engagement starts with a conversation. We shape the work around where your hours go, one piece at a time or as a package.</p>
     </div>
+    <pre class="term" id="term" aria-hidden="true"></pre>
     <ol class="wps">
       <li><span class="n" aria-hidden="true">1</span><span class="when">Free</span><h3>Talk it through</h3><p>A call about where the hours go: the questions your team answers all day, the follow-ups that slip, the tools that don't talk to each other.</p></li>
       <li><span class="n" aria-hidden="true">2</span><span class="when">Before any work starts</span><h3>Agree on the plan</h3><p>We scope the work together and settle the price before anything starts. No long-term contract.</p></li>
@@ -454,6 +520,7 @@ footer :focus-visible{outline-color:var(--night-mag)}
       <p class="lede">Custom sites for small businesses, rentals and venues, built to load fast, look right on a phone and turn visitors into calls and bookings. Want a chatbot or automatic follow-ups on it? We build those in too.</p>
     </div>
     <div class="ba-wrap">
+      <div class="chrome" aria-hidden="true"><i></i><i></i><i></i><span>baysideplumbing.example</span></div>
       <div class="ba" id="ba" style="--pos:50%">
         <div class="ba-pane ba-after" aria-hidden="true">
           <div class="m-nav"><b>Bayside</b><span>Services</span><span>Reviews</span><span class="m-btn">Book now</span></div>
@@ -572,11 +639,11 @@ footer :focus-visible{outline-color:var(--night-mag)}
     <h3 class="ph" id="pr-monthly">Monthly retainers <small>Month-to-month</small></h3>
     <div>
       <div class="ret">
-        <div><h3>Essentials</h3><div class="price">$1,500</div><div class="per">per month, about 10 hours</div>
+        <div class="holo"><h3>Essentials</h3><div class="price">$1,500</div><div class="per">per month, about 10 hours</div>
           <ul><li>Monthly reporting review</li><li>CRM governance and hygiene</li><li>1 dashboard refresh per month</li><li>Email support</li></ul></div>
-        <div class="rec"><h3>Growth <span class="badge">Recommended</span></h3><div class="price">$2,800</div><div class="per">per month, about 20 hours</div>
+        <div class="rec holo"><h3>Growth <span class="badge">Recommended</span></h3><div class="price">$2,800</div><div class="per">per month, about 20 hours</div>
           <ul><li>Everything in Essentials</li><li>Pipeline reporting and forecasting</li><li>CRM hygiene and data cleanup</li><li>Bi-weekly strategy sessions</li><li>Workflow audit and optimization</li></ul></div>
-        <div><h3>Full fractional</h3><div class="price">$5,000</div><div class="per">per month, about 40 hours</div>
+        <div class="holo"><h3>Full fractional</h3><div class="price">$5,000</div><div class="per">per month, about 40 hours</div>
           <ul><li>Everything in Growth</li><li>Full RevOps ownership</li><li>Leadership meeting attendance</li><li>Full build queue management</li><li>Attribution and funnel reporting</li><li>Priority response time</li></ul></div>
       </div>
       <p class="note">Month-to-month, no long-term contracts. Scope is agreed together before we start.</p>
@@ -604,6 +671,7 @@ footer :focus-visible{outline-color:var(--night-mag)}
 <section class="band" id="contact" aria-labelledby="c-h">
   <div class="wrap">
     <div class="berth">
+      <canvas id="beam" aria-hidden="true"></canvas>
       <h2 id="c-h">Let's put AI to work for you</h2>
       <p class="lede">Tell us where the hours are going and we'll shape the work around it, one piece at a time or as a package. No long-term commitment required.</p>
       <div class="cta-row">
@@ -948,7 +1016,7 @@ function layoutVoyage(force) {
   const wr = $('.wrap', voy), wc = getComputedStyle(wr), rr = wr.getBoundingClientRect();
   const cl = rr.left - vr.left + parseFloat(wc.paddingLeft), cr = rr.right - vr.left - parseFloat(wc.paddingRight);
   const alt = innerWidth >= 900, laneL = Math.max(14, cl / 2), laneR = W - laneL;
-  V = { W, H, cl, cr, alt, laneL, laneR, top: vr.top + scrollY };
+  V = { W, H, cl, cr, alt, laneL, laneR, top: vr.top + scrollY, left: vr.left + scrollX, last: V ? V.last : 0, armed: V ? V.armed : false };
   const key = [W, Math.round(H / 240), Math.round(cl), document.documentElement.dataset.theme || '', matchMedia('(prefers-color-scheme: dark)').matches].join();
   if (force || key !== seaKey) { seaKey = key; drawSea(); }
   /* the course: down one margin, across in the gap between sections, down the other, into the berth */
@@ -963,7 +1031,7 @@ function layoutVoyage(force) {
       const nx = secs[i + 1], yA = sc.bot - sc.pb * .55, yB = nx.top + nx.pt * .45;
       if (alt) { const x2 = side ? laneL : laneR, ym = (yA + yB) / 2; d += ` L${x} ${yA} C${x} ${ym} ${x2} ${ym} ${x2} ${yB}`; side ^= 1; }
     } else {
-      const ey = bt + 64, ex = side ? br + 12 : bl - 12; end = { x: ex, y: ey, side };
+      const ey = bt + 64, ex = side ? br + 12 : bl - 12; end = { x: ex, y: ey, side }; V.end = end;
       d += ` L${x} ${ey - 34} Q${x} ${ey} ${ex} ${ey}`;
     }
   });
@@ -1007,14 +1075,176 @@ function updateVoyage() {
     const ang = len < 6 ? 180 : Math.atan2(p.y - q.y, p.x - q.x) * 180 / Math.PI + 90;
     vessel.setAttribute('transform', `translate(${p.x.toFixed(1)} ${p.y.toFixed(1)}) rotate(${ang.toFixed(1)})`); }
   buoys.forEach(b => b.g.classList.toggle('on', len >= b.len - 1));
+  if (V.armed && !reduce && len >= total - 2 && V.last < total - 2) burst(V.end.x + V.left, V.end.y + V.top, 90);
+  V.last = len; V.armed = true;
   svcEls.forEach((li, i) => li.classList.toggle('lit', reduce || y >= lits[i]));
 }
-addEventListener('scroll', () => { if (!vRaf) vRaf = requestAnimationFrame(updateVoyage); }, { passive: true });
+addEventListener('scroll', () => { if (!vRaf) vRaf = requestAnimationFrame(() => { updateVoyage(); updateXV(); updateScreen(); }); }, { passive: true });
 let vT; const relayout = force => { clearTimeout(vT); vT = setTimeout(() => layoutVoyage(force), 150); };
 new ResizeObserver(() => relayout(false)).observe(voy);
 matchMedia('(prefers-color-scheme: dark)').addEventListener('change', () => relayout(true));
 new MutationObserver(() => relayout(true)).observe(document.documentElement, { attributes: true, attributeFilter: ['data-theme'] });
 (document.fonts && document.fonts.ready ? document.fonts.ready : Promise.resolve()).then(() => layoutVoyage(false));
+
+/* ---------- particles: one overlay canvas, particles kept in page coordinates so they stay put while you scroll ---------- */
+const fx = document.createElement('canvas'); fx.className = 'fx'; fx.setAttribute('aria-hidden', 'true'); document.body.append(fx);
+const fctx = fx.getContext('2d'); let parts = [], fxRaf = 0, fdpr = 1;
+const sizeFx = () => { fdpr = Math.min(2, devicePixelRatio || 1); fx.width = innerWidth * fdpr; fx.height = innerHeight * fdpr; };
+sizeFx(); addEventListener('resize', sizeFx);
+function fxLoop() {
+  fxRaf = 0; fctx.setTransform(fdpr, 0, 0, fdpr, 0, 0); fctx.clearRect(0, 0, innerWidth, innerHeight);
+  const sx = scrollX, sy = scrollY;
+  parts = parts.filter(q => {
+    if (q.d > 0) q.d--; else { q.x += q.vx; q.y += q.vy; q.vx *= .965; q.vy = q.vy * .965 - q.lift; q.vx += (Math.random() - .5) * .25; q.t++; }
+    const a = 1 - q.t / q.max; if (a <= 0) return false;
+    fctx.globalAlpha = a; fctx.fillStyle = q.c; fctx.fillRect(q.x - sx, q.y - sy, q.s, q.s); return true;
+  });
+  fctx.globalAlpha = 1;
+  if (parts.length) fxRaf = requestAnimationFrame(fxLoop);
+}
+const fxKick = () => { if (!fxRaf) fxRaf = requestAnimationFrame(fxLoop); };
+/* a 1-bit "dither explosion" when the ship drops anchor */
+function burst(x, y, n) {
+  const cols = [resolve('--mag'), resolve('--ink'), resolve('--water2')];
+  for (let k = 0; k < n; k++) { const a = Math.random() * Math.PI * 2, v = 1.5 + Math.random() * 4.5;
+    parts.push({ x, y, vx: Math.cos(a) * v, vy: Math.sin(a) * v, lift: 0, d: 0, t: 0, max: 40 + Math.random() * 30, s: 3, c: cols[k % 3] }); }
+  fxKick();
+}
+/* a log entry blows apart into the particles its letters are drawn with */
+function dissolve(row) {
+  const e = $('.e', row), cs = getComputedStyle(e), font = `${cs.fontStyle} ${cs.fontWeight} ${cs.fontSize} ${cs.fontFamily}`, ink = resolve('--ink'), mag = resolve('--mag');
+  const step = innerWidth < 700 ? 3 : 2, off = document.createElement('canvas').getContext('2d', { willReadFrequently: true });
+  const words = $$('.wd', e), first = words[0].getBoundingClientRect().left, span = Math.max(1, words[words.length - 1].getBoundingClientRect().right - first);
+  for (const w of words) {
+    const r = w.getBoundingClientRect(), cw = Math.ceil(r.width) + 4, ch = Math.ceil(r.height) + 4; if (!cw || !ch) continue;
+    off.canvas.width = cw; off.canvas.height = ch; off.font = font; off.textBaseline = 'middle'; off.fillStyle = '#000'; off.fillText(w.textContent, 2, ch / 2);
+    const data = off.getImageData(0, 0, cw, ch).data;
+    for (let y = 0; y < ch; y += step) for (let x = 0; x < cw; x += step) {
+      if (data[(y * cw + x) * 4 + 3] < 110) continue;
+      const px = r.left - 2 + x, lag = (px - first) / span;
+      parts.push({ x: px + scrollX, y: r.top - 2 + y + scrollY, vx: 1.2 + Math.random() * 2.6, vy: -Math.random() * 1.4, lift: .02, d: Math.round(lag * 22 + Math.random() * 6), t: 0, max: 46 + Math.random() * 26, s: step === 3 ? 2 : 1.6, c: Math.random() < .14 ? mag : ink });
+    }
+  }
+  row.classList.add('dust'); fxKick();
+  setTimeout(() => row.classList.remove('dust'), 1250);
+}
+$$('#log .e').forEach(e => { e.innerHTML = e.textContent.split(' ').map(w => `<span class="wd">${w}</span>`).join(' '); });
+sw.addEventListener('click', () => {
+  if (reduce || sw.getAttribute('aria-checked') !== 'true') return;
+  $$('#log li').forEach((li, i) => { const r = li.getBoundingClientRect(); if (r.bottom < 0 || r.top > innerHeight) return; li.classList.add('dust'); setTimeout(() => { li.classList.remove('dust'); dissolve(li); }, i * 110); });
+});
+
+/* ---------- exploded view: the AI stack comes apart as you scroll ---------- */
+const xv = $('#xv'), stage = $('#xv-stage'), xlines = $('#xv-lines'), xlabels = $('#xv-labels'), xcap = $('#xv-cap');
+const cards = $$('.svc li'), order = [5, 3, 4, 2, 1, 0]; /* bottom to top: support, training, tools, Google, follow-ups, chatbots */
+const plates = order.map((ci, i) => { const pl = document.createElement('div'); pl.className = 'plate'; pl.append($('svg', cards[ci]).cloneNode(true)); stage.append(pl); return pl; });
+const labs = order.map((ci, i) => { const li = document.createElement('li'); li.innerHTML = `<small>0${6 - i}</small>`; li.append($('h3', cards[ci]).textContent); xlabels.append(li); return li; }).reverse();
+plates.reverse(); /* top plate first, to match the labels */
+let xvP = -1;
+function updateXV() {
+  const r = xv.getBoundingClientRect(), nav = parseFloat(getComputedStyle(document.documentElement).getPropertyValue('--nav')) || 68, span = r.height - (innerHeight - nav);
+  if (!reduce && (r.bottom < -200 || r.top > innerHeight + 200) && xvP >= 0) return;
+  const raw = reduce ? 1 : Math.min(1, Math.max(0, (nav - r.top) / Math.max(1, span)));
+  const p = raw < .12 ? 0 : raw > .78 ? 1 : sm((raw - .12) / .66);
+  xvP = p;
+  const sz = plates[0].offsetWidth || 200, gap = 12 + p * sz * .36;
+  stage.style.setProperty('--rz', (-40 + p * 8) + 'deg');
+  plates.forEach((pl, k) => pl.style.setProperty('--z', ((2.5 - k) * gap).toFixed(1) + 'px'));
+  /* labels follow their plates, never closer than 40px apart */
+  const fr = stage.parentNode.getBoundingClientRect(); let prevY = -1e9; xlines.textContent = '';
+  const lx = xlabels.getBoundingClientRect().left - fr.left;
+  plates.forEach((pl, k) => {
+    const pr = pl.getBoundingClientRect(), cy = (pr.top + pr.bottom) / 2 - fr.top, y = Math.max(cy, prevY + 40); prevY = y;
+    const li = labs[k]; li.style.transform = `translateY(${(y - li.offsetHeight / 2).toFixed(1)}px)`; li.style.opacity = p.toFixed(3);
+    if (p > .05) { const x0 = pr.right - fr.left - 4;
+      el('line', { x1: x0, y1: cy, x2: lx - 10, y2: y, style: `opacity:${p}` }, xlines); el('circle', { cx: x0, cy, r: 3.5, style: `opacity:${p}` }, xlines); }
+  });
+  xcap.textContent = p > .92 ? 'Use one part, or the whole stack.' : 'Six parts, one system. Keep scrolling to take it apart.';
+}
+updateXV(); addEventListener('resize', updateXV);
+
+/* ---------- website: the screen tilts up and zooms in as it arrives ---------- */
+const scr = $('.ba-wrap');
+function updateScreen() {
+  if (reduce) return; const r = scr.getBoundingClientRect(), p = Math.min(1, Math.max(0, (innerHeight - r.top) / (innerHeight * .7))), e = 1 - (1 - p) ** 3;
+  scr.style.transform = e >= 1 ? '' : `perspective(1600px) rotateX(${((1 - e) * 32).toFixed(2)}deg) scale(${(.82 + .18 * e).toFixed(4)})`;
+}
+updateScreen();
+
+/* ---------- the plan types itself, and each step snaps in as its line finishes ---------- */
+const term = $('#term'), wpsEl = $('.wps'), stepEls = $$('.wps li');
+const tl = [['$ mindhelm plot-course --for "your business"', -1], ['→ 1  talk it through ....... a free call', 0], ['→ 2  agree on the plan ..... price set before work starts', 1],
+  ['→ 3  build and connect ..... around the tools you use', 2], ['→ 4  train and support ..... then we keep it running', 3], ['✓ course plotted. no long-term contract.', -1]];
+const esc = t => t.replace(/&/g, '&amp;').replace(/</g, '&lt;');
+const paint = (done, cur) => { term.innerHTML = done.map(l => l[0] === '$' ? `<b>$</b>${esc(l.slice(1))}` : esc(l)).join('\n') + (cur != null ? (done.length ? '\n' : '') + esc(cur) + '<span class="cur"></span>' : ''); };
+if (reduce) { paint(tl.map(l => l[0])); }
+else {
+  wpsEl.classList.add('build'); paint([], '');
+  new IntersectionObserver((es, ob) => { if (!es[0].isIntersecting) return; ob.disconnect();
+    const done = []; let li = 0, ci = 0;
+    (function type() {
+      const [line, st] = tl[li]; ci++; paint(done, line.slice(0, ci));
+      if (ci < line.length) return setTimeout(type, line[0] === '$' ? 34 : 16);
+      done.push(line); if (st >= 0) stepEls[st].classList.add('in'); li++; ci = 0;
+      if (li < tl.length) setTimeout(type, 260); else paint(done, '');
+    })();
+  }, { threshold: .4 }).observe(term);
+}
+
+/* ---------- headings decode out of random letters the first time they come into view ---------- */
+if (!reduce) {
+  const UP = 'ABCDEFGHJKLMNOPQRSTUVWXYZ', LO = 'abcdefghjkmnopqrstuvwxyz';
+  const dec = new IntersectionObserver(es => es.forEach(e => { if (!e.isIntersecting) return; dec.unobserve(e.target);
+    const h = e.target, txt = h.textContent; h.setAttribute('aria-label', txt); let f = 0; const N = 26;
+    (function step() { f++; const k = Math.floor(txt.length * f / N);
+      h.textContent = [...txt].map((c, i) => i < k || !/[A-Za-z]/.test(c) ? c : (c === c.toUpperCase() ? UP : LO)[(Math.random() * 24) | 0]).join('');
+      if (f < N) requestAnimationFrame(step); else { h.textContent = txt; h.removeAttribute('aria-label'); } })();
+  }), { threshold: .8 });
+  $$('#voyage h2').forEach(h => { if (!h.children.length) dec.observe(h); });
+
+  /* ---------- blocks wipe in from the left ---------- */
+  const wipes = $$('#websites .grid3 > div, #revops .grid3 > div, .qa > div');
+  const wo = new IntersectionObserver(es => es.forEach(e => { if (!e.isIntersecting) return; wo.unobserve(e.target); e.target.classList.add('in'); }), { threshold: .2 });
+  wipes.forEach((w, i) => { w.classList.add('wipe'); w.style.transitionDelay = (i % 3) * 90 + 'ms'; wo.observe(w); });
+}
+
+/* ---------- foil pricing cards tilt with the pointer ---------- */
+if (fine && !reduce) $$('.holo').forEach(c => {
+  c.addEventListener('pointermove', e => { const r = c.getBoundingClientRect(), x = (e.clientX - r.left) / r.width, y = (e.clientY - r.top) / r.height;
+    c.classList.add('live'); c.style.setProperty('--ry', ((x - .5) * 12).toFixed(2) + 'deg'); c.style.setProperty('--rx', ((.5 - y) * 10).toFixed(2) + 'deg');
+    c.style.setProperty('--mx', (x * 100).toFixed(1) + '%'); c.style.setProperty('--my', (y * 100).toFixed(1) + '%');
+    c.style.setProperty('--gx', (x * 100).toFixed(1) + '%'); c.style.setProperty('--gy', (y * 100).toFixed(1) + '%'); c.style.setProperty('--go', 1); });
+  c.addEventListener('pointerleave', () => { c.classList.remove('live'); ['--rx', '--ry', '--go'].forEach(v => c.style.removeProperty(v)); });
+});
+
+/* ---------- lighthouse at the berth: stippled tower, starlight, a sweeping beam ---------- */
+const beam = $('#beam'), bctx = beam.getContext('2d'); let bw = 0, bh = 0, stars = [], tower = null, bRaf = 0, bVis = false, lamp = { x: 0, y: 0 };
+function sizeBeam() {
+  const r = beam.getBoundingClientRect(), d = Math.min(2, devicePixelRatio || 1); bw = r.width; bh = r.height; if (!bw) return;
+  beam.width = bw * d; beam.height = bh * d; bctx.setTransform(d, 0, 0, d, 0, 0);
+  seed = 21; stars = Array.from({ length: Math.round(bw * bh / 2600) }, () => ({ x: rnd() * bw, y: rnd() * bh * .8, r: rnd() < .1 ? 1.6 : 1, ph: rnd() * 6.3, sp: .0008 + rnd() * .002 }));
+  const big = bw > 720, th = big ? bh * .46 : 0; lamp = big ? { x: bw * .88, y: bh - th - 14 } : { x: bw - 18, y: 18 };
+  tower = document.createElement('canvas'); tower.width = bw * d; tower.height = bh * d; const tc = tower.getContext('2d'); tc.setTransform(d, 0, 0, d, 0, 0);
+  if (big) { tc.fillStyle = '#e2eaf1'; const bx = lamp.x, by = bh, b0 = 30, b1 = 15;
+    for (let k = 0; k < th * 9; k++) { const t = rnd(), hw = b0 + (b1 - b0) * t, x = bx + (rnd() * 2 - 1) * hw, y = by - t * th;
+      const band = Math.floor(t * 6) % 2; if (rnd() < (band ? .55 : .9)) { tc.globalAlpha = band ? .35 : .7; tc.fillRect(x, y, 1.3, 1.3); } }
+    tc.globalAlpha = .9; tc.fillRect(lamp.x - 18, lamp.y + 8, 36, 3); tc.fillRect(lamp.x - 10, lamp.y - 12, 2, 20); tc.fillRect(lamp.x + 8, lamp.y - 12, 2, 20); tc.fillRect(lamp.x - 12, lamp.y - 16, 24, 3); }
+}
+function drawBeam(t) {
+  bRaf = 0; if (!bw) return; bctx.clearRect(0, 0, bw, bh);
+  for (const s of stars) { bctx.globalAlpha = .25 + .5 * (.5 + .5 * Math.sin(t * s.sp + s.ph)); bctx.fillStyle = '#e2eaf1'; bctx.fillRect(s.x, s.y, s.r, s.r); }
+  bctx.globalAlpha = 1;
+  const a = Math.PI + Math.sin(t * .00045) * .75 - (bw > 720 ? .12 : -.5), L = Math.hypot(bw, bh), w = .085;
+  const g = bctx.createRadialGradient(lamp.x, lamp.y, 0, lamp.x, lamp.y, L * .9); g.addColorStop(0, 'rgba(255,236,190,.30)'); g.addColorStop(1, 'rgba(255,236,190,0)');
+  bctx.fillStyle = g; bctx.beginPath(); bctx.moveTo(lamp.x, lamp.y); bctx.lineTo(lamp.x + Math.cos(a - w) * L, lamp.y + Math.sin(a - w) * L); bctx.lineTo(lamp.x + Math.cos(a + w) * L, lamp.y + Math.sin(a + w) * L); bctx.closePath(); bctx.fill();
+  bctx.drawImage(tower, 0, 0, bw, bh);
+  const lg = bctx.createRadialGradient(lamp.x, lamp.y, 0, lamp.x, lamp.y, 16); lg.addColorStop(0, 'rgba(255,240,200,.95)'); lg.addColorStop(1, 'rgba(255,240,200,0)'); bctx.fillStyle = lg; bctx.fillRect(lamp.x - 16, lamp.y - 16, 32, 32);
+  if (bVis && !reduce && !document.hidden) bRaf = requestAnimationFrame(drawBeam);
+}
+const beamGo = () => { if (!bRaf) bRaf = requestAnimationFrame(drawBeam); };
+new ResizeObserver(() => { sizeBeam(); beamGo(); }).observe(beam);
+new IntersectionObserver(es => { bVis = es[0].isIntersecting; if (bVis) beamGo(); }).observe(beam);
+document.addEventListener('visibilitychange', () => { if (!document.hidden && bVis) beamGo(); });
 
 /* ---------- phone book bar: shows after the hero, hides at the contact berth ---------- */
 const bar = $('#bar'); let pastHero = false, atFoot = false;
