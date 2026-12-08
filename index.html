@@ -1,851 +1,441 @@
 <!DOCTYPE html>
 <html lang="en">
 <head>
-  <meta charset="UTF-8" />
-  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <title>Mindhelm AI — AI Setup, Websites &amp; Fractional RevOps</title>
-  <meta name="description" content="Practical AI setup for growing businesses in Tampa Bay and beyond: AI chatbots, automated follow-ups, Google Business Profile management, tool integrations and team training. Custom websites and booking sites. Fractional RevOps when you need it." />
-  <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns=%22http://www.w3.org/2000/svg%22 viewBox=%220 0 64 64%22%3E%3Crect width=%2264%22 height=%2264%22 rx=%2214%22 fill=%22%230b0e15%22/%3E%3Ctext x=%2214%22 y=%2246%22 font-family=%22Arial,sans-serif%22 font-weight=%22900%22 font-size=%2240%22 fill=%22%23fff%22%3ES%3C/text%3E%3Ccircle cx=%2248%22 cy=%2243%22 r=%225%22 fill=%22%23f97316%22/%3E%3C/svg%3E" />
-  <link rel="preconnect" href="https://fonts.googleapis.com" />
-  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
-  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800;900&display=swap" rel="stylesheet" />
-  <style>
-    *, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1" />
+<title>Mindhelm AI — AI Setup, Websites &amp; Fractional RevOps</title>
+<meta name="claude:search" content="A one-page website for a small consulting business that sets up AI tools, builds websites and offers fractional revenue operations. Styled like a nautical chart, with a plotted course, depth soundings and a stippled compass rose, plus a split-flap headline, stacking service cards, a before-and-after slider and a pricing calculator." />
+<meta name="description" content="Practical AI setup for growing businesses in Tampa Bay and beyond: AI chatbots, automated follow-ups, Google Business Profile management, tool integrations and team training. Custom websites and booking sites. Fractional RevOps when you need it." />
+<meta property="og:title" content="Mindhelm AI — AI Setup, Websites & Fractional RevOps" />
+<meta property="og:description" content="Chatbots that answer customers, follow-ups that send themselves, and tools that finally talk to each other. Tampa, FL." />
+<meta property="og:type" content="website" />
+<meta name="theme-color" content="#ffffff" media="(prefers-color-scheme: light)" />
+<meta name="theme-color" content="#070b10" media="(prefers-color-scheme: dark)" />
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns=%22http://www.w3.org/2000/svg%22 viewBox=%220 0 64 64%22%3E%3Crect width=%2264%22 height=%2264%22 rx=%2214%22 fill=%22%230e1a26%22/%3E%3Ccircle cx=%2232%22 cy=%2232%22 r=%2215%22 fill=%22none%22 stroke=%22%23ff6cb5%22 stroke-width=%225%22/%3E%3Ccircle cx=%2232%22 cy=%2232%22 r=%225%22 fill=%22%23fff%22/%3E%3C/svg%3E" />
+<link rel="preconnect" href="https://fonts.googleapis.com" />
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+<link href="https://fonts.googleapis.com/css2?family=Archivo:wdth,wght@100..125,500..800&family=IBM+Plex+Mono:wght@500&family=Public+Sans:wght@400;500;600;700&display=swap" rel="stylesheet" />
+<style>
+/* VOICE   occasion: a confident, calm consultant's landing page that has to close
+   IDEA    a nautical chart: Mindhelm takes the helm and plots the course from "today" to "handled"
+   PICTURE the hero chart: dithered coast, depth soundings, stippled compass rose, a magenta course that draws itself
+   COLOUR  white chart paper, chart-water blues, buff land, NOAA magenta for the course and every action; night chart in dark
+   TYPE    Archivo (wide, heavy) for headings + Public Sans for text + Plex Mono only for soundings and numbers
+   LAYOUT  laptop: chart full-bleed, copy in the open water top-left; phone: copy, then the chart in its own box */
+:root{color-scheme:light dark;
+  --paper:light-dark(#ffffff,#070b10);
+  --water:light-dark(#e6f2fa,#0c1823);
+  --water2:light-dark(#c8e1f2,#13283b);
+  --land:light-dark(#f1e4b8,#1c1a13);
+  --ink:light-dark(#0e1a26,#e2eaf1);
+  --ink2:light-dark(#43525f,#a3b3c1);
+  --rule:light-dark(#cbd7e1,#24323f);
+  --mag:light-dark(#a3115e,#ff6cb5);
+  --mag-ink:light-dark(#ffffff,#1a0410);
+  --tile:light-dark(#0e1a26,#e2eaf1);
+  --tile-ink:light-dark(#ffffff,#070b10);
+  --night:light-dark(#070b10,#0f1923);--night-ink:#e2eaf1;--night-2:#9fb0bf;--night-mag:#ff6cb5;
+  --display:'Archivo','Arial Narrow',system-ui,sans-serif;
+  --text:'Public Sans',system-ui,-apple-system,'Segoe UI',sans-serif;
+  --mono:'IBM Plex Mono',ui-monospace,Menlo,monospace;
+  --nav:68px}
+:root[data-theme=light]{color-scheme:light}
+:root[data-theme=dark]{color-scheme:dark}
+*,*::before,*::after{box-sizing:border-box;min-width:0}
+html{scroll-behavior:smooth;scroll-padding-top:calc(var(--nav) + 12px)}
+body{margin:0;background:var(--paper);color:var(--ink);font:17px/1.6 var(--text);overflow-x:clip;-webkit-font-smoothing:antialiased}
+img,svg{max-width:100%}
+a{color:inherit}
+h1,h2,h3{font-family:var(--display);font-stretch:112%;letter-spacing:-.02em;line-height:1.05;margin:0;text-wrap:balance}
+h2{font-size:clamp(32px,4.4vw,52px);font-weight:800}
+h3{font-size:21px;font-weight:700;font-stretch:105%;letter-spacing:-.01em;line-height:1.2}
+p{margin:0}
+.sr{position:absolute!important;width:1px;height:1px;overflow:hidden;clip-path:inset(50%);white-space:nowrap}
+.skip{position:absolute;left:12px;top:-60px;z-index:100;background:var(--mag);color:var(--mag-ink);padding:10px 16px;border-radius:10px;font-weight:700}
+.skip:focus{top:12px}
+.wrap{max-width:1240px;margin:0 auto;padding:0 max(5vw,16px)}
+.band{padding-block:clamp(64px,9vw,128px)}
+.lede{font-size:clamp(17px,1.5vw,19px);color:var(--ink2);max-width:62ch;margin-top:18px}
+.water{background:var(--water)}
+:focus-visible{outline:3px solid var(--mag);outline-offset:3px;border-radius:4px}
 
-    :root {
-      --bg: #eef1f6;
-      --bg2: #ffffff;
-      --bg3: #f3f5f9;
-      --border: #d9dee8;
-      --ink: #0b0e15;
-      --body: #3b4252;
-      --night: #0b0e15;
-      --accent: #f97316;
-      --accent2: #fb923c;
-      --blue: #3b82f6;
-      --blue2: #60a5fa;
-      --green: #22c55e;
-      --text: #0b0e15;
-      --muted: #5e6878;
-      --card: #ffffff;
-    }
+/* buttons: magenta for every action */
+.btn{display:inline-flex;align-items:center;justify-content:center;gap:10px;min-height:52px;padding:0 26px;border-radius:999px;font:700 16px/1 var(--text);text-decoration:none;cursor:pointer;border:2px solid var(--mag);transition:background .2s,color .2s}
+.btn-p{background:var(--mag);color:var(--mag-ink)}
+.btn-p:hover{background:color-mix(in srgb,var(--mag) 86%,var(--ink))}
+.btn-g{background:transparent;color:var(--ink);border-color:var(--rule)}
+.btn-g:hover{border-color:var(--ink)}
+.roll{display:inline-block;overflow:hidden;height:1.15em;line-height:1.15}
+.roll>span{display:block;transition:transform .35s cubic-bezier(.7,0,.2,1)}
+.roll>span::after{content:attr(data-t);display:block}
+@media (hover:hover) and (pointer:fine){.btn:hover .roll>span,a:hover>.roll>span{transform:translateY(-50%)}}
+.mag{will-change:transform;transition:transform .45s cubic-bezier(.2,.8,.2,1)}
 
-    html { scroll-behavior: smooth; }
-    body {
-      font-family: 'Inter', sans-serif;
-      background: var(--bg);
-      color: var(--text);
-      line-height: 1.6;
-      overflow-x: hidden;
-      position: relative;
-    }
+/* nav */
+.nav{position:sticky;top:0;z-index:50;height:var(--nav);background:color-mix(in srgb,var(--paper) 88%,transparent);backdrop-filter:blur(10px);-webkit-backdrop-filter:blur(10px);border-bottom:1px solid var(--rule)}
+.nav .wrap{height:100%;display:flex;align-items:center;gap:20px}
+.logo{display:inline-flex;align-items:center;gap:9px;font:800 21px/1 var(--display);font-stretch:118%;letter-spacing:-.02em;text-decoration:none;color:var(--ink)}
+.logo svg{width:22px;height:22px;flex:none}
+.links{display:flex;gap:4px;margin-left:auto;list-style:none;padding:0;margin-block:0}
+.links a{display:inline-flex;align-items:center;min-height:44px;padding:0 13px;font-weight:600;font-size:15px;text-decoration:none;color:var(--ink2);border-radius:8px}
+.links a:hover{color:var(--ink)}
+.nav .btn{min-height:44px;padding:0 20px;font-size:15px}
+.burger{display:none;margin-left:auto;width:44px;height:44px;border:1px solid var(--rule);border-radius:10px;background:transparent;color:var(--ink);cursor:pointer;align-items:center;justify-content:center}
+@media (max-width:900px){.links{display:none}.burger{display:inline-flex}.nav .btn{display:none}}
 
-    /* ── DUAL GLOW ORBS ── */
-    body::before {
-      content: '';
-      position: fixed;
-      top: -120px;
-      right: -100px;
-      width: 700px;
-      height: 700px;
-      background: radial-gradient(ellipse, rgba(59,130,246,.11) 0%, transparent 65%);
-      pointer-events: none;
-      z-index: 0;
-    }
-    body::after {
-      content: '';
-      position: fixed;
-      bottom: -140px;
-      left: -80px;
-      width: 640px;
-      height: 640px;
-      background: radial-gradient(ellipse, rgba(249,115,22,.09) 0%, transparent 65%);
-      pointer-events: none;
-      z-index: 0;
-    }
-    nav, section, footer, .trust-bar { position: relative; z-index: 1; }
+/* hero */
+.hero{position:relative;overflow:hidden;border-bottom:1px solid var(--rule)}
+.hero-art{position:relative;height:340px;background:var(--paper)}
+.hero-art canvas{position:absolute;inset:0;width:100%;height:100%;display:block}
+.hero-copy{position:relative;z-index:1;padding:44px 0 36px}
+.hero-copy .lede{max-width:540px;color:var(--ink)}
+h1{font-size:clamp(40px,5.4vw,74px);font-weight:800}
+.flap{display:flex;gap:4px;margin-top:12px;font:500 clamp(24px,3.6vw,50px)/1 var(--mono);perspective:400px}
+.flap i{position:relative;display:grid;place-items:center;width:1.05em;height:1.42em;font-style:normal;background:var(--tile);color:var(--tile-ink);border-radius:5px;transform-origin:50% 50%}
+.flap i::after{content:"";position:absolute;left:0;right:0;top:50%;height:1px;background:color-mix(in srgb,var(--paper) 55%,transparent)}
+.flap i.f{animation:flip .09s linear}
+@keyframes flip{50%{transform:rotateX(-80deg)}}
+.cta-row{display:flex;flex-wrap:wrap;gap:12px;margin-top:30px}
+.facts{display:flex;flex-wrap:wrap;gap:10px 26px;margin:28px 0 0;padding:0;list-style:none;font-size:15px;font-weight:600}
+.facts li{display:flex;align-items:center;gap:9px}
+.facts svg{flex:none;width:16px;height:16px;color:var(--mag)}
+@media (min-width:900px){
+  .hero{min-height:min(calc(100svh - var(--nav)),860px);display:grid;align-items:center}
+  .hero-art{position:absolute;inset:0;height:auto}
+  .hero-copy{padding:72px 0 110px;max-width:600px}
+  .hero-copy::before{content:"";position:absolute;inset:-40px -80px -40px -200px;z-index:-1;background:radial-gradient(closest-side,var(--paper) 55%,color-mix(in srgb,var(--paper) 0%,transparent));pointer-events:none}
+}
 
-    /* ── NAV ── */
-    nav {
-      position: sticky;
-      top: 0;
-      z-index: 100;
-      background: rgba(11,14,21,.96);
-      backdrop-filter: blur(12px);
-      border-bottom: 1px solid var(--border);
-      padding: 0 24px;
-      display: flex;
-      align-items: center;
-      justify-content: space-between;
-      height: 64px;
-    }
-    .nav-logo {
-      font-size: 18px;
-      font-weight: 800;
-      color: var(--text);
-      text-decoration: none;
-      letter-spacing: -.02em;
-    }
-    .nav-logo span { color: var(--accent); }
-    .nav-links {
-      display: flex;
-      align-items: center;
-      gap: 6px;
-      list-style: none;
-    }
-    .nav-links a {
-      color: var(--muted);
-      text-decoration: none;
-      font-size: 14px;
-      font-weight: 500;
-      padding: 6px 14px;
-      border-radius: 6px;
-      transition: color .2s, background .2s;
-    }
-    .nav-links a:hover { color: var(--text); background: var(--bg3); }
-    .nav-links .nav-cta {
-      background: var(--accent);
-      color: #fff !important;
-      font-weight: 700;
-      border-radius: 8px;
-    }
-    .nav-links .nav-cta:hover { background: var(--accent2); }
+/* problem: scroll text reveal */
+.say{font:700 clamp(26px,3.3vw,44px)/1.22 var(--display);font-stretch:108%;letter-spacing:-.015em;max-width:24em;margin-top:22px;text-wrap:pretty}
+.say .w{transition:opacity .25s linear}
+.js .say .w{opacity:.16}
+.js .say .w.on{opacity:1}
+.say .k{color:var(--mag)}
+.lbl{font-weight:700;color:var(--mag);font-size:16px;font-family:var(--text);font-stretch:100%;letter-spacing:0}
 
-    /* ── HERO ── */
-    .hero {
-      padding: 100px 24px 80px;
-      text-align: center;
-      max-width: 900px;
-      margin: 0 auto;
-    }
-    .hero-badge {
-      display: inline-flex;
-      align-items: center;
-      gap: 8px;
-      background: rgba(59,130,246,.12);
-      border: 1px solid rgba(59,130,246,.3);
-      color: var(--blue2);
-      font-size: 13px;
-      font-weight: 600;
-      padding: 6px 18px;
-      border-radius: 100px;
-      margin-bottom: 28px;
-      letter-spacing: .04em;
-    }
-    .hero h1 {
-      font-size: clamp(38px, 6.5vw, 68px);
-      font-weight: 900;
-      line-height: 1.06;
-      letter-spacing: -.03em;
-      margin-bottom: 24px;
-    }
-    .hero h1 em { font-style: normal; color: var(--accent); }
-    .hero p {
-      font-size: 19px;
-      color: var(--muted);
-      max-width: 600px;
-      margin: 0 auto 40px;
-      line-height: 1.7;
-    }
-    .hero-ctas { display: flex; gap: 16px; justify-content: center; flex-wrap: wrap; }
-    .btn-primary {
-      background: var(--accent);
-      color: #fff;
-      font-weight: 700;
-      font-size: 16px;
-      padding: 14px 32px;
-      border-radius: 10px;
-      text-decoration: none;
-      transition: background .2s, transform .15s;
-      border: none;
-      cursor: pointer;
-      display: inline-block;
-    }
-    .btn-primary:hover { background: var(--accent2); transform: translateY(-1px); }
-    .btn-ghost {
-      background: transparent;
-      color: var(--text);
-      font-weight: 600;
-      font-size: 16px;
-      padding: 14px 32px;
-      border-radius: 10px;
-      text-decoration: none;
-      border: 1px solid var(--border);
-      transition: border-color .2s, background .2s;
-      display: inline-block;
-    }
-    .btn-ghost:hover { border-color: var(--accent); background: rgba(249,115,22,.06); }
+/* stacking service cards */
+.svc-head{display:grid;gap:18px;grid-template-columns:minmax(0,1fr)}
+@media (min-width:900px){.svc-head{grid-template-columns:minmax(0,1.1fr) minmax(0,1fr);align-items:end}}
+.stack{list-style:none;margin:48px 0 0;padding:0;display:grid;gap:22px}
+.card{position:sticky;top:calc(var(--nav) + 18px + var(--i) * 14px);display:grid;grid-template-columns:auto minmax(0,1fr);gap:8px 28px;align-items:start;background:var(--paper);border:1px solid var(--rule);border-radius:22px;padding:clamp(22px,3.4vw,40px);min-height:220px;box-shadow:0 -1px 0 var(--rule),0 18px 40px -30px color-mix(in srgb,var(--ink) 55%,transparent)}
+.card svg{width:clamp(56px,7vw,84px);height:auto;color:var(--ink)}
+.card h3{font-size:clamp(22px,2.4vw,30px)}
+.card p{color:var(--ink2);margin-top:10px;max-width:56ch}
+.card .tag{grid-column:2;display:flex;flex-wrap:wrap;gap:8px;margin-top:10px}
+.chip{display:inline-flex;align-items:center;min-height:30px;padding:0 12px;border-radius:999px;background:var(--water);font-size:14px;font-weight:600;color:var(--ink)}
+@media (max-width:600px){.card{grid-template-columns:minmax(0,1fr);top:calc(var(--nav) + 10px + var(--i) * 8px)}.card .tag{grid-column:1}}
 
-    /* ── TRUST BAR ── */
-    .trust-bar {
-      border-top: 1px solid var(--border);
-      border-bottom: 1px solid var(--border);
-      background: var(--bg2);
-      padding: 20px 24px;
-      display: flex;
-      justify-content: center;
-      gap: 48px;
-      flex-wrap: wrap;
-    }
-    .trust-item {
-      display: flex;
-      align-items: center;
-      gap: 10px;
-      font-size: 14px;
-      font-weight: 600;
-      color: var(--muted);
-    }
-    .trust-item span { color: var(--green); font-size: 16px; }
+/* course / stepper scrollytelling */
+.course{display:grid;gap:40px;grid-template-columns:minmax(0,1fr)}
+@media (min-width:900px){.course{grid-template-columns:minmax(0,.9fr) minmax(0,1.1fr);gap:72px}.course-map{position:sticky;top:calc(var(--nav) + 40px);align-self:start}}
+.course-map svg{width:100%;height:auto;display:block}
+.course-map .trk{fill:none;stroke:var(--rule);stroke-width:3;stroke-dasharray:8 8}
+.course-map .run{fill:none;stroke:var(--mag);stroke-width:4;stroke-dasharray:var(--len);stroke-dashoffset:calc(var(--len) * (1 - var(--p,0)));transition:stroke-dashoffset .6s cubic-bezier(.3,0,.2,1)}
+.course-map .wp circle{fill:var(--paper);stroke:var(--ink2);stroke-width:3;transition:fill .3s,stroke .3s}
+.course-map .wp.on circle{stroke:var(--mag)}
+.course-map .wp.on circle.c{fill:var(--mag)}
+.course-map text{font:600 15px var(--text);fill:var(--ink);paint-order:stroke;stroke:var(--water);stroke-width:5px}
+.steps{list-style:none;margin:0;padding:0}
+.steps li{position:relative;padding:0 0 clamp(36px,8vh,88px) 46px;border-left:2px dashed var(--rule);margin-left:11px}
+.steps li:last-child{border-color:transparent;padding-bottom:0}
+.steps li::before{content:"";position:absolute;left:-13px;top:2px;width:24px;height:24px;border-radius:50%;background:var(--paper);border:3px solid var(--ink2);transition:background .3s,border-color .3s}
+.steps li[aria-current=step]::before,.steps li.past::before{border-color:var(--mag);background:var(--mag)}
+.steps h3{font-size:clamp(22px,2.2vw,28px)}
+.steps p{color:var(--ink2);margin-top:8px;max-width:52ch}
+.steps .when{display:block;font-weight:700;font-size:15px;color:var(--mag);margin-bottom:6px}
 
-    /* ── SECTIONS ── */
-    .section { padding: 96px 24px; }
-    .section-inner { max-width: 1100px; margin: 0 auto; }
-    .section-label {
-      font-size: 12px;
-      font-weight: 700;
-      letter-spacing: .1em;
-      text-transform: uppercase;
-      color: var(--accent);
-      margin-bottom: 14px;
-    }
-    .section-title {
-      font-size: clamp(28px, 4vw, 44px);
-      font-weight: 800;
-      letter-spacing: -.02em;
-      margin-bottom: 16px;
-      line-height: 1.15;
-    }
-    .section-sub {
-      font-size: 17px;
-      color: var(--muted);
-      max-width: 540px;
-      line-height: 1.65;
-    }
-    .section-header { margin-bottom: 56px; }
+/* before / after */
+.ba-wrap{margin-top:44px}
+.ba{position:relative;aspect-ratio:16/9;border-radius:20px;overflow:hidden;border:1px solid var(--rule);background:#fff;container-type:inline-size;touch-action:pan-y;cursor:ew-resize;user-select:none;-webkit-user-select:none}
+.ba-pane{position:absolute;inset:0;overflow:hidden}
+.ba-before{clip-path:inset(0 calc(100% - var(--pos)) 0 0)}
+.ba-line{position:absolute;top:0;bottom:0;left:var(--pos);width:2px;margin-left:-1px;background:#fff;box-shadow:0 0 0 1px rgba(14,26,38,.25)}
+.ba-handle{position:absolute;top:50%;left:50%;transform:translate(-50%,-50%);width:48px;height:48px;border-radius:50%;border:3px solid #fff;background:#a3115e;color:#fff;font:800 20px/1 var(--text);display:flex;align-items:center;justify-content:center;gap:4px;cursor:ew-resize;padding:0}
+.ba-tag{position:absolute;bottom:12px;padding:5px 11px;border-radius:999px;font-size:13px;font-weight:700;background:rgba(14,26,38,.8);color:#fff;pointer-events:none}
+.ba-tag-l{left:12px}.ba-tag-r{right:12px;background:#a3115e}
+.ba-cap{font-size:14px;color:var(--ink2);margin-top:12px}
+@media (max-width:600px){.ba{aspect-ratio:4/3}.ba-tag{font-size:12px;padding:3px 8px;bottom:8px}}
+.ba-after{background:#0f3d4c;color:#eaf4f4;font-family:var(--text);padding:2.4cqw 4cqw}
+.m-nav{display:flex;align-items:center;gap:2.6cqw;font-size:1.5cqw;color:#bcd6d6}
+.m-nav b{color:#fff;font-size:2.1cqw;margin-right:auto}
+.m-btn{background:#ffc94a;color:#0f2a33;font-weight:700;padding:.7cqw 1.6cqw;border-radius:.8cqw}
+.m-btn.big{font-size:1.7cqw;padding:1.1cqw 2.4cqw}
+.m-hero{margin:4.5cqw 0 0;max-width:62%}
+.m-tag{display:inline-block;font-size:1.35cqw;color:#ffc94a}
+.m-h{font:800 4.8cqw/1.04 var(--display);letter-spacing:-.03em;color:#fff;margin-top:1.2cqw}
+.m-p{font-size:1.65cqw;color:#bcd6d6;margin-top:1.6cqw;line-height:1.5}
+.m-ctas{display:flex;gap:1.4cqw;align-items:center;margin-top:2.4cqw;font-size:1.5cqw}
+.m-ghost{border:1px solid rgba(255,255,255,.35);padding:1cqw 2cqw;border-radius:.8cqw}
+.m-cards{position:absolute;left:4cqw;right:4cqw;bottom:3cqw;display:grid;grid-template-columns:repeat(3,1fr);gap:1.6cqw}
+.m-cards div{background:rgba(255,255,255,.08);border-radius:1.2cqw;padding:1.6cqw;display:flex;flex-direction:column;gap:.4cqw}
+.m-cards b{font-size:1.6cqw;color:#fff}.m-cards span{font-size:1.3cqw;color:#ffc94a}
+.ba-before{background:#c0c0c0 repeating-linear-gradient(45deg,#c8c8c8 0 6px,#bdbdbd 6px 12px);font-family:"Times New Roman",Times,serif;color:#000;text-align:center;padding:2cqw 3cqw}
+.o-head{font-family:"Comic Sans MS","Comic Sans",cursive;font-size:3.6cqw;color:#0000cc;font-weight:700;text-shadow:2px 2px 0 #ffff00}
+.o-row{font-size:1.7cqw;margin-top:1.4cqw}.o-row span{color:#0000ee;text-decoration:underline}
+.o-body{background:#fff;border:3px ridge #888;margin:2cqw auto 0;width:78%;padding:2cqw}
+.o-construct{background:#ffff00;font-weight:700;font-size:1.8cqw;padding:.6cqw;border:2px dashed #000}
+.o-body p{font-size:1.8cqw;margin-top:1.4cqw;line-height:1.3;text-align:left}
+.o-call{color:#f00!important;font-weight:700;text-align:center!important;font-size:2.4cqw!important;animation:oblink 1.2s steps(1) infinite}
+@keyframes oblink{50%{opacity:0}}
+.o-small{font-size:1.3cqw!important;font-style:italic}
+.o-counter{display:inline-block;margin-top:1.2cqw;font-size:1.4cqw;background:#000;color:#0f0;padding:.3cqw 1cqw;font-family:monospace}
 
-    /* ── PROBLEM SECTION ── */
-    .problem-grid {
-      display: grid;
-      grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
-      gap: 16px;
-    }
-    .problem-card {
-      background: var(--card);
-      border: 1px solid var(--border);
-      border-left: 3px solid #ef4444;
-      border-radius: 12px;
-      padding: 28px 24px;
-    }
-    .problem-card h3 { font-size: 16px; font-weight: 700; margin-bottom: 8px; color: var(--text); }
-    .problem-card p { font-size: 14px; color: var(--muted); line-height: 1.6; }
+/* lists of offers */
+.grid3{display:grid;gap:34px 40px;grid-template-columns:repeat(auto-fit,minmax(min(100%,300px),1fr));margin-top:48px}
+.grid3>div{border-top:2px solid var(--ink);padding-top:18px}
+.grid3 p{color:var(--ink2);margin-top:8px}
+.examples{display:flex;flex-wrap:wrap;gap:12px;margin-top:40px;align-items:center}
+.ex{display:inline-flex;flex-direction:column;justify-content:center;min-height:56px;padding:8px 18px;border-radius:14px;border:1px solid var(--rule);text-decoration:none;font-weight:700;background:var(--paper)}
+.ex span{font-weight:500;font-size:14px;color:var(--ink2)}
+.ex:hover{border-color:var(--mag)}
+.examples p{font-size:15px;color:var(--ink2);flex-basis:100%;margin-top:4px}
+.examples p a{font-weight:700;color:var(--mag)}
 
-    /* ── WHAT WE BUILD — TIMELINE RAIL ── */
-    .timeline-rail { display: flex; flex-direction: column; }
-    .timeline-item { display: grid; grid-template-columns: 48px 1fr; gap: 0 20px; }
-    .timeline-item-last .timeline-left { justify-content: flex-start; }
-    .timeline-left { display: flex; flex-direction: column; align-items: center; }
-    .timeline-node {
-      width: 40px; height: 40px; border-radius: 50%;
-      background: rgba(249,115,22,.12); border: 2px solid var(--accent);
-      display: flex; align-items: center; justify-content: center;
-      font-size: 14px; font-weight: 800; color: var(--accent);
-      flex-shrink: 0; z-index: 1;
-    }
-    .timeline-line { width: 2px; flex: 1; background: var(--border); margin: 6px 0; min-height: 24px; }
-    .timeline-card {
-      background: var(--card); border: 1px solid var(--border);
-      border-radius: 16px; padding: 28px 28px 24px;
-      margin-bottom: 20px; transition: border-color .2s;
-    }
-    .timeline-card:hover { border-color: rgba(249,115,22,.4); }
-    .timeline-card-accent { border-left: 3px solid var(--accent); border-radius: 0 16px 16px 0; }
-    .timeline-meta { display: flex; align-items: center; gap: 12px; margin-bottom: 12px; flex-wrap: wrap; }
-    .timeline-week {
-      background: rgba(249,115,22,.12); color: var(--accent);
-      font-size: 11px; font-weight: 700; padding: 3px 10px;
-      border-radius: 100px; letter-spacing: .06em; text-transform: uppercase;
-    }
-    .timeline-deliverable { font-size: 12px; color: var(--muted); font-weight: 500; }
-    .timeline-card h3 { font-size: 19px; font-weight: 700; margin-bottom: 10px; color: var(--text); }
-    .timeline-card p { font-size: 15px; color: var(--muted); line-height: 1.7; margin-bottom: 16px; }
-    .timeline-tags { display: flex; flex-wrap: wrap; gap: 8px; }
-    .tl-tag {
-      background: var(--bg3); border: 1px solid var(--border);
-      color: var(--muted); font-size: 12px; font-weight: 500;
-      padding: 4px 12px; border-radius: 100px;
-    }
-    @media (max-width: 600px) {
-      .timeline-item { grid-template-columns: 36px 1fr; gap: 0 12px; }
-      .timeline-node { width: 32px; height: 32px; font-size: 12px; }
-    }
+/* founder */
+.who{display:grid;gap:36px;grid-template-columns:minmax(0,1fr);align-items:center}
+@media (min-width:900px){.who{grid-template-columns:minmax(0,.8fr) minmax(0,1.2fr);gap:72px}}
+.creds{display:flex;flex-wrap:wrap;gap:8px;margin-top:22px}
+.creds .chip{background:var(--paper)}
+.who-mark{max-width:320px;width:100%;margin-inline:auto;color:var(--ink)}
 
-    /* ── PRICING ── */
-    .pricing-tabs {
-      display: flex;
-      gap: 8px;
-      margin-bottom: 40px;
-      flex-wrap: wrap;
-    }
-    .pricing-tab {
-      padding: 8px 20px;
-      border-radius: 8px;
-      font-size: 14px;
-      font-weight: 600;
-      cursor: pointer;
-      border: 1px solid var(--border);
-      background: transparent;
-      color: var(--muted);
-      transition: all .2s;
-      font-family: 'Inter', sans-serif;
-    }
-    .pricing-tab.active, .pricing-tab:hover {
-      background: var(--accent);
-      border-color: var(--accent);
-      color: #fff;
-    }
+/* pricing */
+.seg{position:relative;display:inline-flex;gap:0;padding:5px;border-radius:999px;background:var(--water);margin-top:36px;max-width:100%;overflow-x:auto}
+.seg button{position:relative;z-index:1;min-height:44px;padding:0 20px;border:0;background:transparent;font:700 15px/1 var(--text);color:var(--ink2);cursor:pointer;border-radius:999px;white-space:nowrap;transition:color .25s}
+.seg button[aria-selected=true]{color:var(--tile-ink)}
+.seg .ind{position:absolute;z-index:0;top:5px;bottom:5px;left:0;border-radius:999px;background:var(--tile);transition:transform .35s cubic-bezier(.3,.8,.2,1),width .35s cubic-bezier(.3,.8,.2,1)}
+.panel{margin-top:34px}
+.panel[hidden]{display:none}
+.calc{display:grid;gap:28px;grid-template-columns:minmax(0,1fr);background:var(--paper);border:1px solid var(--rule);border-radius:22px;padding:clamp(22px,3.4vw,40px)}
+@media (min-width:860px){.calc{grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:56px}}
+.calc label{display:block;font-weight:700;font-size:17px}
+.range{width:100%;height:44px;margin-top:10px;accent-color:var(--mag);-webkit-appearance:none;appearance:none;background:transparent;cursor:pointer}
+.range::-webkit-slider-runnable-track{height:8px;border-radius:8px;background:linear-gradient(90deg,var(--mag) var(--f,25%),var(--rule) var(--f,25%))}
+.range::-moz-range-track{height:8px;border-radius:8px;background:var(--rule)}
+.range::-moz-range-progress{height:8px;border-radius:8px;background:var(--mag)}
+.range::-webkit-slider-thumb{-webkit-appearance:none;width:30px;height:30px;margin-top:-11px;border-radius:50%;background:var(--paper);border:4px solid var(--mag)}
+.range::-moz-range-thumb{width:22px;height:22px;border-radius:50%;background:var(--paper);border:4px solid var(--mag)}
+.scale{display:flex;justify-content:space-between;font:500 14px var(--mono);color:var(--ink2)}
+.tiers{list-style:none;margin:22px 0 0;padding:0;display:grid;gap:8px}
+.tiers li{display:grid;grid-template-columns:minmax(0,1fr) auto;gap:4px 16px;padding:12px 16px;border-radius:12px;border:1px solid var(--rule);transition:background .25s,border-color .25s}
+.tiers li.on{border-color:var(--mag);background:color-mix(in srgb,var(--mag) 7%,var(--paper))}
+.tiers b{font-weight:700}.tiers span{color:var(--ink2);font-size:15px}.tiers em{font:500 17px var(--mono);font-style:normal;white-space:nowrap;align-self:center;grid-row:1/3;grid-column:2}
+.out{display:flex;flex-direction:column;justify-content:center;gap:6px}
+.out .big{font:800 clamp(52px,7vw,88px)/1 var(--display);font-stretch:110%;letter-spacing:-.03em;font-variant-numeric:tabular-nums}
+.out .sub{font-size:18px;font-weight:600}
+.note{font-size:15px;color:var(--ink2);margin-top:18px;max-width:70ch}
+.tbl{overflow-x:auto;border:1px solid var(--rule);border-radius:18px;background:var(--paper)}
+table{width:100%;border-collapse:collapse;font-size:16px}
+th,td{padding:14px 18px;text-align:left;border-bottom:1px solid var(--rule)}
+th{font-size:14px;color:var(--ink2);font-weight:700}
+td.n,th.n{text-align:right;font-family:var(--mono);white-space:nowrap}
+tr:last-child td{border-bottom:0}
+tr.best td{background:color-mix(in srgb,var(--mag) 7%,var(--paper))}
+.badge{display:inline-block;margin-left:8px;padding:2px 9px;border-radius:999px;background:var(--mag);color:var(--mag-ink);font:700 12px/1.6 var(--text);vertical-align:3px;letter-spacing:0}
+.ret{display:grid;gap:18px;grid-template-columns:repeat(auto-fit,minmax(min(100%,270px),1fr))}
+.ret>div{position:relative;border:1px solid var(--rule);border-radius:22px;padding:28px;background:var(--paper)}
+.ret>div.rec{border:2px solid var(--mag)}
+.ret .price{font:800 46px/1 var(--display);font-stretch:110%;margin-top:12px;font-variant-numeric:tabular-nums}
+.ret .per{color:var(--ink2);font-size:15px;margin-top:6px}
+.ret ul{margin:18px 0 0;padding:16px 0 0;border-top:1px solid var(--rule);list-style:none;display:grid;gap:8px;font-size:15px}
+.ret li{padding-left:22px;position:relative}
+.ret li::before{content:"";position:absolute;left:2px;top:.55em;width:9px;height:9px;border-radius:50%;border:2px solid var(--mag)}
+@media (max-width:600px){table{font-size:14px}th,td{padding:10px 12px}.stack-t thead{display:none}.stack-t tr{display:grid;padding-block:8px;border-bottom:1px solid var(--rule)}.stack-t tr:last-child{border-bottom:0}.stack-t td{display:flex;justify-content:space-between;gap:12px;border:0;padding:4px 14px;text-align:right}.stack-t td::before{content:attr(data-l);color:var(--ink2);font:600 13px var(--text);text-align:left}}
 
-    .pricing-panel { display: none; }
-    .pricing-panel.active { display: block; }
+/* faq accordion */
+.faq{margin-top:40px;border-top:1px solid var(--rule)}
+.faq details{border-bottom:1px solid var(--rule)}
+.faq summary{display:flex;justify-content:space-between;align-items:center;gap:16px;min-height:64px;padding:14px 0;font:700 19px/1.3 var(--text);cursor:pointer;list-style:none}
+.faq summary::-webkit-details-marker{display:none}
+.faq summary::after{content:"";flex:none;width:12px;height:12px;border-right:3px solid var(--mag);border-bottom:3px solid var(--mag);transform:rotate(45deg) translate(-3px,-3px);transition:transform .3s}
+.faq details[open] summary::after{transform:rotate(225deg) translate(-3px,-3px)}
+.faq details p{color:var(--ink2);padding:0 0 22px;max-width:68ch}
+@supports (interpolate-size:allow-keywords){:root{interpolate-size:allow-keywords}.faq details::details-content{block-size:0;overflow:hidden;transition:block-size .3s,content-visibility .3s allow-discrete}.faq details[open]::details-content{block-size:auto}}
 
-    /* Hourly */
-    .hourly-grid {
-      display: grid;
-      grid-template-columns: repeat(auto-fit, minmax(240px, 1fr));
-      gap: 20px;
-    }
-    .hourly-card {
-      background: var(--card);
-      border: 1px solid var(--border);
-      border-radius: 16px;
-      padding: 32px 28px;
-      text-align: center;
-    }
-    .hourly-card.featured {
-      border-color: var(--accent);
-      position: relative;
-    }
-    .featured-badge {
-      position: absolute;
-      top: -12px;
-      left: 50%;
-      transform: translateX(-50%);
-      background: var(--accent);
-      color: #fff;
-      font-size: 11px;
-      font-weight: 700;
-      padding: 3px 14px;
-      border-radius: 100px;
-      letter-spacing: .06em;
-      text-transform: uppercase;
-      white-space: nowrap;
-    }
-    .hourly-tier { font-size: 13px; color: var(--muted); font-weight: 600; margin-bottom: 12px; letter-spacing: .04em; text-transform: uppercase; }
-    .hourly-rate { font-size: 48px; font-weight: 900; color: var(--text); letter-spacing: -.03em; line-height: 1; }
-    .hourly-rate sup { font-size: 22px; vertical-align: super; font-weight: 700; }
-    .hourly-rate sub { font-size: 16px; font-weight: 500; color: var(--muted); vertical-align: baseline; }
-    .hourly-volume { font-size: 13px; color: var(--muted); margin-top: 8px; margin-bottom: 20px; }
-    .hourly-divider { height: 1px; background: var(--border); margin: 20px 0; }
-    .hourly-best { font-size: 13px; color: var(--muted); line-height: 1.6; }
+/* main sheet + reveal footer (curved bottom edge lifts away) */
+main{position:relative;z-index:1;background:var(--paper);border-radius:0 0 clamp(28px,5vw,64px) clamp(28px,5vw,64px);box-shadow:0 30px 60px -40px rgba(0,0,0,.6)}
+footer{position:relative;z-index:0;background:var(--night);color:var(--night-ink);padding:clamp(72px,10vw,140px) 0 calc(36px + env(safe-area-inset-bottom,0px))}
+@media (min-width:760px) and (min-height:720px){footer{position:sticky;bottom:0}}
+footer h2{font-size:clamp(40px,6.4vw,92px);max-width:12em}
+footer .lede{color:var(--night-2);max-width:56ch}
+footer .btn-g{color:var(--night-ink);border-color:#2b3a48}
+footer .btn-g:hover{border-color:var(--night-ink)}
+footer .btn-p{background:var(--night-mag);border-color:var(--night-mag);color:#1a0410}
+footer :focus-visible{outline-color:var(--night-mag)}
+.direct{margin-top:22px;font-size:16px;color:var(--night-2);display:flex;flex-wrap:wrap;gap:8px 16px;align-items:center}
+.direct a{color:var(--night-ink);font-weight:600}
+.copy{min-height:44px;padding:0 16px;border-radius:999px;border:1px solid #2b3a48;background:transparent;color:var(--night-ink);font:600 15px var(--text);cursor:pointer}
+.foot{display:flex;flex-wrap:wrap;justify-content:space-between;gap:24px;margin-top:clamp(56px,8vw,110px);padding-top:28px;border-top:1px solid #1f2b37;font-size:15px;color:var(--night-2)}
+.foot nav{display:flex;flex-wrap:wrap;gap:4px 18px;max-width:640px}
+.foot a{color:var(--night-2);text-decoration:none;display:inline-flex;align-items:center;min-height:40px}
+.foot a:hover{color:var(--night-ink)}
+.foot .logo{color:var(--night-ink)}
 
-    /* Function-based */
-    .fn-table { width: 100%; border-collapse: collapse; }
-    .fn-table th {
-      background: var(--bg3);
-      padding: 14px 20px;
-      font-size: 12px;
-      font-weight: 700;
-      letter-spacing: .06em;
-      text-transform: uppercase;
-      color: var(--muted);
-      text-align: left;
-      border-bottom: 1px solid var(--border);
-    }
-    .fn-table th:not(:first-child) { text-align: center; }
-    .fn-table td {
-      padding: 16px 20px;
-      font-size: 15px;
-      border-bottom: 1px solid var(--border);
-      vertical-align: middle;
-    }
-    .fn-table tr:last-child td { border-bottom: none; }
-    .fn-table tr:nth-child(even) td { background: rgba(255,255,255,.02); }
-    .fn-table td:not(:first-child) { text-align: center; color: var(--muted); }
-    .fn-table td:first-child { font-weight: 600; }
-    .fn-table .fn-price { color: var(--accent); font-weight: 700; }
-    .fn-table .fn-badge {
-      display: inline-block;
-      background: rgba(34,197,94,.12);
-      color: var(--green);
-      font-size: 11px;
-      font-weight: 700;
-      padding: 2px 8px;
-      border-radius: 4px;
-    }
-    .fn-featured td { background: rgba(249,115,22,.04) !important; }
-    .fn-featured td:first-child { color: var(--accent); }
-    .table-wrap {
-      background: var(--card);
-      border: 1px solid var(--border);
-      border-radius: 16px;
-      overflow: hidden;
-    }
-    .table-note {
-      font-size: 13px;
-      color: var(--muted);
-      margin-top: 16px;
-      padding: 14px 20px;
-      background: var(--bg2);
-      border-radius: 10px;
-      border: 1px solid var(--border);
-    }
+/* dialogs: drawer, modal / bottom sheet, toast */
+dialog{border:0;padding:0;color:var(--ink);background:var(--paper)}
+dialog::backdrop{background:rgba(7,11,16,.55)}
+.sheet{width:min(520px,calc(100vw - 32px));border-radius:24px;padding:28px}
+.sheet h2{font-size:30px;padding-right:48px}
+.sheet .opts{display:grid;gap:10px;margin-top:20px}
+.sheet .opts .btn{width:100%;min-height:64px;flex-direction:column;align-items:flex-start;justify-content:center;gap:4px;border-radius:16px;text-align:left}
+.sheet .opts small{display:block;font-weight:500;font-size:14px;opacity:.85}
+.x{position:absolute;top:14px;right:14px;width:44px;height:44px;border-radius:50%;border:1px solid var(--rule);background:var(--paper);color:var(--ink);font:400 26px/1 var(--text);cursor:pointer}
+@media (max-width:600px){.sheet{margin:auto 0 0;width:100%;max-width:100%;border-radius:24px 24px 0 0;padding:22px 16px calc(22px + env(safe-area-inset-bottom,0px))}.sheet[open]{animation:up .32s cubic-bezier(.2,.8,.2,1)}.sheet::before{content:"";display:block;width:44px;height:5px;border-radius:5px;background:var(--rule);margin:0 auto 14px}}
+@keyframes up{from{transform:translateY(100%)}}
+.drawer{margin:0 0 0 auto;height:100%;max-height:100%;width:min(360px,88vw);padding:76px 22px 22px}
+.drawer[open]{animation:inR .3s cubic-bezier(.2,.8,.2,1)}
+@keyframes inR{from{transform:translateX(100%)}}
+.drawer nav a{display:flex;align-items:center;min-height:56px;font:700 22px var(--display);text-decoration:none;border-bottom:1px solid var(--rule)}
+.drawer .btn{margin-top:22px;width:100%;font-size:17px}
+.toast{position:fixed;left:50%;bottom:calc(92px + env(safe-area-inset-bottom,0px));z-index:200;transform:translate(-50%,20px);opacity:0;pointer-events:none;background:var(--tile);color:var(--tile-ink);padding:12px 18px;border-radius:14px;font-weight:600;font-size:15px;max-width:calc(100vw - 32px);transition:opacity .25s,transform .25s;display:flex;gap:12px;align-items:center;flex-wrap:wrap}
+.toast.show{opacity:1;transform:translate(-50%,0);pointer-events:auto}
+.toast button{background:var(--mag);color:var(--mag-ink);border:0;border-radius:999px;min-height:36px;padding:0 14px;font:700 14px var(--text);cursor:pointer}
+@media (min-width:761px){.toast{bottom:28px}}
+.bar{position:fixed;left:0;right:0;bottom:0;z-index:40;display:none;gap:10px;padding:10px 16px calc(10px + env(safe-area-inset-bottom,0px));background:color-mix(in srgb,var(--paper) 92%,transparent);backdrop-filter:blur(10px);-webkit-backdrop-filter:blur(10px);border-top:1px solid var(--rule);transform:translateY(110%);transition:transform .3s;visibility:hidden}
+.bar.show{transform:none;visibility:visible}
+.bar .btn{flex:1;min-height:50px}
+.bar .btn-g{flex:0 0 auto;padding:0 22px}
+@media (max-width:760px){.bar{display:flex}footer{padding-bottom:calc(100px + env(safe-area-inset-bottom,0px))}}
 
-    /* Retainer */
-    .retainer-grid {
-      display: grid;
-      grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
-      gap: 20px;
-    }
-    .retainer-card {
-      background: var(--card);
-      border: 1px solid var(--border);
-      border-radius: 16px;
-      padding: 36px 28px;
-      position: relative;
-    }
-    .retainer-card.featured { border-color: var(--accent); }
-    .retainer-name { font-size: 14px; font-weight: 700; color: var(--muted); letter-spacing: .06em; text-transform: uppercase; margin-bottom: 12px; }
-    .retainer-price { font-size: 44px; font-weight: 900; letter-spacing: -.03em; line-height: 1; margin-bottom: 4px; }
-    .retainer-price sup { font-size: 20px; vertical-align: super; font-weight: 700; }
-    .retainer-period { font-size: 14px; color: var(--muted); margin-bottom: 24px; }
-    .retainer-hours { font-size: 13px; color: var(--blue2); font-weight: 600; margin-bottom: 20px; }
-    .retainer-divider { height: 1px; background: var(--border); margin: 20px 0; }
-    .retainer-features { list-style: none; display: flex; flex-direction: column; gap: 10px; }
-    .retainer-features li { font-size: 14px; color: var(--muted); display: flex; align-items: flex-start; gap: 10px; line-height: 1.5; }
-    .retainer-features li::before { content: '✓'; color: var(--green); font-weight: 700; flex-shrink: 0; margin-top: 1px; }
-
-    /* ── PROCESS ── */
-    .roadmap { display: flex; flex-direction: column; gap: 0; }
-    .roadmap-item {
-      display: grid;
-      grid-template-columns: 56px 1fr;
-      gap: 0 24px;
-      position: relative;
-    }
-    .roadmap-left { display: flex; flex-direction: column; align-items: center; }
-    .roadmap-num {
-      width: 44px;
-      height: 44px;
-      border-radius: 50%;
-      background: var(--bg3);
-      border: 2px solid var(--border);
-      display: flex;
-      align-items: center;
-      justify-content: center;
-      font-size: 15px;
-      font-weight: 800;
-      color: var(--accent);
-      flex-shrink: 0;
-      z-index: 1;
-    }
-    .roadmap-line {
-      width: 2px;
-      flex: 1;
-      background: var(--border);
-      margin: 4px 0;
-      min-height: 32px;
-    }
-    .roadmap-item:last-child .roadmap-line { display: none; }
-    .roadmap-content { padding: 0 0 40px; }
-    .roadmap-phase {
-      font-size: 11px;
-      font-weight: 700;
-      letter-spacing: .1em;
-      text-transform: uppercase;
-      color: var(--accent);
-      margin-bottom: 4px;
-      margin-top: 10px;
-    }
-    .roadmap-content h3 { font-size: 19px; font-weight: 700; margin-bottom: 8px; }
-    .roadmap-content p { font-size: 15px; color: var(--muted); line-height: 1.65; }
-    .roadmap-timeline {
-      display: inline-block;
-      background: var(--bg3);
-      border: 1px solid var(--border);
-      color: var(--muted);
-      font-size: 12px;
-      font-weight: 600;
-      padding: 3px 12px;
-      border-radius: 100px;
-      margin-top: 12px;
-    }
-
-    /* ── WHAT SUCCESS LOOKS LIKE ── */
-    .success-grid {
-      display: grid;
-      grid-template-columns: repeat(auto-fit, minmax(260px, 1fr));
-      gap: 16px;
-    }
-    .success-card {
-      background: var(--card);
-      border: 1px solid var(--border);
-      border-left: 3px solid var(--green);
-      border-radius: 12px;
-      padding: 24px 22px;
-    }
-    .success-card p { font-size: 15px; color: var(--text); line-height: 1.65; }
-    .success-card p strong { color: var(--green); }
-
-    /* ── CONTACT / CTA ── */
-    .cta-section {
-      background: linear-gradient(135deg, rgba(249,115,22,.08) 0%, rgba(59,130,246,.08) 100%);
-      border: 1px solid var(--border);
-      border-radius: 24px;
-      padding: 64px 48px;
-      text-align: center;
-      max-width: 700px;
-      margin: 0 auto;
-    }
-    .cta-section h2 { font-size: clamp(26px, 4vw, 40px); font-weight: 800; letter-spacing: -.02em; margin-bottom: 16px; }
-    .cta-section p { font-size: 17px; color: var(--muted); margin-bottom: 36px; line-height: 1.65; }
-    .cta-options { display: flex; gap: 16px; justify-content: center; flex-wrap: wrap; }
-    .cta-section p.cta-direct { margin: 24px 0 0; font-size: 15px; }
-    .cta-direct a { color: var(--accent); font-weight: 600; text-decoration: none; }
-    .cta-direct a:hover { text-decoration: underline; }
-
-    /* ── FOOTER ── */
-    footer {
-      padding: 48px 24px;
-      text-align: center;
-      border-top: 1px solid var(--border);
-    }
-    .footer-logo { font-size: 20px; font-weight: 800; letter-spacing: -.02em; margin-bottom: 8px; }
-    .footer-logo span { color: var(--accent); }
-    .footer-tagline { font-size: 14px; color: var(--muted); margin-bottom: 24px; }
-    .footer-tagline a { color: inherit; text-decoration: none; }
-    .footer-tagline a:hover { color: var(--accent); }
-    .footer-links { display: flex; justify-content: center; gap: 24px; margin-bottom: 24px; flex-wrap: wrap; }
-    .footer-links a { font-size: 14px; color: var(--muted); text-decoration: none; transition: color .2s; }
-    .footer-links a:hover { color: var(--accent); }
-    .footer-copy { font-size: 13px; color: var(--muted); }
-
-    /* ── RESPONSIVE ── */
-    @media (max-width: 768px) {
-      .fn-table th:nth-child(3), .fn-table td:nth-child(3) { display: none; }
-      .cta-section { padding: 40px 24px; }
-    }
-    @media (max-width: 600px) {
-      nav { padding: 0 16px; }
-      .nav-links a { padding: 6px 10px; font-size: 13px; white-space: nowrap; }
-      .nav-links .nav-hide-sm { display: none; }
-      .trust-bar { gap: 20px; }
-      .pricing-tab { font-size: 13px; padding: 7px 14px; }
-    }
-
-    /* ══════════ CIRCUIT THEME (draft) ══════════ */
-    #circuit-bg, #circuit-fx { position: fixed; inset: 0; width: 100vw; height: 100vh; z-index: 0; pointer-events: none; }
-    nav { background: rgba(11,14,21,.78); }
-    .band { background: linear-gradient(180deg, rgba(16,20,30,0) 0%, rgba(16,20,30,.55) 14%, rgba(16,20,30,.55) 86%, rgba(16,20,30,0) 100%); }
-    .trust-bar { background: rgba(16,20,30,.55); backdrop-filter: blur(6px); -webkit-backdrop-filter: blur(6px); }
-
-    /* hero accents */
-    .hero-badge { gap: 10px; }
-    .pulse-dot { width: 8px; height: 8px; border-radius: 50%; background: var(--blue2); box-shadow: 0 0 0 0 rgba(96,165,250,.6); animation: pulse 2.4s ease-out infinite; }
-    @keyframes pulse { 0% { box-shadow: 0 0 0 0 rgba(96,165,250,.55); } 70% { box-shadow: 0 0 0 10px rgba(96,165,250,0); } 100% { box-shadow: 0 0 0 0 rgba(96,165,250,0); } }
-    .hero h1 em { background: linear-gradient(90deg, #f97316, #fbbf24); -webkit-background-clip: text; background-clip: text; color: transparent; }
-
-    /* section labels read like a trace leading into a node */
-    .section-label { display: inline-flex; align-items: center; gap: 10px; }
-    .section-label::before { content: ''; width: 22px; height: 1.5px; background: linear-gradient(90deg, transparent, currentColor); }
-    .section-label::after { content: ''; width: 6px; height: 6px; border-radius: 50%; border: 1.5px solid currentColor; order: -1; display: none; }
-    .section-label[style*="center"] { display: flex; justify-content: center; }
-
-    /* glass cards that float */
-    .problem-card, .hourly-card, .retainer-card, .table-wrap, .cta-section, .table-note {
-      background: rgba(15,19,32,.72);
-      backdrop-filter: blur(8px); -webkit-backdrop-filter: blur(8px);
-      box-shadow: 0 14px 34px -16px rgba(0,0,0,.75);
-    }
-    .float { animation: floaty 7s ease-in-out infinite; will-change: transform; transition: border-color .25s, box-shadow .25s; }
-    .table-wrap.float, .cta-section.float { animation-name: floaty-sm; }
-    @keyframes floaty { 0%, 100% { transform: translateY(0); } 50% { transform: translateY(-9px); } }
-    @keyframes floaty-sm { 0%, 100% { transform: translateY(0); } 50% { transform: translateY(-4px); } }
-    .float:hover { animation-play-state: paused; border-color: rgba(96,165,250,.45); box-shadow: 0 20px 44px -16px rgba(0,0,0,.8), 0 0 26px -8px rgba(59,130,246,.45); }
-
-    /* service + AI cards get a small trace-and-node mark */
-    .svc-card, .ai-card { position: relative; }
-    .svc-card { border-left-color: var(--blue); }
-    .ai-card { border-left-color: var(--accent); }
-    .svc-card::before, .ai-card::before { content: ''; position: absolute; top: 20px; right: 20px; width: 7px; height: 7px; border-radius: 50%; border: 1.5px solid rgba(96,165,250,.6); }
-    .svc-card::after, .ai-card::after { content: ''; position: absolute; top: 23px; right: 28px; width: 34px; height: 1.5px; background: linear-gradient(90deg, transparent, rgba(96,165,250,.5)); }
-    .ai-card::before { border-color: rgba(249,115,22,.65); }
-    .ai-card::after { background: linear-gradient(90deg, transparent, rgba(249,115,22,.55)); }
-    .svc-card h3, .ai-card h3 { padding-right: 56px; }
-
-    /* scroll reveal */
-    .reveal { opacity: 0; transform: translateY(18px); transition: opacity .7s ease, transform .7s ease; }
-    .reveal.in { opacity: 1; transform: none; }
-
-    @media (prefers-reduced-motion: reduce) {
-      .float, .pulse-dot { animation: none !important; }
-      .reveal { opacity: 1; transform: none; transition: none; }
-    }
-    /* ══════════ LIGHT THEME (matches I Made It) ══════════ */
-    body { color: var(--body); }
-    body::before { background: radial-gradient(ellipse, rgba(59,130,246,.10) 0%, transparent 65%); }
-    body::after { background: radial-gradient(ellipse, rgba(249,115,22,.10) 0%, transparent 65%); }
-    nav { background: rgba(238,241,246,.84); }
-    .nav-links a:hover { background: rgba(11,14,21,.05); }
-    .nav-links .nav-cta { background: var(--ink); color: #fff !important; }
-    .nav-links .nav-cta:hover { background: #1e2436; }
-    .btn-primary { color: var(--ink); }
-    .btn-ghost { background: rgba(255,255,255,.6); }
-    .hero-badge { background: rgba(59,130,246,.10); border-color: rgba(59,130,246,.28); color: #2563eb; }
-    .pulse-dot { background: #3b82f6; }
-    .hero h1 { letter-spacing: -.045em; color: var(--ink); }
-    .hero h1 em { background: linear-gradient(90deg, #f97316, #ea580c); -webkit-background-clip: text; background-clip: text; color: transparent; }
-    .hero p { color: var(--body); }
-    .section-title { color: var(--ink); letter-spacing: -.035em; }
-    .band { background: linear-gradient(180deg, rgba(255,255,255,0) 0%, rgba(255,255,255,.62) 14%, rgba(255,255,255,.62) 86%, rgba(255,255,255,0) 100%); }
-    .trust-bar { background: rgba(255,255,255,.66); }
-    .problem-card, .hourly-card, .retainer-card, .table-wrap, .table-note {
-      background: rgba(255,255,255,.86);
-      box-shadow: 0 16px 36px -20px rgba(15,23,42,.28), 0 2px 6px -2px rgba(15,23,42,.06);
-    }
-    .float:hover { border-color: rgba(59,130,246,.45); box-shadow: 0 22px 46px -18px rgba(15,23,42,.32), 0 0 0 4px rgba(59,130,246,.08); }
-    .svc-card::before { border-color: rgba(37,99,235,.6); }
-    .svc-card::after { background: linear-gradient(90deg, transparent, rgba(37,99,235,.5)); }
-    .pricing-tab { background: rgba(255,255,255,.7); }
-    .pricing-tab.active, .pricing-tab:hover { color: var(--ink); }
-    .featured-badge { color: var(--ink); }
-    .fn-table tr:nth-child(even) td { background: rgba(11,14,21,.025); }
-    .retainer-hours { color: #2563eb; }
-    /* closing band goes dark, like I Made It's promise band */
-    #contact { background: var(--night); }
-    .cta-section { background: linear-gradient(135deg, rgba(249,115,22,.10) 0%, rgba(59,130,246,.10) 100%); border-color: #2a3249; box-shadow: none; }
-    .cta-section h2 { color: #fff; }
-    .cta-section p { color: #94a3b8; }
-    .cta-section .section-label { color: var(--accent); }
-    .cta-section .btn-ghost { background: transparent; color: #f1f5f9; border-color: #2a3249; }
-    nav.footer-links { position: static; height: auto; padding: 0; background: none; border: 0; backdrop-filter: none; -webkit-backdrop-filter: none; }
-    .footer-logo { color: var(--ink); }
-    .recent-work { margin-top: 36px; text-align: center; }
-    .recent-label { font-size: 12px; font-weight: 700; letter-spacing: .12em; text-transform: uppercase; color: var(--muted); margin-bottom: 14px; }
-    .recent-links { display: flex; flex-wrap: wrap; justify-content: center; gap: 12px; }
-    .recent-links a { display: inline-flex; flex-direction: column; gap: 2px; padding: 12px 18px; border-radius: 12px; border: 1px solid var(--border); background: rgba(255,255,255,.86); color: var(--ink); text-decoration: none; font-weight: 600; font-size: 15px; transition: border-color .2s, transform .2s; }
-    .recent-links a span { font-weight: 400; font-size: 13px; color: var(--muted); }
-    .recent-links a:hover { border-color: rgba(59,130,246,.5); transform: translateY(-2px); }
-    .recent-note { margin-top: 18px; font-size: 14px; color: var(--muted); }
-    .recent-note a { color: #2563eb; font-weight: 600; }
-    /* ══════════ SHOWCASE FEATURES ══════════ */
-    /* rotating headline */
-    .rot-word { white-space: nowrap; }
-    .caret { display: inline-block; width: .06em; height: .82em; margin-left: .06em; vertical-align: -.04em; background: #f97316; border-radius: 2px; animation: blink 1s steps(1) infinite; }
-    @keyframes blink { 50% { opacity: 0; } }
-
-    /* floating now uses the translate property so tilt can own transform */
-    @keyframes floaty { 0%, 100% { translate: 0 0; } 50% { translate: 0 -9px; } }
-    @keyframes floaty-sm { 0%, 100% { translate: 0 0; } 50% { translate: 0 -4px; } }
-
-    /* tilt + glare */
-    .tilt { position: relative; transition: transform .35s cubic-bezier(.2,.8,.2,1), border-color .25s, box-shadow .25s; }
-    .tilt.tilting { transition: transform .08s linear, border-color .25s, box-shadow .25s; }
-    .glare { position: absolute; inset: 0; border-radius: inherit; pointer-events: none; opacity: 0; transition: opacity .3s;
-      background: radial-gradient(circle at var(--gx,50%) var(--gy,50%), rgba(255,255,255,.55), rgba(255,255,255,0) 40%); mix-blend-mode: soft-light; }
-    .glare::after { content: ''; position: absolute; inset: 0; border-radius: inherit;
-      background: radial-gradient(circle at var(--gx,50%) var(--gy,50%), rgba(96,165,250,.16), rgba(96,165,250,0) 55%); }
-    .tilt.tilting .glare { opacity: 1; }
-
-    /* before / after slider */
-    .ba-wrap { max-width: 920px; margin: 8px auto 44px; }
-    .ba { position: relative; aspect-ratio: 16 / 9; border-radius: 18px; overflow: hidden; border: 1px solid var(--border);
-      box-shadow: 0 30px 60px -28px rgba(11,14,21,.45); background: #fff; container-type: inline-size; touch-action: pan-y; cursor: ew-resize; user-select: none; -webkit-user-select: none; }
-    .ba-pane { position: absolute; inset: 0; overflow: hidden; }
-    .ba-before { clip-path: inset(0 calc(100% - var(--pos)) 0 0); }
-    .ba-line { position: absolute; top: 0; bottom: 0; left: var(--pos); width: 2px; margin-left: -1px; background: #fff; box-shadow: 0 0 0 1px rgba(11,14,21,.15), 0 0 18px rgba(249,115,22,.55); }
-    .ba-handle { position: absolute; top: 50%; left: 50%; transform: translate(-50%,-50%); width: 46px; height: 46px; border-radius: 50%; border: 2px solid #fff;
-      background: #f97316; color: #0b0e15; font: 800 20px/1 Inter, sans-serif; display: flex; align-items: center; justify-content: center; gap: 4px; cursor: ew-resize; box-shadow: 0 8px 22px rgba(249,115,22,.5); }
-    .ba-handle:focus-visible { outline: 3px solid #3b82f6; outline-offset: 3px; }
-    .ba-tag { position: absolute; bottom: 12px; padding: 4px 10px; border-radius: 999px; font-size: 11px; font-weight: 700; letter-spacing: .1em; text-transform: uppercase; background: rgba(11,14,21,.72); color: #fff; pointer-events: none; }
-    .ba-tag-l { left: 12px; } .ba-tag-r { right: 12px; background: rgba(249,115,22,.92); color: #0b0e15; }
-    @media (max-width: 600px) { .ba { aspect-ratio: 4 / 3; } .ba-tag { font-size: 9px; letter-spacing: .06em; padding: 2px 7px; bottom: 7px; } .ba-tag-l { left: 8px; } .ba-tag-r { right: 8px; } .ba-handle { width: 40px; height: 40px; } }
-    .ba-cap { text-align: center; font-size: 13px; color: var(--muted); margin-top: 12px; }
-    /* the "after" mock */
-    .ba-after { background: radial-gradient(ellipse at 80% 0%, rgba(249,115,22,.18), transparent 55%), linear-gradient(160deg, #0f1524, #0b0e15); color: #e6e9f0; font-family: Inter, sans-serif; padding: 2.4cqw 4cqw; }
-    .m-nav { display: flex; align-items: center; gap: 2.6cqw; font-size: 1.5cqw; color: #9aa4b5; }
-    .m-nav b { color: #fff; font-size: 2cqw; margin-right: auto; } .m-nav i { color: #f97316; font-style: normal; }
-    .m-btn { background: #f97316; color: #0b0e15; font-weight: 700; padding: .7cqw 1.6cqw; border-radius: .8cqw; }
-    .m-btn.big { font-size: 1.7cqw; padding: 1.1cqw 2.4cqw; }
-    .m-hero { margin: 4.5cqw auto 0; max-width: 78%; text-align: center; }
-    .m-tag { display: inline-block; font-size: 1.3cqw; color: #fbbf24; background: rgba(251,191,36,.1); border: 1px solid rgba(251,191,36,.3); padding: .5cqw 1.2cqw; border-radius: 99px; }
-    .m-h { font-size: 4.6cqw; font-weight: 800; letter-spacing: -.04em; line-height: 1.05; color: #fff; margin-top: 1.6cqw; }
-    .m-h em { font-style: normal; background: linear-gradient(90deg,#f97316,#fbbf24); -webkit-background-clip: text; background-clip: text; color: transparent; }
-    .m-p { font-size: 1.6cqw; color: #9aa4b5; margin-top: 1.6cqw; line-height: 1.5; }
-    .m-ctas { display: flex; justify-content: center; gap: 1.4cqw; align-items: center; margin-top: 2.4cqw; font-size: 1.5cqw; }
-    .m-ghost { border: 1px solid rgba(255,255,255,.25); padding: 1cqw 2cqw; border-radius: .8cqw; color: #e6e9f0; }
-    .m-cards { position: absolute; left: 4cqw; right: 4cqw; bottom: 3cqw; display: grid; grid-template-columns: repeat(3,1fr); gap: 1.6cqw; }
-    .m-cards div { background: rgba(255,255,255,.05); border: 1px solid rgba(255,255,255,.1); border-radius: 1.2cqw; padding: 1.6cqw; display: flex; flex-direction: column; gap: .4cqw; }
-    .m-cards b { font-size: 1.6cqw; color: #fff; } .m-cards span { font-size: 1.3cqw; color: #f97316; }
-    /* the "before" mock */
-    .ba-before { background: #c0c0c0 repeating-linear-gradient(45deg, #c8c8c8 0 6px, #bdbdbd 6px 12px); font-family: "Times New Roman", Times, serif; color: #000; text-align: center; padding: 2cqw 3cqw; }
-    .o-head { font-family: "Comic Sans MS", "Comic Sans", cursive; font-size: 3.6cqw; color: #0000cc; font-weight: 700; text-shadow: 2px 2px 0 #ffff00; }
-    .o-row { font-size: 1.7cqw; margin-top: 1.4cqw; } .o-row span { color: #0000ee; text-decoration: underline; }
-    .o-body { background: #fff; border: 3px ridge #888; margin: 2cqw auto 0; width: 78%; padding: 2cqw; }
-    .o-construct { background: #ffff00; font-weight: 700; font-size: 1.8cqw; padding: .6cqw; border: 2px dashed #000; }
-    .o-body p { font-size: 1.8cqw; margin-top: 1.4cqw; line-height: 1.3; text-align: left; }
-    .o-call { color: #ff0000 !important; font-weight: 700; text-align: center !important; font-size: 2.4cqw !important; animation: oblink 1.2s steps(1) infinite; }
-    @keyframes oblink { 50% { visibility: hidden; } }
-    .o-small { font-size: 1.3cqw !important; color: #666; font-style: italic; text-align: center !important; }
-    .o-counter { margin-top: 1.4cqw; font-size: 1.4cqw; } .o-counter span { font-family: "Courier New", monospace; background: #000; color: #0f0; padding: .2cqw .8cqw; letter-spacing: .2em; }
-
-    /* speed badge */
-    .lh-badge { display: inline-flex; flex-wrap: wrap; align-items: center; justify-content: center; gap: 14px 18px; margin: 0 auto 22px; padding: 14px 20px; border-radius: 16px;
-      border: 1px solid var(--border); background: rgba(255,255,255,.75); text-decoration: none; color: var(--ink); transition: border-color .2s, transform .2s; }
-    .lh-badge:hover { border-color: rgba(34,197,94,.55); transform: translateY(-2px); }
-    .lh-title { font-size: 12px; font-weight: 700; letter-spacing: .1em; text-transform: uppercase; color: var(--muted); }
-    .lh-score { display: inline-flex; align-items: center; gap: 8px; }
-    .lh-score b { width: 38px; height: 38px; border-radius: 50%; display: grid; place-items: center; font-size: 13px; font-weight: 800; color: #0f7a3a;
-      background: radial-gradient(closest-side, #fff 78%, transparent 80% 100%), conic-gradient(#22c55e calc(var(--v) * 1%), rgba(34,197,94,.15) 0); }
-    .lh-score i { font-style: normal; font-size: 13px; color: var(--muted); }
-    .lh-run { font-size: 13px; font-weight: 600; color: #2563eb; }
-    footer { text-align: center; }
-    @media (max-width: 600px) { .lh-badge { display: grid; grid-template-columns: 1fr 1fr; justify-items: start; gap: 12px 16px; } .lh-title, .lh-run { grid-column: 1 / -1; justify-self: center; } }
-
-    @media (prefers-reduced-motion: reduce) {
-      .caret, .o-call { animation: none !important; }
-    }
-  </style>
+@media (prefers-reduced-motion:reduce){
+  html{scroll-behavior:auto}
+  *,*::before,*::after{animation:none!important;transition:none!important}
+  .js .say .w{opacity:1}
+}
+</style>
 </head>
 <body>
-<canvas id="circuit-bg" aria-hidden="true"></canvas>
+<a class="skip" href="#top">Skip to content</a>
 
-<!-- NAV -->
-<nav>
-  <a href="/" class="nav-logo">Mindhelm<span>.</span></a>
-  <ul class="nav-links">
-    <li><a href="#ai-setup">AI Services</a></li>
-    <li class="nav-hide-sm"><a href="#websites">Websites</a></li>
-    <li class="nav-hide-sm"><a href="#what-we-build">RevOps</a></li>
-    <li><a href="/imadeit/">I Made It</a></li>
-    <li class="nav-hide-sm"><a href="#pricing">Pricing</a></li>
-    <li><a href="#contact" class="nav-cta">Get Started</a></li>
-  </ul>
-</nav>
+<header class="nav">
+  <div class="wrap">
+    <a href="/" class="logo" aria-label="Mindhelm AI home"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="8.5" fill="none" stroke="currentColor" stroke-width="2.4"/><circle cx="12" cy="12" r="3.2" fill="var(--mag)"/></svg>Mindhelm</a>
+    <ul class="links">
+      <li><a href="#ai-setup"><span class="roll"><span data-t="AI services">AI services</span></span></a></li>
+      <li><a href="#websites"><span class="roll"><span data-t="Websites">Websites</span></span></a></li>
+      <li><a href="#revops"><span class="roll"><span data-t="RevOps">RevOps</span></span></a></li>
+      <li><a href="#pricing"><span class="roll"><span data-t="Pricing">Pricing</span></span></a></li>
+      <li><a href="/imadeit/"><span class="roll"><span data-t="I Made It">I Made It</span></span></a></li>
+    </ul>
+    <a href="#contact" class="btn btn-p" data-book><span class="roll"><span data-t="Book a call">Book a call</span></span></a>
+    <button class="burger" type="button" aria-label="Open menu" aria-haspopup="dialog" data-open="menu"><svg width="22" height="22" viewBox="0 0 22 22" aria-hidden="true"><path d="M3 6h16M3 11h16M3 16h16" stroke="currentColor" stroke-width="2.2" stroke-linecap="round"/></svg></button>
+  </div>
+</header>
 
-<!-- HERO -->
-<section class="hero">
-  <div class="hero-badge"><span class="pulse-dot"></span>AI Setup, Websites &amp; Fractional RevOps · Tampa, FL</div>
-  <h1 aria-label="Put AI to Work in Your Business.">Put AI to Work<br/><em aria-hidden="true">in Your <span class="rot-word" data-words="Business.|Bookings.|Reviews.|Follow-Ups.|Inbox.|Scheduling.">Business.</span></em><span class="caret" aria-hidden="true"></span></h1>
-  <p>Chatbots that answer customers, follow-ups that send themselves, and tools that finally talk to each other. We set up practical AI around how you already work, then train your team to use it.</p>
-  <div class="hero-ctas">
-    <a href="mailto:hello@streakbizsolutions.com?subject=AI%20setup%20for%20my%20business" class="btn-primary">Book a Free AI Setup Call</a>
-    <a href="#ai-setup" class="btn-ghost">See What We Set Up</a>
+<main id="top" tabindex="-1">
+<!-- HERO: the chart -->
+<section class="hero" aria-labelledby="h1">
+  <div class="wrap">
+    <div class="hero-copy" id="hero-copy">
+      <h1 id="h1"><span class="sr">Put AI to work on your follow-ups, bookings, reviews, inbox, scheduling and pipeline.</span><span aria-hidden="true">Put AI to work on your</span></h1>
+      <div class="flap" id="flap" aria-hidden="true"></div>
+      <p class="lede">Chatbots that answer customers, follow-ups that send themselves, and tools that finally talk to each other. We set up practical AI around how you already work, then train your team to use it.</p>
+      <div class="cta-row">
+        <a href="#contact" class="btn btn-p mag" data-book><span class="roll"><span data-t="Book a free AI setup call">Book a free AI setup call</span></span></a>
+        <a href="#ai-setup" class="btn btn-g">See what we set up</a>
+      </div>
+      <ul class="facts">
+        <li><svg viewBox="0 0 16 16" aria-hidden="true"><circle cx="8" cy="8" r="6" fill="none" stroke="currentColor" stroke-width="2"/><circle cx="8" cy="8" r="2" fill="currentColor"/></svg>15+ years in revenue operations</li>
+        <li><svg viewBox="0 0 16 16" aria-hidden="true"><circle cx="8" cy="8" r="6" fill="none" stroke="currentColor" stroke-width="2"/><circle cx="8" cy="8" r="2" fill="currentColor"/></svg>No long-term contracts</li>
+        <li><svg viewBox="0 0 16 16" aria-hidden="true"><circle cx="8" cy="8" r="6" fill="none" stroke="currentColor" stroke-width="2"/><circle cx="8" cy="8" r="2" fill="currentColor"/></svg>Remote, or on-site across Tampa Bay</li>
+      </ul>
+    </div>
+  </div>
+  <div class="hero-art" aria-hidden="true"><canvas id="chart"></canvas></div>
+</section>
+
+<!-- PROBLEM: scroll text reveal -->
+<section class="band" aria-labelledby="p-h">
+  <div class="wrap">
+    <h2 id="p-h" class="lbl">Sound familiar?</h2>
+    <p class="say" data-say>A customer asks a question at 9 p.m. and hears back the next afternoon, if at all. Quotes go unchased. Review requests never go out. Your team types the same details into the CRM, the inbox and a spreadsheet, answers the same questions about hours and pricing all day, and nobody has had a spare hour to work out which AI tools would fix any of it. <span class="k">That's the work we take off your plate.</span></p>
   </div>
 </section>
 
-<!-- TRUST BAR -->
-<div class="trust-bar">
-  <div class="trust-item"><span>✓</span> No Long-Term Contracts</div>
-  <div class="trust-item"><span>✓</span> Working Systems, Not Slide Decks</div>
-  <div class="trust-item"><span>✓</span> Built Around Your Tools</div>
-  <div class="trust-item"><span>✓</span> On-Site Across Tampa Bay</div>
-</div>
-
-<!-- THE PROBLEM -->
-<section class="section">
-  <div class="section-inner">
-    <div class="section-header">
-      <div class="section-label">The Problem</div>
-      <h2 class="section-title">Sound Familiar?</h2>
-      <p class="section-sub">Most small and growing businesses lose hours every week to work a well-set-up AI tool could handle.</p>
+<!-- AI SERVICES: stacking cards -->
+<section class="band water" id="ai-setup" aria-labelledby="ai-h">
+  <div class="wrap">
+    <div class="svc-head">
+      <h2 id="ai-h">Practical AI for your business</h2>
+      <p class="lede">We set up AI tools that fit how you already work, connect them to the software you use, and train your team. Remote by default, with on-site help for Tampa Bay businesses. You get working systems, not a slide deck.</p>
     </div>
-    <div class="problem-grid">
-      <div class="problem-card">
-        <h3>Leads Wait Hours for a Reply</h3>
-        <p>A customer asks a question at 9 p.m. and hears back the next afternoon, if at all. By then they've called someone else.</p>
-      </div>
-      <div class="problem-card">
-        <h3>Follow-Ups Slip Through</h3>
-        <p>Quotes go unchased, appointments get missed, and review requests never go out because nobody had time to send them.</p>
-      </div>
-      <div class="problem-card">
-        <h3>Your Team Is Copy-Pasting All Day</h3>
-        <p>The same information gets typed into the CRM, the inbox, the calendar and a spreadsheet. Every copy is a chance for a mistake.</p>
-      </div>
-      <div class="problem-card">
-        <h3>Reviews and Listings Go Stale</h3>
-        <p>Your Google profile shows old hours, unanswered reviews and no recent posts, and customers notice.</p>
-      </div>
-      <div class="problem-card">
-        <h3>Nobody Knows Where to Start With AI</h3>
-        <p>Everyone hears AI can help, but no one has time to figure out which tools fit or how to use them safely.</p>
-      </div>
-      <div class="problem-card">
-        <h3>The Same Questions, Over and Over</h3>
-        <p>Hours, pricing, availability, directions. Your team answers them all day instead of doing the work only they can do.</p>
-      </div>
-    </div>
+    <ol class="stack">
+      <li class="card" style="--i:0">
+        <svg viewBox="0 0 80 80" aria-hidden="true"><path d="M32 70h16l-3-40h-10z" fill="none" stroke="currentColor" stroke-width="3" stroke-linejoin="round"/><rect x="33" y="20" width="14" height="10" rx="2" fill="none" stroke="currentColor" stroke-width="3"/><path d="M40 12v8" stroke="currentColor" stroke-width="3"/><path d="M50 25l18-8M50 25l18 8M30 25l-18-8M30 25l-18 8" stroke="var(--mag)" stroke-width="3" stroke-linecap="round"/><path d="M24 70h32" stroke="currentColor" stroke-width="3" stroke-linecap="round"/></svg>
+        <div><h3>AI chatbots</h3><p>Answer customer questions on your website around the clock, capture leads, and hand off to your team when a person is needed.</p></div>
+        <div class="tag"><span class="chip">Answers at 9 p.m.</span><span class="chip">Captures the lead</span><span class="chip">Hands off to a person</span></div>
+      </li>
+      <li class="card" style="--i:1">
+        <svg viewBox="0 0 80 80" aria-hidden="true"><path d="M40 14l14 40H26z" fill="none" stroke="currentColor" stroke-width="3" stroke-linejoin="round"/><path d="M20 62q20 10 40 0" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round"/><circle cx="40" cy="40" r="5" fill="var(--mag)"/><path d="M60 24q6 6 0 12M66 20q10 10 0 20" fill="none" stroke="var(--mag)" stroke-width="3" stroke-linecap="round"/></svg>
+        <div><h3>Automated follow-ups</h3><p>Quote follow-ups, appointment reminders, and review requests that go out on time without anyone remembering to send them.</p></div>
+        <div class="tag"><span class="chip">Quotes</span><span class="chip">Reminders</span><span class="chip">Review requests</span></div>
+      </li>
+      <li class="card" style="--i:2">
+        <svg viewBox="0 0 80 80" aria-hidden="true"><path d="M26 70V12" stroke="currentColor" stroke-width="3" stroke-linecap="round"/><path d="M26 14h34l-8 12 8 12H26" fill="none" stroke="currentColor" stroke-width="3" stroke-linejoin="round"/><path d="M38 26l3 6 6 1-4.5 4 1 6-5.5-3-5.5 3 1-6-4.5-4 6-1z" fill="var(--mag)"/><path d="M16 70h22" stroke="currentColor" stroke-width="3" stroke-linecap="round"/></svg>
+        <div><h3>Google Business Profile management</h3><p>Review responses, regular posts, accurate hours and services, and a monthly report on how customers find you.</p></div>
+        <div class="tag"><span class="chip">Reviews answered</span><span class="chip">Regular posts</span><span class="chip">Monthly report</span></div>
+      </li>
+      <li class="card" style="--i:3">
+        <svg viewBox="0 0 80 80" aria-hidden="true"><circle cx="40" cy="40" r="26" fill="none" stroke="currentColor" stroke-width="3"/><path d="M40 18l6 22-6 22-6-22z" fill="none" stroke="currentColor" stroke-width="3" stroke-linejoin="round"/><path d="M40 18l6 22H34z" fill="var(--mag)"/><path d="M40 8v6M40 66v6M8 40h6M66 40h6" stroke="currentColor" stroke-width="3" stroke-linecap="round"/></svg>
+        <div><h3>AI training for your team</h3><p>Hands-on sessions so your people use AI for email, writing, and research safely and well.</p></div>
+        <div class="tag"><span class="chip">Hands-on</span><span class="chip">Email and writing</span><span class="chip">Safe use</span></div>
+      </li>
+      <li class="card" style="--i:4">
+        <svg viewBox="0 0 80 80" aria-hidden="true"><circle cx="16" cy="40" r="7" fill="none" stroke="currentColor" stroke-width="3"/><circle cx="64" cy="20" r="7" fill="none" stroke="currentColor" stroke-width="3"/><circle cx="64" cy="60" r="7" fill="none" stroke="currentColor" stroke-width="3"/><path d="M23 40c18 0 16-20 34-20M23 40c18 0 16 20 34 20" fill="none" stroke="var(--mag)" stroke-width="3" stroke-dasharray="5 5"/></svg>
+        <div><h3>Connect your tools</h3><p>Link AI to your CRM, inbox, calendar, and forms so information moves on its own instead of by copy and paste.</p></div>
+        <div class="tag"><span class="chip">CRM</span><span class="chip">Inbox</span><span class="chip">Calendar</span><span class="chip">Forms</span></div>
+      </li>
+      <li class="card" style="--i:5">
+        <svg viewBox="0 0 80 80" aria-hidden="true"><circle cx="40" cy="16" r="6" fill="none" stroke="currentColor" stroke-width="3"/><path d="M40 22v44M28 32h24" stroke="currentColor" stroke-width="3" stroke-linecap="round"/><path d="M16 46q2 20 24 20t24-20" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round"/><path d="M12 50l4-6 6 4M68 50l-4-6-6 4" fill="none" stroke="var(--mag)" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/></svg>
+        <div><h3>Support after launch</h3><p>We monitor, fix, and improve what we set up so it keeps working as your business changes.</p></div>
+        <div class="tag"><span class="chip">Monitoring</span><span class="chip">Fixes</span><span class="chip">Improvements</span></div>
+      </li>
+    </ol>
   </div>
 </section>
 
-<!-- AI SETUP -->
-<section class="section band" id="ai-setup">
-  <div class="section-inner">
-    <div class="section-header">
-      <div class="section-label">AI Services</div>
-      <h2 class="section-title">Practical AI for Your Business</h2>
-      <p class="section-sub">We set up AI tools that fit how you already work, connect them to the software you use, and train your team. Remote by default, with on-site help available for Tampa Bay businesses. You get working systems, not a slide deck.</p>
+<!-- HOW IT WORKS: pinned course map + stepper -->
+<section class="band" aria-labelledby="how-h">
+  <div class="wrap course">
+    <div class="course-map">
+      <h2 id="how-h">From the first call to running on its own</h2>
+      <p class="lede">Every engagement starts with a conversation. We shape the work around where your hours go, one piece at a time or as a package.</p>
+      <svg viewBox="0 0 520 300" aria-hidden="true" style="margin-top:28px;background:var(--water);border-radius:20px">
+        <path class="trk" d="M40 250 C120 250 130 170 200 160 S300 190 340 120 S430 60 480 50"/>
+        <path class="run" id="run" d="M40 250 C120 250 130 170 200 160 S300 190 340 120 S430 60 480 50"/>
+        <g class="wp"><circle r="13" cx="40" cy="250"/><circle class="c" r="5" cx="40" cy="250"/><text x="40" y="284" text-anchor="middle">Call</text></g>
+        <g class="wp"><circle r="13" cx="200" cy="160"/><circle class="c" r="5" cx="200" cy="160"/><text x="200" y="135" text-anchor="middle">Plan</text></g>
+        <g class="wp"><circle r="13" cx="340" cy="120"/><circle class="c" r="5" cx="340" cy="120"/><text x="340" y="160" text-anchor="middle">Build</text></g>
+        <g class="wp"><circle r="13" cx="480" cy="50"/><circle class="c" r="5" cx="480" cy="50"/><text x="468" y="90" text-anchor="end">Train and support</text></g>
+      </svg>
     </div>
-    <div class="problem-grid">
-      <div class="problem-card ai-card">
-        <h3>AI Chatbots</h3>
-        <p>Answer customer questions on your website around the clock, capture leads, and hand off to your team when a person is needed.</p>
-      </div>
-      <div class="problem-card ai-card">
-        <h3>Automated Follow-Ups</h3>
-        <p>Quote follow-ups, appointment reminders, and review requests that go out on time without anyone remembering to send them.</p>
-      </div>
-      <div class="problem-card ai-card">
-        <h3>Google Business Profile Management</h3>
-        <p>Review responses, regular posts, accurate hours and services, and a monthly report on how customers find you.</p>
-      </div>
-      <div class="problem-card ai-card">
-        <h3>AI Training for Your Team</h3>
-        <p>Hands-on sessions so your people use AI for email, writing, and research safely and well.</p>
-      </div>
-      <div class="problem-card ai-card">
-        <h3>Connect Your Tools</h3>
-        <p>Link AI to your CRM, inbox, calendar, and forms so information moves on its own instead of by copy and paste.</p>
-      </div>
-      <div class="problem-card ai-card">
-        <h3>Support After Launch</h3>
-        <p>We monitor, fix, and improve what we set up so it keeps working as your business changes.</p>
-      </div>
-    </div>
-    <div class="hero-ctas" style="justify-content:center; margin-top:32px;">
-      <a href="mailto:hello@streakbizsolutions.com?subject=AI%20setup%20for%20my%20business" class="btn-primary">Book an AI Setup Call</a>
-    </div>
+    <ol class="steps" id="steps">
+      <li><span class="when">Free</span><h3>Talk it through</h3><p>A call about where the hours go: the questions your team answers all day, the follow-ups that slip, the tools that don't talk to each other.</p></li>
+      <li><span class="when">Before any work starts</span><h3>Agree the plan</h3><p>We scope the work together, one piece at a time or as a package, and settle the price before anything starts. No long-term contract.</p></li>
+      <li><span class="when">Around your tools</span><h3>Build and connect</h3><p>We set up the AI around how you already work and connect it to the software you use. Remote by default, on-site across Tampa Bay.</p></li>
+      <li><span class="when">And after</span><h3>Train and support</h3><p>Hands-on training so your team uses it well, then we monitor, fix and improve it as your business changes.</p></li>
+    </ol>
   </div>
 </section>
 
-<!-- WEBSITES -->
-<section class="section" id="websites">
-  <div class="section-inner">
-    <div class="section-header">
-      <div class="section-label">Websites</div>
-      <h2 class="section-title">A Website That Works as Hard as You Do</h2>
-      <p class="section-sub">Custom sites for small businesses, rentals and venues, built to load fast, look right on a phone and turn visitors into calls and bookings. Want a chatbot or automatic follow-ups on it? We can build those in too.</p>
+<!-- WEBSITES: before/after -->
+<section class="band water" id="websites" aria-labelledby="web-h">
+  <div class="wrap">
+    <div class="svc-head">
+      <h2 id="web-h">A website that works as hard as you do</h2>
+      <p class="lede">Custom sites for small businesses, rentals and venues, built to load fast, look right on a phone and turn visitors into calls and bookings. Want a chatbot or automatic follow-ups on it? We build those in too.</p>
     </div>
-    <div class="ba-wrap reveal-me">
+    <div class="ba-wrap">
       <div class="ba" id="ba" style="--pos:50%">
         <div class="ba-pane ba-after" aria-hidden="true">
-          <div class="m-nav"><b>Bayside<i>.</i></b><span>Services</span><span>Reviews</span><span class="m-btn">Book Now</span></div>
+          <div class="m-nav"><b>Bayside</b><span>Services</span><span>Reviews</span><span class="m-btn">Book now</span></div>
           <div class="m-hero">
             <div class="m-tag">★★★★★ 4.9 from 212 local reviews</div>
-            <div class="m-h">Fast, Friendly Plumbing<br/><em>Across Tampa Bay.</em></div>
+            <div class="m-h">Fast, friendly plumbing across Tampa Bay.</div>
             <div class="m-p">Same-day repairs, upfront pricing, and online booking in under a minute.</div>
-            <div class="m-ctas"><span class="m-btn big">Book a Visit</span><span class="m-ghost">Call (555) 010-0199</span></div>
+            <div class="m-ctas"><span class="m-btn big">Book a visit</span><span class="m-ghost">Call (555) 010-0199</span></div>
           </div>
-          <div class="m-cards"><div><b>Leaks &amp; Repairs</b><span>Same day</span></div><div><b>Water Heaters</b><span>Install or fix</span></div><div><b>Drain Cleaning</b><span>Fixed price</span></div></div>
+          <div class="m-cards"><div><b>Leaks &amp; repairs</b><span>Same day</span></div><div><b>Water heaters</b><span>Install or fix</span></div><div><b>Drain cleaning</b><span>Fixed price</span></div></div>
         </div>
         <div class="ba-pane ba-before" aria-hidden="true">
           <div class="o-head">~*~ WELCOME TO BAYSIDE PLUMBING ~*~</div>
@@ -858,282 +448,196 @@
             <div class="o-counter">Visitors: <span>000412</span></div>
           </div>
         </div>
-        <div class="ba-line"><button class="ba-handle" role="slider" aria-label="Compare before and after" aria-valuemin="0" aria-valuemax="100" aria-valuenow="50"><span>‹</span><span>›</span></button></div>
+        <div class="ba-line"><button class="ba-handle" type="button" role="slider" aria-label="Compare the old and new website" aria-valuemin="0" aria-valuemax="100" aria-valuenow="50" aria-valuetext="50% old site"><span aria-hidden="true">‹</span><span aria-hidden="true">›</span></button></div>
         <span class="ba-tag ba-tag-l">Before</span><span class="ba-tag ba-tag-r">After</span>
       </div>
-      <p class="ba-cap">Drag to compare. A sample redesign for a made-up local business.</p>
+      <p class="ba-cap">Drag or use the arrow keys to compare. A sample redesign for a made-up local business.</p>
     </div>
-    <div class="problem-grid">
-      <div class="problem-card svc-card">
-        <h3>Small-Business Websites</h3>
-        <p>A fast, phone-friendly site built around your services, your area and how customers reach you. Designed for your business, not pulled from a template.</p>
-      </div>
-      <div class="problem-card svc-card">
-        <h3>Booking and Availability Sites</h3>
-        <p>Direct-booking pages with a live availability calendar for rentals, venues and appointments, so customers book with you instead of through a marketplace.</p>
-      </div>
-      <div class="problem-card svc-card">
-        <h3>Event and Venue Sites</h3>
-        <p>Show off the space, the packages and the details people ask about, with an inquiry form that lands in your inbox.</p>
-      </div>
-      <div class="problem-card svc-card">
-        <h3>Service Menus and Quote Requests</h3>
-        <p>A clear menu of what you offer and a request-a-quote form that collects the details you need before you call back.</p>
-      </div>
-      <div class="problem-card svc-card">
-        <h3>Hosting and a Domain You Own</h3>
-        <p>We set your site up on low-cost hosting under your own domain. You own the files and the address, with no lock-in.</p>
-      </div>
-      <div class="problem-card svc-card">
-        <h3>Updates When You Need Them</h3>
-        <p>New photos, prices or services when things change, plus a check that forms and links still work.</p>
-      </div>
+    <div class="grid3">
+      <div><h3>Small-business websites</h3><p>A fast, phone-friendly site built around your services, your area and how customers reach you. Designed for your business, not pulled from a template.</p></div>
+      <div><h3>Booking and availability sites</h3><p>Direct-booking pages with a live availability calendar for rentals, venues and appointments, so customers book with you instead of through a marketplace.</p></div>
+      <div><h3>Event and venue sites</h3><p>Show off the space, the packages and the details people ask about, with an inquiry form that lands in your inbox.</p></div>
+      <div><h3>Service menus and quote requests</h3><p>A clear menu of what you offer and a request-a-quote form that collects the details you need before you call back.</p></div>
+      <div><h3>Hosting and a domain you own</h3><p>We set your site up on low-cost hosting under your own domain. You own the files and the address, with no lock-in.</p></div>
+      <div><h3>Updates when you need them</h3><p>New photos, prices or services when things change, plus a check that forms and links still work.</p></div>
     </div>
-    <div class="recent-work">
-      <div class="recent-label">Examples</div>
-      <div class="recent-links">
-        <a href="https://yakinventures.com" target="_blank" rel="noopener">Yakinventures <span>Kayak and paddleboard rentals</span></a>
-        <a href="https://streakbizsolutions.com/">Mindhelm AI <span>This site</span></a>
-      </div>
-      <p class="recent-note">Need a personal website for your career instead? <a href="/imadeit/">See I Made It</a>.</p>
-    </div>
-    <div class="hero-ctas" style="justify-content:center; margin-top:32px;">
-      <a href="mailto:hello@streakbizsolutions.com?subject=Website%20for%20my%20business" class="btn-primary">Talk About a Website</a>
+    <div class="examples">
+      <a class="ex" href="https://yakinventures.com" target="_blank" rel="noopener">Yakinventures <span>Kayak and paddleboard rentals</span></a>
+      <a class="ex" href="https://streakbizsolutions.com/">Mindhelm AI <span>This site</span></a>
+      <a href="#contact" class="btn btn-p" data-book data-subject="Website for my business">Talk about a website</a>
+      <p>Need a personal website for your career instead? <a href="/imadeit/">See I Made It</a>.</p>
     </div>
   </div>
 </section>
 
-<!-- WHAT WE BUILD -->
-<section class="section" id="what-we-build">
-  <div class="section-inner">
-    <div class="section-header">
-      <div class="section-label">Also From Mindhelm AI · RevOps</div>
-      <h2 class="section-title">Fractional RevOps, When You're Ready</h2>
-      <p class="section-sub">Fifteen years of revenue operations, available on its own or as a package, in whatever CRM you run. No fixed playbook: we scope each engagement together in a conversation.</p>
+<!-- REVOPS -->
+<section class="band" id="revops" aria-labelledby="rev-h">
+  <div class="wrap">
+    <div class="svc-head">
+      <h2 id="rev-h">Fractional RevOps, when you're ready</h2>
+      <p class="lede">Fifteen years of revenue operations, available on its own or as a package, in whatever CRM you run. No fixed playbook: we scope each engagement together in a conversation.</p>
     </div>
-    <div class="problem-grid">
-      <div class="problem-card svc-card">
-        <h3>CRM &amp; Pipeline Foundation</h3>
-        <p>Standardized pipeline stages with written definitions, required fields, and lifecycle mapping. Duplicate merges and data cleanup so your team stops second-guessing the numbers.</p>
-      </div>
-      <div class="problem-card svc-card">
-        <h3>Reporting &amp; Dashboards</h3>
-        <p>Dashboards built for the people who use them: leadership, sales managers, marketing, and reps. Real-time visibility instead of Monday-morning spreadsheets.</p>
-      </div>
-      <div class="problem-card svc-card">
-        <h3>Forecasting &amp; Attribution</h3>
-        <p>A forecast your leadership can trust, with gap-to-quota in plain view. Revenue tied back to source, campaign, and channel so spend decisions rest on data.</p>
-      </div>
-      <div class="problem-card svc-card">
-        <h3>Lead Lifecycle &amp; Routing</h3>
-        <p>Clear lifecycle stages, automatic routing, and follow-up tasks so no lead sits unassigned while a competitor answers the phone.</p>
-      </div>
-      <div class="problem-card svc-card">
-        <h3>Sales Process Design</h3>
-        <p>A documented sales process your reps can follow, built around how your team actually sells.</p>
-      </div>
-      <div class="problem-card svc-card">
-        <h3>Governance &amp; Documentation</h3>
-        <p>Every process, definition, and workflow written down in a RunBook your team owns, so a future in-house hire walks into a system, not a mess.</p>
-      </div>
+    <div class="grid3">
+      <div><h3>CRM and pipeline foundation</h3><p>Standardized pipeline stages with written definitions, required fields, and lifecycle mapping. Duplicate merges and data cleanup so your team stops second-guessing the numbers.</p></div>
+      <div><h3>Reporting and dashboards</h3><p>Dashboards built for the people who use them: leadership, sales managers, marketing, and reps. Real-time visibility instead of Monday-morning spreadsheets.</p></div>
+      <div><h3>Forecasting and attribution</h3><p>A forecast your leadership can trust, with gap-to-quota in plain view. Revenue tied back to source, campaign, and channel so spend decisions rest on data.</p></div>
+      <div><h3>Lead lifecycle and routing</h3><p>Clear lifecycle stages, automatic routing, and follow-up tasks so no lead sits unassigned while a competitor answers the phone.</p></div>
+      <div><h3>Sales process design</h3><p>A documented sales process your reps can follow, built around how your team actually sells.</p></div>
+      <div><h3>Governance and documentation</h3><p>Every process, definition, and workflow written down in a RunBook your team owns, so a future in-house hire walks into a system, not a mess.</p></div>
+    </div>
+  </div>
+</section>
+
+<!-- WHO -->
+<section class="band water" aria-labelledby="who-h">
+  <div class="wrap who">
+    <svg class="who-mark" viewBox="0 0 200 200" aria-hidden="true"><circle cx="100" cy="100" r="86" fill="none" stroke="currentColor" stroke-width="2" stroke-dasharray="2 6"/><circle cx="100" cy="100" r="64" fill="none" stroke="currentColor" stroke-width="10"/><g stroke="currentColor" stroke-width="10" stroke-linecap="round"><path d="M100 14v28M100 158v28M14 100h28M158 100h28M39 39l20 20M141 141l20 20M161 39l-20 20M59 141l-20 20"/></g><circle cx="100" cy="100" r="22" fill="var(--mag)"/></svg>
+    <div>
+      <h2 id="who-h">You work directly with the person who builds it</h2>
+      <p class="lede" style="color:var(--ink)">Mike Despres started Mindhelm AI after more than 15 years in revenue operations: financial systems, international operations, revenue analytics, and coaching and quality oversight for a floor of 70+ sales reps. The person on your first call is the person who sets up your systems.</p>
+      <div class="creds"><span class="chip">Lean Six Sigma Black Belt</span><span class="chip">Agile Leadership certified</span><span class="chip">Based in Tampa, FL</span></div>
     </div>
   </div>
 </section>
 
 <!-- PRICING -->
-<section class="section band" id="pricing">
-  <div class="section-inner">
-    <div class="section-header">
-      <div class="section-label">Pricing</div>
-      <h2 class="section-title">RevOps Engagements</h2>
-      <p class="section-sub">AI setup and websites are scoped on a call. For RevOps work, use these as a starting point: every engagement is a conversation first, and the final scope and price are set together.</p>
+<section class="band" id="pricing" aria-labelledby="pr-h">
+  <div class="wrap">
+    <div class="svc-head">
+      <h2 id="pr-h">RevOps pricing, up front</h2>
+      <p class="lede">AI setup and websites are scoped on a call. For RevOps work, use these as a starting point: every engagement is a conversation first, and the final scope and price are set together.</p>
+    </div>
+    <div class="seg" role="tablist" aria-label="Pricing models" id="seg">
+      <span class="ind" aria-hidden="true"></span>
+      <button type="button" role="tab" id="t-hourly" aria-controls="p-hourly" aria-selected="true">Hourly</button>
+      <button type="button" role="tab" id="t-project" aria-controls="p-project" aria-selected="false" tabindex="-1">Project</button>
+      <button type="button" role="tab" id="t-monthly" aria-controls="p-monthly" aria-selected="false" tabindex="-1">Monthly retainer</button>
     </div>
 
-    <div class="pricing-tabs">
-      <button class="pricing-tab active" onclick="showTab('hourly', this)">Hourly Rate</button>
-      <button class="pricing-tab" onclick="showTab('function', this)">Project / Function</button>
-      <button class="pricing-tab" onclick="showTab('retainer', this)">Monthly Retainer</button>
-    </div>
-
-    <!-- HOURLY PANEL -->
-    <div class="pricing-panel active" id="panel-hourly">
-      <div class="hourly-grid">
-        <div class="hourly-card">
-          <div class="hourly-tier">Standard</div>
-          <div class="hourly-rate"><sup>$</sup>150<sub>/hr</sub></div>
-          <div class="hourly-volume">20+ hours / month</div>
-          <div class="hourly-divider"></div>
-          <div class="hourly-best">Best for steady, ongoing engagements with predictable monthly scope.</div>
+    <div class="panel" role="tabpanel" id="p-hourly" aria-labelledby="t-hourly">
+      <div class="calc">
+        <div>
+          <label for="hrs">Hours you expect each month</label>
+          <input class="range" type="range" id="hrs" min="2" max="40" step="1" value="12" />
+          <div class="scale" aria-hidden="true"><span>2</span><span>10</span><span>20</span><span>40</span></div>
+          <ul class="tiers" id="tiers">
+            <li data-min="20"><b>Standard</b><span>20+ hours a month. Steady, ongoing work with predictable scope.</span><em>$150/hr</em></li>
+            <li data-min="10"><b>Mid-volume</b><span>10–19 hours a month. Regular work where scope varies week to week.</span><em>$165/hr</em></li>
+            <li data-min="0"><b>Low volume</b><span>Under 10 hours a month. Spot work, one-off asks, advisory sessions.</span><em>$185/hr</em></li>
+          </ul>
         </div>
-        <div class="hourly-card featured">
-          <div class="featured-badge">MOST FLEXIBLE</div>
-          <div class="hourly-tier">Mid-Volume</div>
-          <div class="hourly-rate"><sup>$</sup>165<sub>/hr</sub></div>
-          <div class="hourly-volume">10–19 hours / month</div>
-          <div class="hourly-divider"></div>
-          <div class="hourly-best">Best for regular engagements where scope varies week to week.</div>
-        </div>
-        <div class="hourly-card">
-          <div class="hourly-tier">Low Volume</div>
-          <div class="hourly-rate"><sup>$</sup>185<sub>/hr</sub></div>
-          <div class="hourly-volume">Under 10 hours / month</div>
-          <div class="hourly-divider"></div>
-          <div class="hourly-best">Best for spot work, one-off asks, and advisory sessions.</div>
+        <div class="out">
+          <div aria-live="polite" aria-atomic="true" style="display:flex;flex-direction:column;gap:6px">
+            <span class="sub" id="o-tier">Mid-volume at $165 an hour</span>
+            <span class="big" id="o-total">$1,980</span>
+            <span class="sub" style="font-weight:500;color:var(--ink2)">a month for <span id="o-hrs">12</span> hours, as an estimate</span>
+          </div>
+          <a href="#contact" class="btn btn-p mag" data-book data-subject="RevOps question" style="align-self:flex-start;margin-top:16px"><span class="roll"><span data-t="Talk through the scope">Talk through the scope</span></span></a>
         </div>
       </div>
-      <div class="table-note" style="margin-top:24px;">Minimum billing: 2 hours per engagement. Invoiced bi-weekly. No travel time billed for remote work.</div>
+      <p class="note">Minimum billing: 2 hours per engagement. Invoiced bi-weekly. No travel time billed for remote work.</p>
     </div>
 
-    <!-- FUNCTION PANEL -->
-    <div class="pricing-panel" id="panel-function">
-      <div class="table-wrap">
-        <table class="fn-table">
-          <thead>
-            <tr>
-              <th>Deliverable</th>
-              <th>Entry Price</th>
-              <th>Standard Price</th>
-              <th>Timeline</th>
-            </tr>
-          </thead>
+    <div class="panel" role="tabpanel" id="p-project" aria-labelledby="t-project" hidden>
+      <div class="tbl">
+        <table class="stack-t">
+          <thead><tr><th>Deliverable</th><th class="n">Entry price</th><th class="n">Standard price</th><th class="n">Timeline</th></tr></thead>
           <tbody>
-            <tr>
-              <td>Dashboard Build <em style="color:var(--muted);font-size:13px;">(per dashboard)</em></td>
-              <td class="fn-price">$800</td>
-              <td class="fn-price">$1,500</td>
-              <td>3–5 days</td>
-            </tr>
-            <tr>
-              <td>Pipeline &amp; Forecast Reporting System</td>
-              <td class="fn-price">$2,500</td>
-              <td class="fn-price">$4,000</td>
-              <td>7–10 days</td>
-            </tr>
-            <tr>
-              <td>Lead Lifecycle + Funnel Reporting</td>
-              <td class="fn-price">$1,800</td>
-              <td class="fn-price">$3,000</td>
-              <td>5–7 days</td>
-            </tr>
-            <tr>
-              <td>Attribution Model Build</td>
-              <td class="fn-price">$2,000</td>
-              <td class="fn-price">$3,500</td>
-              <td>7–10 days</td>
-            </tr>
-            <tr>
-              <td>CRM Architecture + Sales Process Design</td>
-              <td class="fn-price">$3,500</td>
-              <td class="fn-price">$5,000</td>
-              <td>10–14 days</td>
-            </tr>
-            <tr class="fn-featured">
-              <td>Full RevOps Foundation <span class="fn-badge">BEST VALUE</span></td>
-              <td class="fn-price">$10,000</td>
-              <td class="fn-price">$15,000</td>
-              <td>30–45 days</td>
-            </tr>
+            <tr><td data-l="Deliverable">Dashboard build (per dashboard)</td><td class="n" data-l="Entry price">$800</td><td class="n" data-l="Standard price">$1,500</td><td class="n" data-l="Timeline">3–5 days</td></tr>
+            <tr><td data-l="Deliverable">Pipeline and forecast reporting system</td><td class="n" data-l="Entry price">$2,500</td><td class="n" data-l="Standard price">$4,000</td><td class="n" data-l="Timeline">7–10 days</td></tr>
+            <tr><td data-l="Deliverable">Lead lifecycle and funnel reporting</td><td class="n" data-l="Entry price">$1,800</td><td class="n" data-l="Standard price">$3,000</td><td class="n" data-l="Timeline">5–7 days</td></tr>
+            <tr><td data-l="Deliverable">Attribution model build</td><td class="n" data-l="Entry price">$2,000</td><td class="n" data-l="Standard price">$3,500</td><td class="n" data-l="Timeline">7–10 days</td></tr>
+            <tr><td data-l="Deliverable">CRM architecture and sales process design</td><td class="n" data-l="Entry price">$3,500</td><td class="n" data-l="Standard price">$5,000</td><td class="n" data-l="Timeline">10–14 days</td></tr>
+            <tr class="best"><td data-l="Deliverable">Full RevOps foundation <span class="badge">Best value</span></td><td class="n" data-l="Entry price">$10,000</td><td class="n" data-l="Standard price">$15,000</td><td class="n" data-l="Timeline">30–45 days</td></tr>
           </tbody>
         </table>
       </div>
-      <div class="table-note">Entry price for early-stage companies or limited budgets. Standard price for full-scope delivery. 50% deposit required to start. Balance due on delivery.</div>
+      <p class="note">Entry price for early-stage companies or limited budgets. Standard price for full-scope delivery. 50% deposit required to start. Balance due on delivery.</p>
     </div>
 
-    <!-- RETAINER PANEL -->
-    <div class="pricing-panel" id="panel-retainer">
-      <div class="retainer-grid">
-        <div class="retainer-card">
-          <div class="retainer-name">Essentials</div>
-          <div class="retainer-price"><sup>$</sup>1,500</div>
-          <div class="retainer-period">per month</div>
-          <div class="retainer-hours">~10 hours / month</div>
-          <div class="retainer-divider"></div>
-          <ul class="retainer-features">
-            <li>Monthly reporting review</li>
-            <li>CRM governance &amp; hygiene</li>
-            <li>1 dashboard refresh per month</li>
-            <li>Email support</li>
-          </ul>
-        </div>
-        <div class="retainer-card featured">
-          <div class="featured-badge">MOST POPULAR</div>
-          <div class="retainer-name">Growth</div>
-          <div class="retainer-price"><sup>$</sup>2,800</div>
-          <div class="retainer-period">per month</div>
-          <div class="retainer-hours">~20 hours / month</div>
-          <div class="retainer-divider"></div>
-          <ul class="retainer-features">
-            <li>Everything in Essentials</li>
-            <li>Pipeline reporting &amp; forecasting</li>
-            <li>CRM hygiene &amp; data cleanup</li>
-            <li>Bi-weekly strategy sessions</li>
-            <li>Workflow audit &amp; optimization</li>
-          </ul>
-        </div>
-        <div class="retainer-card">
-          <div class="retainer-name">Full Fractional</div>
-          <div class="retainer-price"><sup>$</sup>5,000</div>
-          <div class="retainer-period">per month</div>
-          <div class="retainer-hours">~40 hours / month</div>
-          <div class="retainer-divider"></div>
-          <ul class="retainer-features">
-            <li>Everything in Growth</li>
-            <li>Full RevOps ownership</li>
-            <li>Leadership meeting attendance</li>
-            <li>Full build queue management</li>
-            <li>Attribution &amp; funnel reporting</li>
-            <li>Priority response time</li>
-          </ul>
-        </div>
+    <div class="panel" role="tabpanel" id="p-monthly" aria-labelledby="t-monthly" hidden>
+      <div class="ret">
+        <div><h3>Essentials</h3><div class="price">$1,500</div><div class="per">per month, about 10 hours</div>
+          <ul><li>Monthly reporting review</li><li>CRM governance and hygiene</li><li>1 dashboard refresh per month</li><li>Email support</li></ul></div>
+        <div class="rec"><h3>Growth <span class="badge">Recommended</span></h3><div class="price">$2,800</div><div class="per">per month, about 20 hours</div>
+          <ul><li>Everything in Essentials</li><li>Pipeline reporting and forecasting</li><li>CRM hygiene and data cleanup</li><li>Bi-weekly strategy sessions</li><li>Workflow audit and optimization</li></ul></div>
+        <div><h3>Full fractional</h3><div class="price">$5,000</div><div class="per">per month, about 40 hours</div>
+          <ul><li>Everything in Growth</li><li>Full RevOps ownership</li><li>Leadership meeting attendance</li><li>Full build queue management</li><li>Attribution and funnel reporting</li><li>Priority response time</li></ul></div>
       </div>
-      <div class="table-note" style="margin-top:24px;">Month-to-month, no long-term contracts. Scope is agreed together before we start.</div>
+      <p class="note">Month-to-month, no long-term contracts. Scope is agreed together before we start.</p>
     </div>
   </div>
 </section>
 
-<!-- CTA -->
-<section class="section" id="contact">
-  <div class="section-inner">
-    <div class="cta-section">
-      <div class="section-label" style="text-align:center;">Ready to start?</div>
-      <h2>Let's Put AI to Work for You</h2>
-      <p>Every engagement starts with a conversation. Tell us where the hours are going and we'll shape the work around it, one piece at a time or as a package. No long-term commitment required.</p>
-      <div class="cta-options">
-        <a href="mailto:hello@streakbizsolutions.com?subject=AI%20setup%20for%20my%20business" class="btn-primary">Book an AI Setup Call</a>
-        <a href="mailto:hello@streakbizsolutions.com?subject=RevOps%20question" class="btn-ghost">Ask About RevOps</a>
-        <a href="tel:+18135863236" class="btn-ghost">Call (813) 586-3236</a>
-        <a href="sms:+18135863236" class="btn-ghost">Text Us</a>
-      </div>
-      <p class="cta-direct">Or email <a href="mailto:hello@streakbizsolutions.com">hello@streakbizsolutions.com</a></p>
+<!-- FAQ -->
+<section class="band water" aria-labelledby="faq-h">
+  <div class="wrap">
+    <h2 id="faq-h">Questions people ask first</h2>
+    <div class="faq">
+      <details><summary>Do I have to sign a long-term contract?</summary><p>No. Retainers are month-to-month, and projects are scoped one piece at a time or as a package. You can start small and add more when the first piece is working.</p></details>
+      <details><summary>What does AI setup or a website cost?</summary><p>Both are scoped on a free call, because the price depends on what you need connected and built. You'll know the scope and the price before any work starts. RevOps pricing is listed above as a starting point.</p></details>
+      <details><summary>Do you work on-site or remotely?</summary><p>Remote by default. On-site help is available for businesses across Tampa Bay.</p></details>
+      <details><summary>Which CRM and tools do you work with?</summary><p>Whatever you already run. We set up AI around your current CRM, inbox, calendar and forms instead of asking you to switch.</p></details>
+      <details><summary>Do I own my website?</summary><p>Yes. Your site runs on low-cost hosting under your own domain, and you own the files and the address, with no lock-in.</p></details>
+      <details><summary>How do payment and billing work?</summary><p>Project work takes a 50% deposit to start, with the balance due on delivery. Hourly work is invoiced bi-weekly, with a 2-hour minimum per engagement.</p></details>
     </div>
   </div>
 </section>
+</main>
 
-<!-- FOOTER -->
-<footer>
-  <div class="footer-logo">Mindhelm<span>.</span></div>
-  <div class="footer-tagline">AI Setup, Websites &amp; Fractional RevOps · Tampa, FL</div>
-  <div class="footer-tagline"><a href="tel:+18135863236">(813) 586-3236</a> · <a href="mailto:hello@streakbizsolutions.com">hello@streakbizsolutions.com</a></div>
-  <nav class="footer-links">
-    <a href="#ai-setup">AI Services</a>
-    <a href="#websites">Websites</a>
-    <a href="#what-we-build">RevOps</a>
-    <a href="#pricing">Pricing</a>
-    <a href="/imadeit/">I Made It</a>
-    <a href="/imadeit/terms.html">Terms</a>
-    <a href="/imadeit/privacy.html">Privacy</a>
-    <a href="#contact">Contact</a>
-  </nav>
-  <a class="lh-badge" href="https://pagespeed.web.dev/analysis?url=https%3A%2F%2Fstreakbizsolutions.com%2F" target="_blank" rel="noopener" title="Run Google's test on this site yourself">
-    <span class="lh-title">Google Lighthouse</span>
-    <span class="lh-score" style="--v:99"><b>99</b><i>Performance</i></span>
-    <span class="lh-score" style="--v:100"><b>100</b><i>Accessibility</i></span>
-    <span class="lh-score" style="--v:100"><b>100</b><i>Best Practices</i></span>
-    <span class="lh-score" style="--v:100"><b>100</b><i>SEO</i></span>
-    <span class="lh-run">Test it yourself →</span>
-  </a>
-  <div class="footer-copy">© 2026 Mindhelm AI. All rights reserved.</div>
+<!-- CONTACT: reveal footer -->
+<footer id="contact" aria-labelledby="c-h">
+  <div class="wrap">
+    <h2 id="c-h">Let's put AI to work for you</h2>
+    <p class="lede">Tell us where the hours are going and we'll shape the work around it, one piece at a time or as a package. No long-term commitment required.</p>
+    <div class="cta-row">
+      <a href="mailto:hello@streakbizsolutions.com?subject=AI%20setup%20for%20my%20business" class="btn btn-p mag"><span class="roll"><span data-t="Book an AI setup call">Book an AI setup call</span></span></a>
+      <a href="mailto:hello@streakbizsolutions.com?subject=RevOps%20question" class="btn btn-g">Ask about RevOps</a>
+      <a href="tel:+18135863236" class="btn btn-g">Call (813) 586-3236</a>
+      <a href="sms:+18135863236" class="btn btn-g">Text us</a>
+    </div>
+    <p class="direct">Or email <a href="mailto:hello@streakbizsolutions.com">hello@streakbizsolutions.com</a> <button type="button" class="copy" data-copy="hello@streakbizsolutions.com">Copy address</button></p>
+    <div class="foot">
+      <div>
+        <a href="/" class="logo"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="8.5" fill="none" stroke="currentColor" stroke-width="2.4"/><circle cx="12" cy="12" r="3.2" fill="var(--night-mag)"/></svg>Mindhelm</a>
+        <p style="margin-top:10px">AI setup, websites and fractional RevOps. Tampa, FL.<br/>© 2026 Mindhelm AI. All rights reserved.</p>
+      </div>
+      <nav aria-label="Footer">
+        <a href="#ai-setup">AI services</a><a href="#websites">Websites</a><a href="#revops">RevOps</a><a href="#pricing">Pricing</a><a href="/imadeit/">I Made It</a><a href="/imadeit/terms.html">Terms</a><a href="/imadeit/privacy.html">Privacy</a><a href="https://pagespeed.web.dev/analysis?url=https%3A%2F%2Fstreakbizsolutions.com%2F" target="_blank" rel="noopener">Test this site's speed</a>
+      </nav>
+    </div>
+  </div>
 </footer>
+
+<!-- mobile book bar -->
+<div class="bar" id="bar">
+  <a href="#contact" class="btn btn-p" data-book>Book a free call</a>
+  <a href="tel:+18135863236" class="btn btn-g" aria-label="Call (813) 586-3236">Call</a>
+</div>
+
+<!-- book dialog: modal on desktop, bottom sheet on phones -->
+<dialog class="sheet" id="book" aria-labelledby="book-h">
+  <button class="x" type="button" data-close aria-label="Close">×</button>
+  <h2 id="book-h">Book a free call</h2>
+  <p style="color:var(--ink2);margin-top:8px">Pick whatever's easiest and we'll set up a time.</p>
+  <div class="opts">
+    <a class="btn btn-p" id="book-mail" href="mailto:hello@streakbizsolutions.com?subject=AI%20setup%20for%20my%20business">Email to book<small>hello@streakbizsolutions.com</small></a>
+    <a class="btn btn-g" href="tel:+18135863236">Call<small>(813) 586-3236</small></a>
+    <a class="btn btn-g" href="sms:+18135863236">Text<small>(813) 586-3236</small></a>
+    <button class="btn btn-g" type="button" data-copy="hello@streakbizsolutions.com">Copy the email address<small>Paste it into any mail app</small></button>
+  </div>
+</dialog>
+
+<!-- menu drawer (phones) -->
+<dialog class="drawer" id="menu" aria-label="Menu">
+  <button class="x" type="button" data-close aria-label="Close menu">×</button>
+  <nav aria-label="Main">
+    <a href="#ai-setup">AI services</a><a href="#websites">Websites</a><a href="#revops">RevOps</a><a href="#pricing">Pricing</a><a href="/imadeit/">I Made It</a>
+  </nav>
+  <a href="#contact" class="btn btn-p" data-book>Book a free call</a>
+</dialog>
+
+<div class="toast" id="toast" role="status" aria-live="polite"></div>
 
 <!--
 =============================================================================
@@ -1184,281 +688,264 @@
 -->
 
 <script>
-  function showTab(name, btn) {
-    document.querySelectorAll('.pricing-panel').forEach(p => p.classList.remove('active'));
-    document.querySelectorAll('.pricing-tab').forEach(t => t.classList.remove('active'));
-    document.getElementById('panel-' + name).classList.add('active');
-    btn.classList.add('active');
-  }
-</script>
+{
+document.documentElement.classList.add('js');
+const reduce = matchMedia('(prefers-reduced-motion: reduce)').matches;
+const fine = matchMedia('(hover: hover) and (pointer: fine)').matches;
+const $ = (s, r = document) => r.querySelector(s);
+const $$ = (s, r = document) => [...r.querySelectorAll(s)];
 
-<script>
-/* Circuit ghost background: faint PCB traces that ripple in and out, light up under the cursor,
-   and carry little signals. Built to stay light on the main thread: the static traces are drawn once
-   on their own canvas, and the moving layers are composited at half resolution, only where they are. */
-(function () {
-  const base = document.getElementById('circuit-bg'); if (!base) return;
-  const fx = document.createElement('canvas'); fx.id = 'circuit-fx'; fx.setAttribute('aria-hidden', 'true'); base.after(fx);
-  const bctx = base.getContext('2d'), ctx = fx.getContext('2d');
-  const reduce = matchMedia('(prefers-reduced-motion: reduce)').matches;
-  const fine = matchMedia('(hover: hover) and (pointer: fine)').matches;
-  const G = 28, D = [[1,0],[1,1],[0,1],[-1,1],[-1,0],[-1,-1],[0,-1],[1,-1]], S = .5;   // S = scale of the effect layer
-  let W, H, art, sc, sctx, ripples = [], traces = [], pulses = [], last = 0, nextSpawn = 0, nextPulse = 0;
-  let mx = -999, my = -999, lightA = 0, lastMove = 0, running = false;
-  const rnd = (a, b) => a + Math.random() * (b - a);
+/* ---------- toast ---------- */
+const toast = $('#toast'); let tt;
+function say(msg, action) {
+  toast.textContent = msg;
+  if (action) { const b = document.createElement('button'); b.type = 'button'; b.textContent = action.label; b.onclick = action.run; toast.append(b); }
+  toast.classList.add('show'); clearTimeout(tt); tt = setTimeout(() => toast.classList.remove('show'), action ? 7000 : 3200);
+}
+function copy(text) {
+  const done = () => say('Email address copied: ' + text), fail = () => say('Our email: ' + text);
+  try { navigator.clipboard.writeText(text).then(done, fail); } catch (e) { fail(); }
+}
+document.addEventListener('click', e => { const c = e.target.closest('[data-copy]'); if (c) copy(c.dataset.copy); });
 
-  function build() {
-    W = innerWidth; H = innerHeight;
-    base.width = fx.width = W; base.height = fx.height = H;
-    art = document.createElement('canvas'); art.width = Math.ceil(W * S); art.height = Math.ceil(H * S);
-    sc = document.createElement('canvas'); sc.width = art.width; sc.height = art.height; sctx = sc.getContext('2d');
-    const full = document.createElement('canvas'); full.width = W; full.height = H;
-    const a = full.getContext('2d');
-    a.strokeStyle = a.fillStyle = 'rgb(51,65,85)'; a.lineCap = 'round'; a.lineJoin = 'round';
-    const cols = Math.ceil(W / G) + 1, rows = Math.ceil(H / G) + 1, used = new Set(), k = (x, y) => x + ',' + y;
-    const nChips = Math.max(2, Math.round(W * H / 200000));
-    a.lineWidth = 1.2;
-    for (let i = 0; i < nChips; i++) {
-      const cw = rnd(3, 6) | 0, ch = rnd(2, 4) | 0, cx = rnd(1, cols - cw - 1) | 0, cy = rnd(1, rows - ch - 1) | 0;
-      a.strokeRect(cx * G, cy * G, cw * G, ch * G);
-      for (let x = cx + 1; x < cx + cw; x++) { a.beginPath(); a.moveTo(x * G, cy * G); a.lineTo(x * G, cy * G - 7); a.moveTo(x * G, (cy + ch) * G); a.lineTo(x * G, (cy + ch) * G + 7); a.stroke(); }
-      for (let y = cy; y <= cy + ch; y++) for (let x = cx; x <= cx + cw; x++) used.add(k(x, y));
-    }
-    traces = [];
-    const n = Math.round(W * H / 5000);
-    for (let t = 0; t < n; t++) {
-      let x = rnd(0, cols) | 0, y = rnd(0, rows) | 0, dir = ((Math.random() * 4) | 0) * 2;
-      if (used.has(k(x, y))) continue;
-      const pts = [[x, y]]; used.add(k(x, y));
-      const len = rnd(3, 16) | 0;
-      for (let s = 0; s < len; s++) {
-        if (s > 0 && Math.random() < .25) dir = (dir + (Math.random() < .5 ? 1 : 7)) % 8;
-        const nx = x + D[dir][0], ny = y + D[dir][1];
-        if (nx < 0 || ny < 0 || nx > cols || ny > rows || used.has(k(nx, ny))) break;
-        x = nx; y = ny; used.add(k(x, y)); pts.push([x, y]);
-      }
-      if (pts.length < 3) continue;
-      const P = pts.map(q => [q[0] * G, q[1] * G]), L = [0];
-      for (let i = 1; i < P.length; i++) L.push(L[i - 1] + Math.hypot(P[i][0] - P[i - 1][0], P[i][1] - P[i - 1][1]));
-      traces.push({ P, L, len: L[L.length - 1], cx: P[0][0], cy: P[0][1] });
-      a.lineWidth = Math.random() < .15 ? 2 : 1;
-      a.beginPath(); a.moveTo(P[0][0], P[0][1]); P.slice(1).forEach(q => a.lineTo(q[0], q[1])); a.stroke();
-      [P[0], P[P.length - 1]].forEach(q => { a.beginPath(); a.arc(q[0], q[1], 2.8, 0, Math.PI * 2); a.lineWidth = 1.2; Math.random() < .35 ? a.fill() : a.stroke(); });
-    }
-    // the always-there ghost, drawn once
-    bctx.clearRect(0, 0, W, H); bctx.globalAlpha = reduce ? .08 : .045; bctx.drawImage(full, 0, 0);
-    // a darker half-size copy that the moving effects reveal
-    const ac = art.getContext('2d'); ac.drawImage(full, 0, 0, art.width, art.height);
-    ac.globalCompositeOperation = 'source-atop'; ac.fillStyle = 'rgb(30,41,59)'; ac.fillRect(0, 0, art.width, art.height);
-    ac.drawImage(art, 0, 0);   // thicken the half-size lines a little
+/* ---------- dialogs: book (modal / bottom sheet) and menu (drawer) ---------- */
+const book = $('#book'), menu = $('#menu'), mail = $('#book-mail');
+const openD = d => { if (typeof d.showModal !== 'function') return false; if (!d.open) d.showModal(); return true; };
+document.addEventListener('click', e => {
+  const b = e.target.closest('[data-book]');
+  if (b) {
+    if (menu.open) menu.close();
+    mail.href = 'mailto:hello@streakbizsolutions.com?subject=' + encodeURIComponent(b.dataset.subject || 'AI setup for my business');
+    if (openD(book)) e.preventDefault();
+    return;
   }
+  const o = e.target.closest('[data-open]'); if (o) openD($('#' + o.dataset.open));
+  const x = e.target.closest('[data-close]'); if (x) x.closest('dialog').close();
+  if (e.target.closest('#menu nav a')) menu.close();
+});
+[book, menu].forEach(d => d.addEventListener('click', e => { if (e.target === d) d.close(); }));
 
-  function spawn(x, y) {
-    const maxR = Math.hypot(Math.max(x, W - x), Math.max(y, H - y));
-    ripples.push({ x, y, r: 0, speed: rnd(110, 190), max: maxR, band: rnd(90, 150), peak: rnd(.26, .36) });
-  }
-  function pointAt(tr, d) {
-    let i = 1; while (i < tr.L.length - 1 && tr.L[i] < d) i++;
-    const a = tr.P[i - 1], b = tr.P[i], seg = (tr.L[i] - tr.L[i - 1]) || 1, f = Math.min(1, Math.max(0, (d - tr.L[i - 1]) / seg));
-    return [a[0] + (b[0] - a[0]) * f, a[1] + (b[1] - a[1]) * f];
-  }
-  function addPulse(near) {
-    if (!traces.length || pulses.length > 16) return;
-    let tr;
-    if (near) {
-      const c = traces.filter(t => Math.abs(t.cx - near[0]) < near[2] && Math.abs(t.cy - near[1]) < near[2]);
-      if (!c.length) return; tr = c[(Math.random() * c.length) | 0];
-    } else tr = traces[(Math.random() * traces.length) | 0];
-    if (tr.len < 60) return;
-    pulses.push({ tr, d: 0, v: rnd(140, 260), hot: Math.random() < .35 });
-  }
+/* mailto fallback: if no mail app opened, offer to copy the address */
+document.addEventListener('click', e => {
+  const a = e.target.closest('a[href^="mailto:"]'); if (!a) return;
+  const to = decodeURIComponent(a.href.slice(7).split('?')[0]);
+  let t; const left = () => clearTimeout(t);
+  addEventListener('blur', left, { once: true }); document.addEventListener('visibilitychange', left, { once: true });
+  t = setTimeout(() => { if (document.hasFocus() && !document.hidden) say('No mail app opened? Our email is ' + to, { label: 'Copy', run: () => copy(to) }); }, 900);
+});
 
-  // paint the ripples and the cursor light as alpha masks into the half-size scratch, then reveal the art through them
-  function effects(dt) {
-    const target = (performance.now() - lastMove < 2500 && mx > -900) ? 1 : 0;
-    lightA += (target - lightA) * Math.min(1, dt * 4);
-    sctx.globalCompositeOperation = 'source-over'; sctx.clearRect(0, 0, sc.width, sc.height);
-    let any = false;
-    ripples.forEach(rp => {
-      rp.r += rp.speed * dt;
-      const fade = Math.max(0, 1 - rp.r / rp.max), inner = Math.max(0, rp.r - rp.band), outer = rp.r + rp.band, al = rp.peak * fade;
-      if (al < .005) return; any = true;
-      const x = rp.x * S, y = rp.y * S, g = sctx.createRadialGradient(x, y, inner * S, x, y, outer * S);
-      g.addColorStop(0, 'rgba(0,0,0,0)'); g.addColorStop(.5, 'rgba(0,0,0,' + al + ')'); g.addColorStop(1, 'rgba(0,0,0,0)');
-      sctx.fillStyle = g;
-      const x0 = Math.max(0, x - outer * S), y0 = Math.max(0, y - outer * S);
-      sctx.fillRect(x0, y0, Math.min(sc.width, x + outer * S) - x0, Math.min(sc.height, y + outer * S) - y0);
-    });
-    ripples = ripples.filter(rp => rp.r < rp.max);
-    if (lightA > .01) {
-      any = true; const R = 190 * S, x = mx * S, y = my * S, g = sctx.createRadialGradient(x, y, 0, x, y, R);
-      g.addColorStop(0, 'rgba(0,0,0,' + (.8 * lightA) + ')'); g.addColorStop(.55, 'rgba(0,0,0,' + (.35 * lightA) + ')'); g.addColorStop(1, 'rgba(0,0,0,0)');
-      sctx.fillStyle = g; sctx.fillRect(x - R, y - R, R * 2, R * 2);
-    }
-    if (!any) return;
-    sctx.globalCompositeOperation = 'source-in'; sctx.drawImage(art, 0, 0);
-    ctx.globalAlpha = 1; ctx.drawImage(sc, 0, 0, W, H);
-  }
-  function drawPulses(dt) {
-    pulses.forEach(p => {
-      p.d += p.v * dt;
-      const col = p.hot ? '249,115,22' : '59,130,246', fadeEnd = Math.min(1, (p.tr.len - p.d) / 40 + .15);
-      ctx.fillStyle = 'rgb(' + col + ')';
-      for (let k = 0; k < 6; k++) {
-        const dd = p.d - k * 8; if (dd < 0 || dd > p.tr.len) continue;
-        const q = pointAt(p.tr, dd);
-        ctx.globalAlpha = (1 - k / 6) * .75 * Math.max(0, fadeEnd);
-        ctx.beginPath(); ctx.arc(q[0], q[1], k ? 1.6 : 2.4, 0, Math.PI * 2); ctx.fill();
-      }
-      if (p.d <= p.tr.len) { const q = pointAt(p.tr, p.d), g = ctx.createRadialGradient(q[0], q[1], 0, q[0], q[1], 14);
-        g.addColorStop(0, 'rgba(' + col + ',.35)'); g.addColorStop(1, 'rgba(' + col + ',0)');
-        ctx.globalAlpha = 1; ctx.fillStyle = g; ctx.fillRect(q[0] - 14, q[1] - 14, 28, 28); }
-    });
-    pulses = pulses.filter(p => p.d - 46 < p.tr.len);
-  }
+/* ---------- magnetic buttons ---------- */
+if (fine && !reduce) $$('.mag').forEach(el => {
+  el.addEventListener('pointermove', e => { const r = el.getBoundingClientRect(); el.style.transform = `translate(${(e.clientX - r.left - r.width / 2) * .22}px,${(e.clientY - r.top - r.height / 2) * .32}px)`; });
+  el.addEventListener('pointerleave', () => { el.style.transform = ''; });
+});
 
-  function frame(now) {
-    if (document.hidden) { running = false; last = 0; return; }
-    requestAnimationFrame(frame);
-    if (now - last < 31) return;                       // about 30 frames a second is plenty for a background
-    const dt = Math.min(.05, (now - (last || now)) / 1000); last = now;
-    if (now > nextSpawn && ripples.length < 3) { spawn(rnd(0, W), rnd(0, H)); nextSpawn = now + rnd(1800, 3200); }
-    if (now > nextPulse) { addPulse(); nextPulse = now + rnd(350, 750); }
-    ctx.globalAlpha = 1; ctx.clearRect(0, 0, W, H);
-    effects(dt); drawPulses(dt); ctx.globalAlpha = 1;
-  }
-  function start() { if (!running && !reduce) { running = true; requestAnimationFrame(frame); } }
-
-  build();
-  let t; addEventListener('resize', () => { clearTimeout(t); t = setTimeout(build, 200); });
-  if (reduce) return;
-  addEventListener('pointerdown', e => { if (ripples.length < 4) spawn(e.clientX, e.clientY); mx = e.clientX; my = e.clientY; lastMove = performance.now();
-    for (let i = 0; i < 4; i++) addPulse([mx, my, 220]); });
-  let lastSeed = 0;
-  if (fine) addEventListener('pointermove', e => { mx = e.clientX; my = e.clientY; const n = performance.now(); lastMove = n;
-    if (n - lastSeed > 140) { lastSeed = n; addPulse([mx, my, 170]); } }, { passive: true });
-  document.addEventListener('mouseleave', () => { lastMove = 0; });
-  document.addEventListener('visibilitychange', start);
-  // signals run toward a card when you hover it
-  if (fine) document.addEventListener('pointerover', e => {
-    const c = e.target.closest && e.target.closest('.tilt'); if (!c) { window.__lastCard = null; return; } if (c === window.__lastCard) return; window.__lastCard = c;
-    const r = c.getBoundingClientRect(); for (let i = 0; i < 6; i++) addPulse([r.left + r.width / 2, r.top + r.height / 2, Math.max(r.width, r.height) / 2 + 60]);
+/* ---------- split-flap headline ---------- */
+const flap = $('#flap'), words = ['FOLLOW-UPS', 'BOOKINGS', 'REVIEWS', 'INBOX', 'SCHEDULING', 'PIPELINE'], N = 10, ABC = ' ABCDEFGHIJKLMNOPQRSTUVWXYZ-';
+const cells = Array.from({ length: N }, () => { const i = document.createElement('i'); flap.append(i); return i; });
+const pad = w => (w + ' '.repeat(N)).slice(0, N);
+pad(words[0]).split('').forEach((c, k) => cells[k].textContent = c);
+let wi = 0, heroVis = true;
+function flipTo(w) {
+  pad(w).split('').forEach((target, k) => {
+    let cur = ABC.indexOf(cells[k].textContent || ' '); const goal = ABC.indexOf(target), steps = (goal - cur + ABC.length) % ABC.length;
+    if (!steps) return;
+    const jump = Math.max(1, Math.ceil(steps / 7)); let n = 0;
+    setTimeout(function tick() {
+      n += jump; cur = n >= steps ? goal : (cur + jump) % ABC.length;
+      cells[k].textContent = ABC[cur]; cells[k].classList.remove('f'); void cells[k].offsetWidth; cells[k].classList.add('f');
+      if (cur !== goal) setTimeout(tick, 70);
+    }, k * 45);
   });
-  spawn(W * .7, H * .3); start();
-})();
+}
+if (!reduce) setInterval(() => { if (heroVis && !document.hidden) { wi = (wi + 1) % words.length; flipTo(words[wi]); } }, 3000);
 
-/* Floating cards + scroll reveal */
-(function () {
-  document.querySelectorAll('.problem-card, .hourly-card, .retainer-card, .table-wrap, .cta-section').forEach((el, i) => {
-    el.classList.add('float');
-    el.style.animationDelay = (-(i % 5) * 1.3) + 's';
-    el.style.animationDuration = (6.5 + (i % 3) * 1.2) + 's';
-  });
-  // tilt + glare on hover-capable screens
-  const reduceM = matchMedia('(prefers-reduced-motion: reduce)').matches;
-  if (matchMedia('(hover: hover) and (pointer: fine)').matches && !reduceM) {
-    document.querySelectorAll('.problem-card, .hourly-card, .retainer-card').forEach(el => {
-      el.classList.add('tilt'); const gl = document.createElement('span'); gl.className = 'glare'; el.appendChild(gl);
-      let raf = 0;
-      el.addEventListener('pointermove', e => {
-        const r = el.getBoundingClientRect(), x = (e.clientX - r.left) / r.width, y = (e.clientY - r.top) / r.height;
-        cancelAnimationFrame(raf); raf = requestAnimationFrame(() => {
-          el.classList.add('tilting');
-          el.style.transform = 'perspective(900px) rotateX(' + ((.5 - y) * 9).toFixed(2) + 'deg) rotateY(' + ((x - .5) * 11).toFixed(2) + 'deg)';
-          el.style.setProperty('--gx', (x * 100).toFixed(1) + '%'); el.style.setProperty('--gy', (y * 100).toFixed(1) + '%');
-        });
-      });
-      el.addEventListener('pointerleave', () => { cancelAnimationFrame(raf); el.classList.remove('tilting'); el.style.transform = ''; });
-    });
-  } else {
-    document.querySelectorAll('.problem-card, .hourly-card, .retainer-card').forEach(el => el.classList.add('tilt'));
-  }
-  const els = document.querySelectorAll('.section-header, .problem-grid, .hourly-grid, .retainer-grid, .ba-wrap');
-  if (!('IntersectionObserver' in window)) return;
-  const io = new IntersectionObserver(es => es.forEach(e => { if (e.isIntersecting) { e.target.classList.add('in'); io.unobserve(e.target); } }), { threshold: .12 });
-  els.forEach(el => { el.classList.add('reveal'); io.observe(el); });
-})();
-
-/* Rotating headline: types and rewrites the last word */
-(function () {
-  const el = document.querySelector('.rot-word'); if (!el) return;
-  if (matchMedia('(prefers-reduced-motion: reduce)').matches) return;
-  const words = el.dataset.words.split('|'); let wi = 0;
-  const wait = ms => new Promise(r => setTimeout(r, ms));
-  (async function loop() {
-    await wait(2600);
-    while (true) {
-      const cur = words[wi]; wi = (wi + 1) % words.length; const next = words[wi];
-      for (let i = cur.length; i >= 0; i--) { el.textContent = cur.slice(0, i); await wait(45); }
-      await wait(220);
-      for (let i = 1; i <= next.length; i++) { el.textContent = next.slice(0, i); await wait(85); }
-      await wait(2300);
+/* ---------- hero chart: dithered coast, soundings, stippled compass rose, self-drawing course ---------- */
+const cv = $('#chart'), hero = $('.hero'), copyEl = $('#hero-copy');
+let ctx, W, H, dpr, base, sound = [], course = [], courseLen = 0, prog = reduce ? 1 : 0, ptr = null, active = 0, raf = 0, wide = false, C = {};
+let seed = 7; const rnd = () => (seed = seed * 16807 % 2147483647) / 2147483647;
+const hash = (x, y) => { const s = Math.sin(x * 127.1 + y * 311.7) * 43758.5453; return s - Math.floor(s); };
+const sm = t => t * t * (3 - 2 * t);
+function vnoise(x, y) { const xi = Math.floor(x), yi = Math.floor(y), u = sm(x - xi), v = sm(y - yi);
+  const a = hash(xi, yi), b = hash(xi + 1, yi), c = hash(xi, yi + 1), d = hash(xi + 1, yi + 1); return a + (b - a) * u + (c - a) * v + (a - b - c + d) * u * v; }
+function fbm(x, y) { let s = 0, a = .5, f = 1; for (let o = 0; o < 4; o++) { s += a * vnoise(x * f, y * f); f *= 2.03; a *= .5; } return s / .9375; }
+function elev(x, y) { const nx = x / W, ny = y / H, n = fbm(x / 230 + 3.1, y / 230 + 7.7) - .5;
+  const bias = wide ? (nx - .66) * 2.6 + Math.max(0, ny - .72) * .9 - Math.max(0, .2 - ny) * .3 : (nx - .7) * 2.4 + Math.max(0, .25 - ny) * .8;
+  return n * 1.05 + bias * .55; }
+function resolve(v) { const p = document.createElement('i'); p.style.color = `var(${v})`; document.body.append(p); const c = getComputedStyle(p).color; p.remove(); return c; }
+const B4 = [0, 8, 2, 10, 12, 4, 14, 6, 3, 11, 1, 9, 15, 7, 13, 5];
+function build() {
+  wide = innerWidth >= 900;
+  W = cv.clientWidth; H = cv.clientHeight; if (!W || !H) return;
+  dpr = Math.min(2, devicePixelRatio || 1);
+  cv.width = Math.round(W * dpr); cv.height = Math.round(H * dpr); ctx = cv.getContext('2d');
+  C = { paper: resolve('--paper'), water: resolve('--water'), water2: resolve('--water2'), land: resolve('--land'), ink: resolve('--ink'), ink2: resolve('--ink2'), mag: resolve('--mag') };
+  base = document.createElement('canvas'); base.width = cv.width; base.height = cv.height;
+  const b = base.getContext('2d'); b.scale(dpr, dpr);
+  const cs = 3, cols = Math.ceil(W / cs), rows = Math.ceil(H / cs), E = new Float32Array(cols * rows);
+  for (let j = 0; j < rows; j++) for (let i = 0; i < cols; i++) E[j * cols + i] = elev(i * cs, j * cs);
+  b.fillStyle = C.paper; b.fillRect(0, 0, W, H);
+  const band = e => e > 0 ? 3 : e > -.07 ? 2 : e > -.16 ? 1 : 0;
+  for (let j = 0; j < rows; j++) for (let i = 0; i < cols; i++) {
+    const e = E[j * cols + i], k = band(e);
+    if (k === 2) { b.fillStyle = C.water2; b.fillRect(i * cs, j * cs, cs, cs); }
+    else if (k === 1) { b.fillStyle = C.water; b.fillRect(i * cs, j * cs, cs, cs); }
+    else if (k === 3) {
+      b.fillStyle = C.land; b.fillRect(i * cs, j * cs, cs, cs);
+      const shade = Math.min(1, e * 2.2) * .75 + .08; /* 1-bit ordered dither of the land's relief */
+      if (shade * 16 > B4[(j & 3) * 4 + (i & 3)]) { b.fillStyle = C.ink2; b.fillRect(i * cs + .5, j * cs + .5, 1.6, 1.6); }
     }
-  })();
-})();
-
-/* Before / after slider */
-(function () {
-  const ba = document.getElementById('ba'); if (!ba) return;
-  const h = ba.querySelector('.ba-handle'); let pos = 50, dragging = false, touched = false;
-  const set = v => { pos = Math.max(0, Math.min(100, v)); ba.style.setProperty('--pos', pos + '%'); h.setAttribute('aria-valuenow', Math.round(pos)); };
-  const fromX = x => { const r = ba.getBoundingClientRect(); set((x - r.left) / r.width * 100); };
-  ba.addEventListener('pointerdown', e => { touched = true; dragging = true; ba.setPointerCapture(e.pointerId); fromX(e.clientX); });
-  ba.addEventListener('pointermove', e => { if (dragging) fromX(e.clientX); });
-  ['pointerup', 'pointercancel'].forEach(t => ba.addEventListener(t, () => { dragging = false; }));
-  h.addEventListener('keydown', e => {
-    const step = e.shiftKey ? 10 : 4;
-    if (e.key === 'ArrowLeft' || e.key === 'ArrowDown') { set(pos - step); e.preventDefault(); touched = true; }
-    if (e.key === 'ArrowRight' || e.key === 'ArrowUp') { set(pos + step); e.preventDefault(); touched = true; }
-    if (e.key === 'Home') { set(0); e.preventDefault(); } if (e.key === 'End') { set(100); e.preventDefault(); }
-  });
-  // a little nudge the first time it comes into view, so people know it moves
-  if (matchMedia('(prefers-reduced-motion: reduce)').matches || !('IntersectionObserver' in window)) return;
-  const io = new IntersectionObserver(es => { if (!es[0].isIntersecting) return; io.disconnect();
-    const keys = [[0, 50], [700, 22], [1500, 78], [2300, 50]], t0 = performance.now();
-    (function step(now) { if (touched) return; const t = now - t0; let k = 1; while (k < keys.length - 1 && keys[k][0] < t) k++;
-      const [ta, va] = keys[k - 1], [tb, vb] = keys[k], f = Math.min(1, Math.max(0, (t - ta) / (tb - ta))), e = f < .5 ? 2 * f * f : 1 - Math.pow(-2 * f + 2, 2) / 2;
-      set(va + (vb - va) * e); if (t < keys[keys.length - 1][0]) requestAnimationFrame(step); })(t0);
-  }, { threshold: .5 });
-  io.observe(ba);
-})();
-</script>
-
-<script>
-/* Email buttons: mailto links open the visitor's mail app. On a computer with no mail app set up the click
-   does nothing, so if the page is still in focus a moment later, show the address with Copy and Gmail options. */
-(function () {
-  let box, timer;
-  function show(link) {
-    const u = new URL(link.href), to = decodeURIComponent(u.pathname), su = u.searchParams.get('subject') || '', body = u.searchParams.get('body') || '';
-    const gmail = 'https://mail.google.com/mail/?view=cm&fs=1&to=' + encodeURIComponent(to) + (su ? '&su=' + encodeURIComponent(su) : '') + (body ? '&body=' + encodeURIComponent(body) : '');
-    if (!box) {
-      box = document.createElement('div'); box.setAttribute('role', 'dialog'); box.setAttribute('aria-label', 'Email us');
-      box.style.cssText = 'position:fixed;left:50%;bottom:24px;transform:translateX(-50%);z-index:1000;max-width:calc(100vw - 32px);background:#0b0e15;color:#f1f5f9;border:1px solid #2a3249;border-radius:12px;padding:16px 18px;box-shadow:0 12px 40px rgba(0,0,0,.35);font-family:inherit;font-size:15px;line-height:1.5;font-weight:500;text-align:center';
-      document.body.appendChild(box);
-    }
-    box.innerHTML = '<div style="margin-bottom:10px">Email us at <strong style="color:#fb923c"></strong></div>' +
-      '<div style="display:flex;gap:8px;justify-content:center;flex-wrap:wrap">' +
-      '<button type="button" data-copy style="background:#f97316;color:#fff;border:0;border-radius:8px;padding:8px 14px;font:inherit;font-weight:700;cursor:pointer">Copy address</button>' +
-      '<a data-gmail target="_blank" rel="noopener" style="color:#f1f5f9;border:1px solid #2a3249;border-radius:8px;padding:8px 14px;text-decoration:none;font-weight:600">Open in Gmail</a>' +
-      '<button type="button" data-close aria-label="Close" style="background:transparent;color:#94a3b8;border:0;padding:8px 10px;font:inherit;cursor:pointer">Close</button></div>';
-    box.querySelector('strong').textContent = to;
-    box.querySelector('[data-gmail]').href = gmail;
-    box.querySelector('[data-copy]').onclick = function () {
-      const b = this; (navigator.clipboard ? navigator.clipboard.writeText(to) : Promise.reject()).then(() => { b.textContent = 'Copied'; }, () => { b.textContent = to; });
-    };
-    box.querySelector('[data-close]').onclick = () => { box.remove(); box = null; };
+    const r = i + 1 < cols ? band(E[j * cols + i + 1]) : k, d = j + 1 < rows ? band(E[(j + 1) * cols + i]) : k;
+    if (r !== k || d !== k) { if (Math.max(r, d, k) === 3) { b.fillStyle = C.ink; b.fillRect(i * cs, j * cs, cs, cs); } else if ((i + j) % 3 === 0) { b.fillStyle = C.ink2; b.fillRect(i * cs + 1, j * cs + 1, 1.3, 1.3); } }
   }
-  document.addEventListener('click', e => {
-    const link = e.target.closest && e.target.closest('a[href^="mailto:"]');
-    if (!link || link.closest('[role="dialog"]')) return;
-    clearTimeout(timer);
-    const left = () => clearTimeout(timer);
-    addEventListener('blur', left, { once: true });
-    document.addEventListener('visibilitychange', left, { once: true });
-    timer = setTimeout(() => { if (document.hasFocus() && !document.hidden) show(link); }, 900);
-  });
-})();
+  const isLand = (x, y) => elev(x, y) > 0;
+  /* keep-out box: the copy, so soundings never sit under words */
+  const cr = copyEl.getBoundingClientRect(), hr = cv.getBoundingClientRect();
+  const ko = wide ? { x0: cr.left - hr.left - 24, y0: cr.top - hr.top - 24, x1: cr.right - hr.left + 24, y1: cr.bottom - hr.top + 16 } : { x0: -1, y0: -1, x1: -1, y1: -1 };
+  const inKO = (x, y) => x > ko.x0 && x < ko.x1 && y > ko.y0 && y < ko.y1;
+  /* stippled compass rose */
+  seed = 11;
+  const rc = wide ? { x: Math.min(W * .58, ko.x1 + 150), y: H * .3, r: Math.min(W, H) * .11 } : { x: W * .24, y: H * .32, r: Math.min(W, H) * .2 };
+  let rose = false;
+  if (!isLand(rc.x, rc.y) && !isLand(rc.x + rc.r, rc.y)) {
+    rose = true; b.fillStyle = C.ink;
+    const L = [1, .5, .95, .5, .95, .5, .95, .5], waist = .11;
+    for (let n = 0; n < (wide ? 2600 : 1500); n++) {
+      const a = rnd() * Math.PI * 2, d = Math.sqrt(rnd()) * rc.r;
+      const deg = (a * 180 / Math.PI + 90 + 360) % 360, seg = Math.floor(deg / 45), t = (deg % 45) / 45;
+      const R = (t < .5 ? L[seg] + (waist - L[seg]) * t * 2 : waist + (L[(seg + 1) % 8] - waist) * (t - .5) * 2) * rc.r;
+      if (d < R && (t < .5 || rnd() < .22)) b.fillRect(rc.x + Math.cos(a) * d, rc.y + Math.sin(a) * d, 1.2, 1.2);
+    }
+    for (let n = 0; n < 900; n++) { const a = rnd() * Math.PI * 2, rr = rc.r * (1.06 + rnd() * .05); b.fillRect(rc.x + Math.cos(a) * rr, rc.y + Math.sin(a) * rr, 1.1, 1.1); }
+    b.globalAlpha = .7;
+    for (let k = 0; k < 72; k++) { const a = k / 72 * Math.PI * 2, r1 = rc.r * 1.15, r2 = rc.r * (k % 9 === 0 ? 1.27 : 1.2); b.fillRect(rc.x + Math.cos(a) * r1, rc.y + Math.sin(a) * r1, 1.2, 1.2); b.fillRect(rc.x + Math.cos(a) * r2, rc.y + Math.sin(a) * r2, 1.2, 1.2); }
+    b.globalAlpha = 1;
+    b.font = `700 ${Math.round(rc.r * .2 + 6)}px "Public Sans", system-ui, sans-serif`; b.textAlign = 'center'; b.textBaseline = 'alphabetic'; b.fillText('N', rc.x, rc.y - rc.r * 1.36);
+  }
+  /* soundings: depth numbers scattered through the water */
+  sound = []; seed = 5; const step = wide ? 50 : 40;
+  for (let y = step * .6; y < H - 10; y += step) for (let x = step * .5; x < W - 10; x += step) {
+    const px = x + (rnd() - .5) * step * .7, py = y + (rnd() - .5) * step * .7, e = elev(px, py);
+    if (e > -.03 || inKO(px, py) || (rose && Math.hypot(px - rc.x, py - rc.y) < rc.r * 1.5)) continue;
+    sound.push({ x: px, y: py, v: String(Math.max(2, Math.round(-e * 64))), s: 0 });
+  }
+  /* course: from open water to a harbour on the coast */
+  const P = wide ? [[.05, .9], [.24, .86], [.42, .78], [.55, .62], [.62, .45]] : [[.06, .92], [.3, .84], [.5, .7], [.6, .55], [.66, .42]];
+  const pts = P.map(([x, y], idx) => { let X = x * W; const Y = y * H; while (isLand(X, Y) && X > 20) X -= 8; if (idx === P.length - 1) { while (!isLand(X + 10, Y) && X < W - 30) X += 6; } return [X, Y]; });
+  course = [];
+  for (let s = 0; s < pts.length - 1; s++) { const p0 = pts[Math.max(0, s - 1)], p1 = pts[s], p2 = pts[s + 1], p3 = pts[Math.min(pts.length - 1, s + 2)];
+    for (let t = 0; t < 1; t += .04) { const t2 = t * t, t3 = t2 * t, cr2 = (a, b, c, d) => .5 * (2 * b + (-a + c) * t + (2 * a - 5 * b + 4 * c - d) * t2 + (-a + 3 * b - 3 * c + d) * t3);
+      course.push([cr2(p0[0], p1[0], p2[0], p3[0]), cr2(p0[1], p1[1], p2[1], p3[1])]); } }
+  course.push(pts[pts.length - 1]); course.wps = pts;
+  courseLen = 0; for (let k = 1; k < course.length; k++) courseLen += Math.hypot(course[k][0] - course[k - 1][0], course[k][1] - course[k - 1][1]);
+  draw();
+}
+const GL = '0123456789';
+function draw() {
+  if (!ctx || !base) return false;
+  ctx.setTransform(dpr, 0, 0, dpr, 0, 0); ctx.drawImage(base, 0, 0, W, H);
+  ctx.font = `500 ${wide ? 12 : 11}px "IBM Plex Mono", ui-monospace, monospace`; ctx.textAlign = 'center'; ctx.textBaseline = 'middle'; ctx.fillStyle = C.ink2;
+  let busy = false;
+  for (const s of sound) {
+    let dx = 0, dy = 0, txt = s.v;
+    if (ptr) { const d = Math.hypot(s.x - ptr.x, s.y - ptr.y); if (d < 110) { const f = 1 - d / 110; dx = (s.x - ptr.x) / (d || 1) * f * 14; dy = (s.y - ptr.y) / (d || 1) * f * 14; s.s = 6; } }
+    if (s.s > 0) { s.s--; busy = true; txt = s.v.split('').map(() => GL[(Math.random() * 10) | 0]).join(''); }
+    ctx.globalAlpha = s.s ? .95 : .6; ctx.fillText(txt, s.x + dx, s.y + dy);
+  }
+  ctx.globalAlpha = 1;
+  /* the course */
+  const want = courseLen * prog; let acc = 0, tip = course[0];
+  ctx.strokeStyle = C.mag; ctx.lineWidth = wide ? 3 : 2.5; ctx.setLineDash([10, 7]); ctx.lineCap = 'round'; ctx.beginPath(); ctx.moveTo(course[0][0], course[0][1]);
+  for (let k = 1; k < course.length; k++) { const seg = Math.hypot(course[k][0] - course[k - 1][0], course[k][1] - course[k - 1][1]);
+    if (acc + seg >= want) { const f = (want - acc) / seg; tip = [course[k - 1][0] + (course[k][0] - course[k - 1][0]) * f, course[k - 1][1] + (course[k][1] - course[k - 1][1]) * f]; ctx.lineTo(tip[0], tip[1]); break; }
+    acc += seg; ctx.lineTo(course[k][0], course[k][1]); tip = course[k]; }
+  ctx.stroke(); ctx.setLineDash([]);
+  const wps = course.wps, labF = `600 ${wide ? 14 : 13}px "Public Sans", system-ui, sans-serif`;
+  wps.forEach((p, k) => { const at = courseLen * (k / (wps.length - 1)); if (k && want + 1 < at * .98) return;
+    const last = k === wps.length - 1;
+    ctx.fillStyle = C.paper; ctx.strokeStyle = C.mag; ctx.lineWidth = 2.5; ctx.beginPath(); ctx.arc(p[0], p[1], last ? 9 : 6, 0, 7); ctx.fill(); ctx.stroke();
+    if (last) { ctx.fillStyle = C.mag; ctx.beginPath(); ctx.arc(p[0], p[1], 3.5, 0, 7); ctx.fill(); } });
+  const label = (t, p, dx, dy, al) => { ctx.font = labF; ctx.textAlign = al; ctx.textBaseline = 'middle'; ctx.lineWidth = 5; ctx.strokeStyle = C.paper; ctx.lineJoin = 'round'; ctx.strokeText(t, p[0] + dx, p[1] + dy); ctx.fillStyle = C.ink; ctx.fillText(t, p[0] + dx, p[1] + dy); };
+  label('Today', wps[0], 14, -16, 'left');
+  if (prog > .97) label('Handled', wps[wps.length - 1], -16, -20, 'right');
+  if (prog < 1) { ctx.fillStyle = C.mag; ctx.beginPath(); ctx.arc(tip[0], tip[1], 5, 0, 7); ctx.fill(); }
+  return busy;
+}
+let t0 = 0;
+function loop(t) { raf = 0;
+  if (prog < 1) { if (!t0) t0 = t; const lin = Math.min(1, (t - t0) / 2200); prog = 1 - (1 - lin) ** 3; }
+  const busy = draw();
+  if (prog < 1 || busy || (ptr && performance.now() - active < 600)) raf = requestAnimationFrame(loop);
+}
+const kick = () => { if (!raf && !reduce && heroVis) raf = requestAnimationFrame(loop); };
+let rT, lastW = 0, lastH = 0;
+const rebuild = force => { clearTimeout(rT); rT = setTimeout(() => { if (!force && cv.clientWidth === lastW && Math.abs(cv.clientHeight - lastH) < 80) return; lastW = cv.clientWidth; lastH = cv.clientHeight; build(); kick(); }, 150); };
+(document.fonts && document.fonts.ready ? document.fonts.ready : Promise.resolve()).then(() => { lastW = cv.clientWidth; lastH = cv.clientHeight; build(); kick(); });
+new ResizeObserver(() => rebuild(false)).observe(cv);
+matchMedia('(prefers-color-scheme: dark)').addEventListener('change', () => rebuild(true));
+new MutationObserver(() => rebuild(true)).observe(document.documentElement, { attributes: true, attributeFilter: ['data-theme'] });
+new IntersectionObserver(es => { heroVis = es[0].isIntersecting; if (heroVis) kick(); }).observe(hero);
+if (fine && !reduce) {
+  hero.addEventListener('pointermove', e => { const r = cv.getBoundingClientRect(); ptr = { x: e.clientX - r.left, y: e.clientY - r.top }; active = performance.now(); kick(); });
+  hero.addEventListener('pointerleave', () => { ptr = null; });
+}
+
+/* ---------- scroll text reveal ---------- */
+const sayEl = $('[data-say]');
+(function wrapWords(node) { for (const n of [...node.childNodes]) {
+  if (n.nodeType === 3) { const f = document.createDocumentFragment(); n.textContent.split(/(\s+)/).forEach(w => { if (!w) return; if (/^\s+$/.test(w)) f.append(w); else { const s = document.createElement('span'); s.className = 'w'; s.textContent = w; f.append(s); } }); n.replaceWith(f); }
+  else if (n.nodeType === 1) wrapWords(n); } })(sayEl);
+const sw = $$('.w', sayEl); let sayRaf = 0;
+function sayUpdate() { sayRaf = 0; const r = sayEl.getBoundingClientRect(), vh = innerHeight;
+  const p = Math.min(1, Math.max(0, (vh * .85 - r.top) / (r.height + vh * .3))); const k = Math.round(p * sw.length);
+  sw.forEach((w, i) => w.classList.toggle('on', i < k)); }
+if (reduce) sw.forEach(w => w.classList.add('on'));
+else { addEventListener('scroll', () => { if (!sayRaf) sayRaf = requestAnimationFrame(sayUpdate); }, { passive: true }); sayUpdate(); }
+
+/* ---------- course stepper (scrollytelling) ---------- */
+const run = $('#run'), steps = $$('#steps li'), wpEls = $$('.course-map .wp');
+run.style.setProperty('--len', run.getTotalLength());
+function setStep(k) { steps.forEach((s, i) => { s.removeAttribute('aria-current'); s.classList.toggle('past', i < k); }); steps[k].setAttribute('aria-current', 'step');
+  wpEls.forEach((w, i) => w.classList.toggle('on', i <= k)); run.style.setProperty('--p', k / (steps.length - 1)); }
+setStep(0);
+const stepObs = new IntersectionObserver(es => es.forEach(e => { if (e.isIntersecting) setStep(steps.indexOf(e.target)); }), { rootMargin: '-45% 0px -45% 0px' });
+steps.forEach(s => stepObs.observe(s));
+
+/* ---------- before / after ---------- */
+const ba = $('#ba'), handle = $('.ba-handle', ba);
+function setPos(p) { p = Math.max(0, Math.min(100, p)); ba.style.setProperty('--pos', p + '%'); handle.setAttribute('aria-valuenow', Math.round(p)); handle.setAttribute('aria-valuetext', Math.round(p) + '% old site'); }
+let drag = false;
+const fromX = x => { const r = ba.getBoundingClientRect(); setPos((x - r.left) / r.width * 100); };
+ba.addEventListener('pointerdown', e => { drag = true; ba.setPointerCapture(e.pointerId); fromX(e.clientX); });
+ba.addEventListener('pointermove', e => { if (drag) fromX(e.clientX); });
+ba.addEventListener('pointerup', () => { drag = false; }); ba.addEventListener('pointercancel', () => { drag = false; });
+handle.addEventListener('keydown', e => { const v = +handle.getAttribute('aria-valuenow'), m = { ArrowLeft: -5, ArrowDown: -5, ArrowRight: 5, ArrowUp: 5, PageDown: -20, PageUp: 20 };
+  if (e.key in m) { setPos(v + m[e.key]); e.preventDefault(); } else if (e.key === 'Home') { setPos(0); e.preventDefault(); } else if (e.key === 'End') { setPos(100); e.preventDefault(); } });
+
+/* ---------- pricing: segmented control with sliding indicator ---------- */
+const seg = $('#seg'), tabs = $$('[role=tab]', seg), ind = $('.ind', seg);
+const moveInd = t => { ind.style.width = t.offsetWidth + 'px'; ind.style.transform = `translateX(${t.offsetLeft}px)`; };
+function pick(t, focus) { tabs.forEach(x => { const on = x === t; x.setAttribute('aria-selected', on); x.tabIndex = on ? 0 : -1; $('#' + x.getAttribute('aria-controls')).hidden = !on; }); moveInd(t); if (focus) t.focus(); }
+tabs.forEach((t, i) => { t.addEventListener('click', () => pick(t)); t.addEventListener('keydown', e => {
+  const d = e.key === 'ArrowRight' ? 1 : e.key === 'ArrowLeft' ? -1 : 0;
+  if (d) { pick(tabs[(i + d + tabs.length) % tabs.length], true); e.preventDefault(); }
+  else if (e.key === 'Home') { pick(tabs[0], true); e.preventDefault(); } else if (e.key === 'End') { pick(tabs[tabs.length - 1], true); e.preventDefault(); } }); });
+new ResizeObserver(() => moveInd(tabs.find(t => t.getAttribute('aria-selected') === 'true'))).observe(seg);
+
+/* ---------- hours calculator (range slider) ---------- */
+const hrs = $('#hrs'), tierEls = $$('#tiers li'), fmt = n => '$' + n.toLocaleString('en-US');
+function calc() { const h = +hrs.value, rate = h >= 20 ? 150 : h >= 10 ? 165 : 185, name = h >= 20 ? 'Standard' : h >= 10 ? 'Mid-volume' : 'Low volume';
+  $('#o-tier').textContent = `${name} at $${rate} an hour`; $('#o-total').textContent = fmt(h * rate); $('#o-hrs').textContent = h;
+  tierEls.forEach(li => li.classList.toggle('on', +li.dataset.min === (h >= 20 ? 20 : h >= 10 ? 10 : 0)));
+  hrs.style.setProperty('--f', ((h - 2) / 38 * 100) + '%'); hrs.setAttribute('aria-valuetext', `${h} hours, about ${fmt(h * rate)} a month`); }
+hrs.addEventListener('input', calc); calc();
+
+/* ---------- mobile book bar: shows after the hero, hides at the contact footer ---------- */
+const bar = $('#bar'); let pastHero = false, atFoot = false;
+const barSet = () => bar.classList.toggle('show', pastHero && !atFoot);
+new IntersectionObserver(es => { pastHero = !es[0].isIntersecting; barSet(); }).observe(hero);
+new IntersectionObserver(es => { atFoot = es[0].isIntersecting; barSet(); }, { threshold: .15 }).observe($('#contact'));
+}
 </script>
 </body>
 </html>
