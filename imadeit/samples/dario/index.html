@@ -12,284 +12,270 @@
 <meta property="og:title" content="Dario Fenwick-Osei">
 <meta property="og:description" content="Culinary Director at Saltmarsh Hospitality Group. Kitchen turnover fell from 70% to 38%, and 11 cooks have been promoted from within.">
 <link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Bodoni+Moda:wght@400;600;700&family=Source+Serif+4:wght@400;500;600&display=swap">
-<style>:root{--bg:#F7F1E3;--surface:#EDE4D0;--ink:#17261D;--muted:#55584B;--accent:#A4521B;--font-heading:'Bodoni Moda',Georgia,serif;--font-body:'Source Serif 4',system-ui,sans-serif}
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Archivo:wght@400;600;700&family=Instrument+Sans:wght@400;500;600&display=swap">
+<style>:root{--bg:#F4F7F2;--surface:#DDE8D8;--ink:#0F2A1E;--muted:#45574C;--accent:#C63A27;--font-heading:'Archivo',Georgia,serif;--font-body:'Instrument Sans',system-ui,sans-serif}
 *,*::before,*::after{box-sizing:border-box}html{-webkit-text-size-adjust:100%}body{margin:0;background:var(--bg);color:var(--ink);font-family:var(--font-body)}img{max-width:100%;height:auto}
-*,*::before,*::after{box-sizing:border-box}
-html{scroll-behavior:smooth;-webkit-text-size-adjust:100%}
-body{margin:0;background:var(--bg);color:var(--ink);font-family:var(--font-body);font-size:1.0625rem;line-height:1.65;overflow-x:hidden}
-h1,h2,h3{font-family:var(--font-heading);font-weight:700;line-height:1.15;margin:0;color:var(--ink)}
-p{margin:0}
-a{color:var(--accent);text-underline-offset:3px}
-a:hover{color:var(--ink)}
-a:focus-visible,.btn:focus-visible{outline:3px solid var(--accent);outline-offset:3px}
-.btn:focus-visible{outline-color:var(--ink)}
-
-.top{border-bottom:2px solid var(--ink);padding:8px 16px 0;background:var(--bg)}
-.brand{margin:0;display:flex;align-items:center;min-height:44px;font-family:var(--font-heading);font-weight:700;font-size:1.125rem;color:var(--ink);text-decoration:none}
-.brand:hover{color:var(--accent)}
-.top nav{display:flex;gap:4px;overflow-x:auto;white-space:nowrap;-webkit-overflow-scrolling:touch}
-.top nav a{display:inline-flex;align-items:center;min-height:44px;padding:0 12px 0 0;margin-right:8px;color:var(--ink);text-decoration:none;font-size:1rem}
-.top nav a:hover{color:var(--accent);text-decoration:underline}
-
-main>section{padding:48px 16px 0}
-.section-title{font-size:1.75rem;margin-bottom:8px}
-.intro{color:var(--muted);font-size:1.125rem;max-width:60ch;margin-bottom:32px}
-.label{font-family:var(--font-body);font-size:1rem;font-weight:600;margin-bottom:8px;color:var(--ink)}
-
-.masthead{padding-top:32px}
-.dateline{font-size:1rem;color:var(--muted);display:flex;flex-wrap:wrap;gap:4px 12px;align-items:center;margin-bottom:16px}
-.sep{display:inline-block;width:24px;height:1px;background:var(--muted)}
-h1{font-size:clamp(2.5rem,11.5vw,4.5rem);line-height:1.04;letter-spacing:-0.01em;margin-bottom:24px;max-width:15ch}
-.deck{font-size:1.25rem;line-height:1.5;max-width:42ch;color:var(--ink);margin-bottom:32px}
-.actions{display:flex;flex-wrap:wrap;align-items:center;gap:8px 24px}
-.btn{display:inline-flex;align-items:center;justify-content:center;min-height:48px;padding:0 24px;background:var(--accent);color:var(--bg);font-weight:600;text-decoration:none;border:2px solid var(--accent);transition:background-color .2s,color .2s}
-.btn:hover{background:var(--ink);border-color:var(--ink);color:var(--bg)}
-.textlink{display:inline-flex;align-items:center;min-height:44px;font-weight:600}
-.glance{margin-top:48px;border-top:2px solid var(--ink);padding-top:16px}
-.glance ul{list-style:none;margin:0;padding:0}
-.glance li{padding:12px 0;border-bottom:1px solid var(--muted);font-family:var(--font-heading);font-size:1.125rem;line-height:1.35}
-
-.feature{padding-top:96px}
-.ladder{display:none}
-.feature-title{font-size:1.75rem;margin:24px 0 8px}
-.feature-sub{font-size:1.125rem;color:var(--muted);margin-bottom:24px;font-style:italic}
-.feature .dropcap{max-width:65ch}
-.dropcap::first-letter{font-family:var(--font-heading);font-weight:700;font-size:3.6em;float:left;line-height:.85;padding:6px 8px 0 0}
-.feature article p:last-child{font-size:1.125rem}
-
-.about{padding-top:64px}
-.about-text{max-width:65ch;font-size:1.125rem;border-top:1px solid var(--muted);padding-top:24px}
-
-.results{padding-top:96px}
-.features{list-style:none;margin:0;padding:0;counter-reset:r}
-.features li{counter-increment:r;border-top:2px solid var(--ink);padding:24px 0 32px;display:grid;gap:16px;position:relative}
-.features li::before{content:counter(r);font-family:var(--font-heading);font-size:1rem;color:var(--muted);font-variant-numeric:tabular-nums}
-.figure{font-family:var(--font-heading);font-weight:700;font-size:2rem;line-height:1.12;font-variant-numeric:tabular-nums lining-nums;max-width:14ch}
-.fbody h3{font-size:1.4rem;margin-bottom:8px}
-.fbody p{max-width:62ch}
-
-.quotes{margin-top:96px;padding:48px 16px 64px!important;background:var(--surface)}
-.pulls{display:grid;gap:32px;margin-top:24px}
-.pulls figure{margin:0;border-top:3px solid var(--accent);padding-top:16px}
-.pulls blockquote{margin:0}
-.pulls blockquote p{font-family:var(--font-heading);font-size:1.4rem;line-height:1.3;font-style:italic}
-.pulls figcaption{margin-top:12px;color:var(--muted);font-size:1rem}
-
-.experience{padding-top:96px}
-.roles article{display:grid;gap:8px;padding:24px 0;border-top:1px solid var(--muted)}
-.when{color:var(--muted);font-size:1rem;font-variant-numeric:tabular-nums}
-.roles h3{font-size:1.4rem;margin-bottom:8px}
-.roles article p:not(.when){max-width:65ch}
-
-.creds{padding-top:96px}
-.cred-list{display:grid;gap:24px;margin-top:24px}
-.cred-list h3{font-size:1.25rem}
-.meta{color:var(--muted);margin-bottom:8px;font-size:1rem}
-.cred-list p:last-child{max-width:55ch}
-
-
-footer{margin-top:96px;background:var(--ink);color:var(--bg);padding:48px 16px 64px}
-.foot-name{font-family:var(--font-heading);font-weight:700;font-size:2rem;line-height:1.1}
-.foot-loc{margin:8px 0 0;opacity:.85}
-footer .textlink{color:var(--bg)}
-footer .textlink:hover{color:var(--surface);text-decoration:none}
-footer a:focus-visible{outline-color:var(--bg)}
-footer .btn{background:var(--bg);color:var(--ink);border-color:var(--bg)}
-footer .btn:hover{background:var(--surface);border-color:var(--surface);color:var(--ink)}
-
-@media(min-width:760px){
-  body{font-size:1.125rem}
-  .top{display:flex;align-items:center;justify-content:space-between;padding:8px 48px}
-  .top nav{overflow:visible}
-  .top nav a{padding:0 0 0 24px;margin:0}
-  main>section{padding-left:48px;padding-right:48px}
-  .masthead{padding-top:64px;max-width:1100px;margin:0 auto}
-  h1{font-size:clamp(4rem,7vw,6rem)}
-  .deck{font-size:1.4rem}
-  .glance ul{display:grid;grid-template-columns:repeat(2,1fr);column-gap:48px}
-  .section-title{font-size:2.2rem}
-  main>section:not(.masthead){max-width:1100px;margin-left:auto;margin-right:auto;width:100%}
-  .feature{display:grid;grid-template-columns:96px 1fr;gap:32px;padding-top:96px}
-  .ladder{display:block;color:var(--muted);width:60px;height:auto;max-height:420px;align-self:start;margin-top:8px}
-  .feature-title{font-size:2.2rem}
-  .about-text{margin-left:128px;font-size:1.25rem}
-  .features li{grid-template-columns:48px minmax(0,5fr) minmax(0,7fr);gap:32px;align-items:start;padding:32px 0 48px}
-  .figure{font-size:2.75rem}
-  .fbody h3{font-size:1.4rem}
-  .quotes{padding:64px 48px 96px!important;max-width:none!important}
-  .quotes>*{max-width:1100px;margin-left:auto;margin-right:auto}
-  .pulls{grid-template-columns:repeat(3,1fr);gap:32px;align-items:start}
-  .pulls figure:nth-child(2){margin-top:48px}
-  .pulls figure:nth-child(3){margin-top:96px}
-  .roles article{grid-template-columns:minmax(0,4fr) minmax(0,8fr);gap:32px;padding:32px 0}
-  .cred-list{grid-template-columns:1fr 1fr;gap:48px}
-  footer{padding:64px 48px 96px}
-  footer>*{max-width:1100px;margin-left:auto;margin-right:auto}
-  .foot-name{font-size:2.75rem}
+:root{--mk-on:1;--mk-dur:650ms;--mk-step:90ms;--mk-dist:24px;--mk-ease:cubic-bezier(0.16,1,0.3,1)}
+@keyframes mk-rise{from{opacity:0;transform:translate3d(0,var(--mk-dist),0)}}
+@keyframes mk-fade{from{opacity:0}}
+@keyframes mk-left{from{opacity:0;transform:translate3d(calc(var(--mk-dist) * -1.5),0,0)}}
+@keyframes mk-right{from{opacity:0;clip-path:inset(0 0 0 100%)}}
+@keyframes mk-scale{from{opacity:0;transform:scale(.94)}}
+@keyframes mk-clip{from{clip-path:inset(0 100% 0 0)}}
+@keyframes mk-draw{from{stroke-dashoffset:1}}
+@keyframes mk-drift{from{transform:translate3d(0,calc(var(--mk-dist) * 2),0)}to{transform:translate3d(0,calc(var(--mk-dist) * -2),0)}}
+@media (prefers-reduced-motion: no-preference){
+[data-motion="hero"]>*{animation:mk-rise var(--mk-dur) var(--mk-ease) both}
+[data-motion="hero"]>*:nth-child(2){animation-delay:calc(var(--mk-step) * 1)}
+[data-motion="hero"]>*:nth-child(3){animation-delay:calc(var(--mk-step) * 2)}
+[data-motion="hero"]>*:nth-child(4){animation-delay:calc(var(--mk-step) * 3)}
+[data-motion="hero"]>*:nth-child(5){animation-delay:calc(var(--mk-step) * 4)}
+[data-motion="hero"]>*:nth-child(6){animation-delay:calc(var(--mk-step) * 5)}
+[data-motion="hero"]>*:nth-child(7){animation-delay:calc(var(--mk-step) * 6)}
+[data-motion="hero"]>*:nth-child(8){animation-delay:calc(var(--mk-step) * 7)}
+[data-motion="hero-fade"]>*{animation:mk-fade var(--mk-dur) var(--mk-ease) both}
+[data-motion="hero-fade"]>*:nth-child(2){animation-delay:calc(var(--mk-step) * 1)}
+[data-motion="hero-fade"]>*:nth-child(3){animation-delay:calc(var(--mk-step) * 2)}
+[data-motion="hero-fade"]>*:nth-child(4){animation-delay:calc(var(--mk-step) * 3)}
+[data-motion="hero-fade"]>*:nth-child(5){animation-delay:calc(var(--mk-step) * 4)}
+[data-motion="hero-fade"]>*:nth-child(6){animation-delay:calc(var(--mk-step) * 5)}
+[data-motion="hero-fade"]>*:nth-child(7){animation-delay:calc(var(--mk-step) * 6)}
+[data-motion="hero-fade"]>*:nth-child(8){animation-delay:calc(var(--mk-step) * 7)}
+[data-motion="clip"]{animation:mk-clip calc(var(--mk-dur) * 1.3) var(--mk-ease) both}
+[data-motion="scale"]{animation:mk-scale var(--mk-dur) var(--mk-ease) both}
+[data-draw] path[pathLength],path[data-draw][pathLength],[data-draw] line[pathLength],line[data-draw][pathLength],[data-draw] polyline[pathLength],polyline[data-draw][pathLength],[data-draw] circle[pathLength],circle[data-draw][pathLength],[data-draw] rect[pathLength],rect[data-draw][pathLength],[data-draw] ellipse[pathLength],ellipse[data-draw][pathLength],[data-draw] polygon[pathLength],polygon[data-draw][pathLength]{stroke-dasharray:1;animation:mk-draw calc(var(--mk-dur) * 2) var(--mk-ease) both}
+@supports (animation-timeline: view()){
+[data-reveal]{animation:mk-rise linear both;animation-timeline:view();animation-range:entry 0% entry 70%}
+[data-reveal="fade"]{animation-name:mk-fade}
+[data-reveal="left"]{animation-name:mk-left}
+[data-reveal="right"]{animation-name:mk-right}
+[data-reveal="scale"]{animation-name:mk-scale}
+[data-reveal="clip"]{animation-name:mk-clip}
+[data-reveal-group]>*{animation:mk-rise linear both;animation-timeline:view();animation-range:entry 0% entry 70%}
+[data-reveal-group]>*:nth-child(2){animation-range:entry 5% entry 74%}
+[data-reveal-group]>*:nth-child(3){animation-range:entry 10% entry 78%}
+[data-reveal-group]>*:nth-child(4){animation-range:entry 15% entry 82%}
+[data-reveal-group]>*:nth-child(5){animation-range:entry 20% entry 86%}
+[data-reveal-group]>*:nth-child(6){animation-range:entry 25% entry 90%}
+[data-reveal-group]>*:nth-child(7){animation-range:entry 30% entry 94%}
+[data-reveal-group]>*:nth-child(8){animation-range:entry 35% entry 98%}
+[data-draw="scroll"] path[pathLength],path[data-draw="scroll"][pathLength],[data-draw="scroll"] line[pathLength],line[data-draw="scroll"][pathLength],[data-draw="scroll"] polyline[pathLength],polyline[data-draw="scroll"][pathLength],[data-draw="scroll"] circle[pathLength],circle[data-draw="scroll"][pathLength],[data-draw="scroll"] rect[pathLength],rect[data-draw="scroll"][pathLength],[data-draw="scroll"] ellipse[pathLength],ellipse[data-draw="scroll"][pathLength],[data-draw="scroll"] polygon[pathLength],polygon[data-draw="scroll"][pathLength]{animation:mk-draw linear both;animation-timeline:view();animation-range:entry 10% entry 100%}
+[data-drift]{animation:mk-drift linear both;animation-timeline:view();animation-range:cover 0% cover 100%}
 }
-@media(prefers-reduced-motion:reduce){
-  html{scroll-behavior:auto}
-  *,*::before,*::after{transition:none!important;animation:none!important}
 }
-</style>
+html{scroll-behavior:smooth}
+body{font-size:1.0625rem;line-height:1.6}
+.sample-note{margin:0;background:var(--bg);color:var(--ink);font:600 .875rem/1.4 var(--font-body);padding:10px 16px;text-align:center;border-bottom:1px solid var(--surface)}
+a{color:inherit}
+:focus-visible{outline:3px solid var(--accent);outline-offset:3px}
+h1,h2,h3{font-family:var(--font-heading);line-height:1.05;margin:0;text-wrap:balance}
+h2{font-size:clamp(2rem,5vw,3.5rem);letter-spacing:-0.02em}
+h3{font-size:1.25rem;line-height:1.2}
+.sr{position:absolute;width:1px;height:1px;overflow:hidden;clip-path:inset(50%)}
+.label{font-size:.8125rem;font-weight:600;letter-spacing:.16em;text-transform:uppercase;color:var(--accent);margin:0 0 16px}
+
+
+.bar{position:sticky;top:0;z-index:5;display:flex;justify-content:space-between;align-items:center;gap:16px;padding:12px 20px;background:var(--ink);color:var(--bg);border-bottom:1px solid color-mix(in srgb,var(--bg) 14%,var(--ink))}
+.brand{margin:0;font-family:var(--font-heading);font-weight:700;text-decoration:none;white-space:nowrap;min-height:44px;display:flex;align-items:center}
+
+
+.hero{background:var(--ink);color:var(--bg);padding:56px 20px 40px;overflow:hidden;position:relative}
+.hero::after{content:"";position:absolute;right:-80px;top:-80px;width:280px;height:280px;border-radius:50%;background:radial-gradient(circle,color-mix(in srgb,var(--accent) 55%,var(--ink)) 0%,transparent 70%);opacity:.55;pointer-events:none}
+.hero-in{position:relative;z-index:1;max-width:62rem}
+.kicker{display:flex;align-items:center;gap:10px;font-size:.9375rem;margin:0 0 24px;color:color-mix(in srgb,var(--bg) 82%,var(--ink))}
+.dot{width:10px;height:10px;border-radius:50%;background:var(--accent);box-shadow:0 0 0 4px color-mix(in srgb,var(--accent) 35%,var(--ink))}
+h1{font-size:clamp(2.6rem,9vw,6rem);font-weight:700;letter-spacing:-0.035em;line-height:.98;max-width:14ch}
+.sub{font-size:clamp(1.0625rem,2.2vw,1.3rem);max-width:38rem;margin:24px 0 0;color:color-mix(in srgb,var(--bg) 86%,var(--ink))}
+.ctas{display:flex;flex-wrap:wrap;gap:12px;margin:0}
+.btn{display:inline-flex;align-items:center;min-height:48px;padding:0 22px;border-radius:999px;background:var(--accent);color:var(--bg);font-weight:600;text-decoration:none;transition:transform .2s ease,background-color .2s ease}
+.btn:hover{transform:translateY(-2px);background:color-mix(in srgb,var(--accent) 86%,var(--ink))}
+.btn.ghost{background:transparent;box-shadow:inset 0 0 0 2px color-mix(in srgb,var(--bg) 60%,var(--ink));color:var(--bg)}
+.btn.ghost:hover{background:color-mix(in srgb,var(--bg) 12%,var(--ink))}
+
+
+.rail{position:relative;z-index:1;margin-top:48px}
+.rail-line{display:block;width:100%;height:12px}
+.rail-line path{fill:none;stroke:var(--accent);stroke-width:4}
+.tickets{list-style:none;margin:-6px 0 0;padding:0 0 8px;display:flex;gap:12px;overflow-x:auto;scroll-snap-type:x mandatory;scrollbar-width:none}
+.tickets::-webkit-scrollbar{display:none}
+.ticket{flex:0 0 72%;scroll-snap-align:start;background:var(--bg);color:var(--ink);padding:22px 18px 18px;font-weight:600;line-height:1.3;clip-path:polygon(0 8px,8% 0,16% 8px,24% 0,32% 8px,40% 0,48% 8px,56% 0,64% 8px,72% 0,80% 8px,88% 0,96% 8px,100% 0,100% 100%,0 100%);border-top:6px solid var(--accent);transform:rotate(-1deg)}
+.ticket:nth-child(even){transform:rotate(1.2deg)}
+
+
+.about{padding:72px 20px;max-width:72rem;margin:0 auto}
+.about-text{font-family:var(--font-heading);font-size:clamp(1.35rem,3.2vw,2.1rem);line-height:1.3;margin:0;max-width:34ch;letter-spacing:-0.01em}
+
+
+.results{background:var(--surface);padding:72px 20px}
+.head{max-width:72rem;margin:0 auto 32px}
+.intro{color:var(--muted);margin:12px 0 0;font-size:1.125rem}
+.board{list-style:none;margin:0 auto;padding:0;max-width:72rem;display:grid;gap:16px}
+.card{background:var(--bg);padding:24px;border-radius:4px;border-left:6px solid var(--accent);transition:transform .2s ease,box-shadow .2s ease}
+.card:hover{transform:translateY(-3px);box-shadow:0 10px 30px -18px var(--ink)}
+.card h3{margin:8px 0 10px}
+.card p{margin:0;color:var(--muted)}
+.fig{font-family:var(--font-heading);font-size:clamp(2rem,6vw,3.25rem);line-height:1;letter-spacing:-0.03em;font-variant-numeric:tabular-nums;color:var(--ink)!important;font-weight:700}
+.fig.small{font-size:1.35rem;letter-spacing:-0.01em}
+
+
+.ladder{display:grid;gap:32px;padding:80px 20px;max-width:72rem;margin:0 auto;align-items:center}
+.ladder-art svg{width:min(260px,70vw);height:auto;display:block}
+.ladder-art path{fill:none;stroke:var(--accent);stroke-width:14;stroke-linecap:square;stroke-linejoin:miter}
+.ladder-art circle{fill:var(--ink)}
+.ladder-copy h2{margin-bottom:12px}
+.step{font-weight:600;color:var(--accent);margin:0 0 16px}
+.ladder-copy p:last-child{max-width:62ch;margin:0}
+
+
+.praise{background:var(--accent);color:var(--bg);padding:80px 20px}
+.q{margin:0}
+.q blockquote{margin:0;font-family:var(--font-heading);font-size:1.5rem;line-height:1.2;letter-spacing:-0.01em}
+.q figcaption{margin-top:12px;font-size:.875rem;font-weight:600;letter-spacing:.12em;text-transform:uppercase}
+.q.lead{max-width:72rem;margin:0 auto 48px}
+.q.lead blockquote{font-size:clamp(2.2rem,7vw,5rem);line-height:1;letter-spacing:-0.03em;max-width:18ch}
+.q.lead blockquote::before{content:"“";display:block;font-size:1.4em;line-height:.6;color:var(--ink)}
+.q-row{display:grid;gap:32px;max-width:72rem;margin:0 auto;padding-top:32px;border-top:2px solid color-mix(in srgb,var(--bg) 45%,var(--accent))}
+
+
+.experience{padding:80px 20px}
+.timeline{list-style:none;margin:0 auto;padding:0 0 0 24px;max-width:72rem;border-left:4px solid var(--surface)}
+.timeline li{position:relative;padding:0 0 40px 8px}
+.timeline li::before{content:"";position:absolute;left:-36px;top:4px;width:20px;height:20px;border-radius:50%;background:var(--bg);border:4px solid var(--accent)}
+.when{font-size:.9375rem;font-weight:600;color:var(--muted);margin:0 0 6px}
+.timeline h3{font-size:1.6rem;margin-bottom:10px}
+.timeline p:last-child{max-width:62ch;margin:0}
+
+
+.more{background:var(--surface);padding:72px 20px;display:grid;gap:40px}
+.more h2{font-size:clamp(1.6rem,3.5vw,2.25rem);margin-bottom:20px}
+.more h3{margin-top:20px}
+.more p{margin:6px 0 0;max-width:60ch}
+.supper{border-top:6px solid var(--accent);padding-top:24px}
+
+
+.foot{background:var(--ink);color:var(--bg);padding:72px 20px 32px}
+.foot-name{font-family:var(--font-heading);font-size:clamp(2.2rem,8vw,5rem);font-weight:700;letter-spacing:-0.035em;line-height:1;margin:0}
+.foot-line{max-width:38rem;margin:16px 0 0;color:color-mix(in srgb,var(--bg) 86%,var(--ink))}
+.foot-rail{margin-top:56px}
+.btn.light{background:var(--bg);color:var(--ink)}
+.btn.light:hover{background:color-mix(in srgb,var(--bg) 85%,var(--accent))}
+.btn.ghost.light{background:transparent;color:var(--bg)}
+
+@media (min-width:760px){
+  .bar{padding:14px 40px}
+  .hero{padding:96px 40px 56px}
+  .hero::after{width:520px;height:520px;right:-140px;top:-160px}
+  .tickets{overflow:visible}
+  .ticket{flex:1 1 0}
+  .about,.results,.ladder,.praise,.experience,.more,.foot{padding-left:40px;padding-right:40px}
+  .about{padding-top:112px;padding-bottom:112px}
+  .board{grid-template-columns:repeat(6,1fr)}
+  .card{grid-column:span 2}
+  .card.big{grid-column:span 3}
+  .ladder{grid-template-columns:minmax(200px,1fr) 2fr;gap:64px}
+  .q-row{grid-template-columns:1fr 1fr}
+  .more{grid-template-columns:1.4fr 1fr;max-width:none}
+}
+
+@media (prefers-reduced-motion: reduce){*,*::before,*::after{animation:none!important;transition-duration:0s!important;scroll-behavior:auto!important}}</style>
 </head>
 <body>
-<div role="note" style="background:#17261D;color:#F7F1E3;font:600 14px/1.4 system-ui,sans-serif;padding:10px 16px;text-align:center">Sample site for a fictional person, built by I Made It in a test build. Dario Fenwick-Osei and every employer, quote and number here are made up.</div>
-<header class="top">
+<p class="sample-note" role="note">Sample site for a fictional person, built by I Made It in a test build. Dario Fenwick-Osei and every employer, quote and number here are made up.</p>
+<header class="bar">
   <p class="brand">Dario Fenwick-Osei</p>
 </header>
+<main id="main">
+<section id="top" class="hero">
+  <div class="hero-in" data-motion="hero">
+    <p class="kicker"><span class="dot" aria-hidden="true"></span>Savannah, Georgia</p>
+    <h1>I build kitchens where cooks grow, not burn out.</h1>
+    <p class="sub">Culinary Director at Saltmarsh Hospitality Group. Kitchen turnover fell from 70% to 38%, and 11 cooks have been promoted from within.</p>
+  </div>
+  <div class="rail" aria-label="At a glance">
+    <svg class="rail-line" data-draw viewBox="0 0 400 12" preserveAspectRatio="none" aria-hidden="true" focusable="false"><path d="M0 6H400" pathLength="1"></path></svg>
+    <ul class="tickets" data-reveal-group>
+      <li class="ticket">Food cost cut from 34% to 28%</li>
+      <li class="ticket">Training ladder that promotes cooks from within</li>
+      <li class="ticket">Waste found in prep, not on plates</li>
+      <li class="ticket">Two openings on time, under budget</li>
+      <li class="ticket">Change chefs choose to adopt</li>
+    </ul>
+  </div>
+</section>
 
-<main id="top">
-  <section class="masthead" aria-labelledby="page-title">
-    <p class="dateline">Dario Fenwick-Osei <span class="sep" aria-hidden="true"></span> Savannah, Georgia</p>
-    <h1 id="page-title">I build kitchens where cooks grow, not burn out.</h1>
-    <p class="deck">Culinary Director at Saltmarsh Hospitality Group. Kitchen turnover fell from 70% to 38%, and 11 cooks have been promoted from within.</p>
-    <div class="glance">
-      <h2 class="label">At a glance</h2>
-      <ul>
-        <li>Food cost cut from 34% to 28%</li>
-        <li>Training ladder that promotes cooks from within</li>
-        <li>Waste found in prep, not on plates</li>
-        <li>Two openings on time, under budget</li>
-        <li>Change chefs choose to adopt</li>
-      </ul>
-    </div>
-  </section>
+<section id="about" class="about">
+  <p class="label">About</p>
+  <p class="about-text" data-reveal>I&#39;m Dario Fenwick-Osei, a chef based in Savannah, Georgia. I started as a line cook in 2007, and since 2020 I&#39;ve been Culinary Director at Saltmarsh Hospitality Group, leading the kitchens for four restaurants and a catering arm. I set the menus and the food-cost targets, and the chefs de cuisine run their own kitchens. What I&#39;m proudest of is a kitchen where people grow instead of burn out. I&#39;m open to new roles as a VP of Culinary or Director of Food and Beverage.</p>
+</section>
 
-  <section class="about" id="about" aria-label="About">
-    <p class="about-text">I&#39;m Dario Fenwick-Osei, a chef based in Savannah, Georgia. I started as a line cook in 2007, and since 2020 I&#39;ve been Culinary Director at Saltmarsh Hospitality Group, leading the kitchens for four restaurants and a catering arm. I set the menus and the food-cost targets, and the chefs de cuisine run their own kitchens. What I&#39;m proudest of is a kitchen where people grow instead of burn out. I&#39;m open to new roles as a VP of Culinary or Director of Food and Beverage.</p>
-  </section>
-
-  <section class="results" id="results" aria-labelledby="results-h">
-    <h2 id="results-h" class="section-title">Results</h2>
+<section id="results" class="results">
+  <div class="head" data-reveal>
+    <h2>Results</h2>
     <p class="intro">What changed in the kitchens I led.</p>
-    <ol class="features">
-      <li>
-        <p class="figure">34% of sales down to 28%, held since</p>
-        <div class="fbody">
-          <h3>Food cost cut across four kitchens</h3>
-          <p>I spent a month weighing every trash can at close in all four kitchens and found the waste was in prep, not on plates. The fix was one shared prep kitchen, whole-animal butchery with every cut used across the four menus, and one weekly cross-kitchen order. I got the chefs de cuisine on board by letting each of them pick one dish that stayed fully theirs.</p>
-        </div>
-      </li>
-      <li>
-        <p class="figure">70% down to 38%</p>
-        <div class="fbody">
-          <h3>Kitchen turnover nearly halved</h3>
-          <p>I built a three-step cook training ladder (line, lead, sous) with written skills checks and a raise at every step. 11 cooks have been promoted from within since 2021.</p>
-        </div>
-      </li>
-      <li>
-        <p class="figure">90 covers up to 260</p>
-        <div class="fbody">
-          <h3>Weekend brunch growth</h3>
-          <p>Weekend brunch at The Copper Kettle Bistro, a 120-seat bistro.</p>
-        </div>
-      </li>
-      <li>
-        <p class="figure">Both earned an A health score on first inspection</p>
-        <div class="fbody">
-          <h3>Two openings, on time and under budget</h3>
-          <p>I opened a 90-seat oyster bar in 2022 and a food-hall counter with a raw bar in 2024. Both opened on time and under the build-out food budget.</p>
-        </div>
-      </li>
-      <li>
-        <p class="figure">Every kitchen, every inspection</p>
-        <div class="fbody">
-          <h3>Five straight years of A scores</h3>
-          <p>Every kitchen I lead as Culinary Director at Saltmarsh Hospitality Group has held an A health inspection score for five straight years.</p>
-        </div>
-      </li>
-    </ol>
-  </section>
+  </div>
+  <ol class="board" data-reveal-group>
+    <li class="card big"><p class="fig">70% down to 38%</p><h3>Kitchen turnover nearly halved</h3><p>I built a three-step cook training ladder (line, lead, sous) with written skills checks and a raise at every step. 11 cooks have been promoted from within since 2021.</p></li>
+    <li class="card big"><p class="fig">34% of sales down to 28%, held since</p><h3>Food cost cut across four kitchens</h3><p>I spent a month weighing every trash can at close in all four kitchens and found the waste was in prep, not on plates. The fix was one shared prep kitchen, whole-animal butchery with every cut used across the four menus, and one weekly cross-kitchen order. I got the chefs de cuisine on board by letting each of them pick one dish that stayed fully theirs.</p></li>
+    <li class="card"><p class="fig">90 covers up to 260</p><h3>Weekend brunch growth</h3><p>Weekend brunch at The Copper Kettle Bistro, a 120-seat bistro.</p></li>
+    <li class="card"><p class="fig small">Both earned an A health score on first inspection</p><h3>Two openings, on time and under budget</h3><p>I opened a 90-seat oyster bar in 2022 and a food-hall counter with a raw bar in 2024. Both opened on time and under the build-out food budget.</p></li>
+    <li class="card"><p class="fig small">Every kitchen, every inspection</p><h3>Five straight years of A scores</h3><p>Every kitchen I lead as Culinary Director at Saltmarsh Hospitality Group has held an A health inspection score for five straight years.</p></li>
+  </ol>
+</section>
 
-  <section class="feature" id="story" aria-labelledby="story-h">
-    <svg class="ladder" viewBox="0 0 60 200" width="60" height="200" aria-hidden="true" focusable="false">
-      <line x1="10" y1="0" x2="10" y2="200" stroke="currentColor" stroke-width="3"></line>
-      <line x1="50" y1="0" x2="50" y2="200" stroke="currentColor" stroke-width="3"></line>
-      <line x1="10" y1="170" x2="50" y2="170" stroke="currentColor" stroke-width="3"></line>
-      <line x1="10" y1="120" x2="50" y2="120" stroke="currentColor" stroke-width="3"></line>
-      <line x1="10" y1="70" x2="50" y2="70" stroke="currentColor" stroke-width="3"></line>
-      <line x1="10" y1="20" x2="50" y2="20" stroke="currentColor" stroke-width="3"></line>
+<section id="ladder" class="ladder">
+  <div class="ladder-art" aria-hidden="true">
+    <svg viewBox="0 0 220 260" focusable="false" data-draw="scroll">
+      <path d="M20 240H80V180H140V120H200V60" pathLength="1"></path>
+      <circle cx="200" cy="40" r="10"></circle>
     </svg>
-    <div class="feature-body">
-      <h2 id="story-h" class="section-title">Growing cooks</h2>
-      <p class="intro">The ladder at work.</p>
-      <article>
-        <h3 class="feature-title">From dishwasher to running a kitchen</h3>
-        <p class="feature-sub">Four years, one step at a time</p>
-        <p class="dropcap">One cook started washing dishes in 2020 and asked to learn the line. He moved to prep after six months, passed the line skills check in 2021, became lead in 2022 and sous in 2023, and has run the kitchen at our newest restaurant since 2024. I didn&#39;t do it alone; the ladder did.</p>
-      </article>
-    </div>
-  </section>
+  </div>
+  <div class="ladder-copy" data-reveal="left">
+    <p class="label">Growing cooks</p>
+    <h2>From dishwasher to running a kitchen</h2>
+    <p class="step">Four years, one step at a time</p>
+    <p>One cook started washing dishes in 2020 and asked to learn the line. He moved to prep after six months, passed the line skills check in 2021, became lead in 2022 and sous in 2023, and has run the kitchen at our newest restaurant since 2024. I didn&#39;t do it alone; the ladder did.</p>
+  </div>
+</section>
 
-  <section class="quotes" id="quotes" aria-labelledby="quotes-h">
-    <h2 id="quotes-h" class="section-title">What others say</h2>
-    <div class="pulls">
-      <figure>
-        <blockquote><p>He makes every cook around him better, and he never raises his voice.</p></blockquote>
-        <figcaption>Operating Partner</figcaption>
-      </figure>
-      <figure>
-        <blockquote><p>He&#39;s the reason I&#39;m still in this industry.</p></blockquote>
-        <figcaption>Chef de Cuisine</figcaption>
-      </figure>
-      <figure>
-        <blockquote><p>Best allergen program I&#39;ve inspected in this county.</p></blockquote>
-        <figcaption>Health Inspector</figcaption>
-      </figure>
-    </div>
-  </section>
+<section id="praise" class="praise">
+  <h2 class="sr">What others say</h2>
+  <figure class="q lead" data-reveal="scale"><blockquote>He&#39;s the reason I&#39;m still in this industry.</blockquote><figcaption>Chef de Cuisine</figcaption></figure>
+  <div class="q-row" data-reveal-group>
+    <figure class="q"><blockquote>He makes every cook around him better, and he never raises his voice.</blockquote><figcaption>Operating Partner</figcaption></figure>
+    <figure class="q"><blockquote>Best allergen program I&#39;ve inspected in this county.</blockquote><figcaption>Health Inspector</figcaption></figure>
+  </div>
+</section>
 
-  <section class="experience" id="experience" aria-labelledby="exp-h">
-    <h2 id="exp-h" class="section-title">Experience</h2>
+<section id="experience" class="experience">
+  <div class="head" data-reveal>
+    <h2>Experience</h2>
     <p class="intro">Seventeen years in kitchens, from the line to leading four restaurants.</p>
-    <div class="roles">
-      <article>
-        <p class="when">Saltmarsh Hospitality Group, 2020 to present</p>
-        <div>
-          <h3>Culinary Director</h3>
-          <p>I lead the kitchens for four restaurants and a catering arm, serving more than 300,000 covers a year. I set the menu across all four restaurants and the food-cost targets, and I sign off on every new dish. The chefs de cuisine run their own kitchens.</p>
-        </div>
-      </article>
-      <article>
-        <p class="when">The Copper Kettle Bistro, 2014 to 2020</p>
-        <div>
-          <h3>Executive Chef</h3>
-          <p>I ran the kitchen of a 120-seat bistro with a menu that changed with the seasons, built on 14 local farms and boats. I also wrote the allergen system there. Saltmarsh Hospitality Group bought the bistro in 2019 and adopted the system across its kitchens.</p>
-        </div>
-      </article>
-      <article>
-        <p class="when">Restaurants in Savannah, 2007 to 2014</p>
-        <div>
-          <h3>Line Cook to Sous Chef</h3>
-          <p>I worked my way up from line cook to sous chef in Savannah restaurants.</p>
-        </div>
-      </article>
-    </div>
-  </section>
+  </div>
+  <ol class="timeline" data-reveal-group>
+    <li><p class="when">Saltmarsh Hospitality Group, 2020 to present</p><h3>Culinary Director</h3><p>I lead the kitchens for four restaurants and a catering arm, serving more than 300,000 covers a year. I set the menu across all four restaurants and the food-cost targets, and I sign off on every new dish. The chefs de cuisine run their own kitchens.</p></li>
+    <li><p class="when">The Copper Kettle Bistro, 2014 to 2020</p><h3>Executive Chef</h3><p>I ran the kitchen of a 120-seat bistro with a menu that changed with the seasons, built on 14 local farms and boats. I also wrote the allergen system there. Saltmarsh Hospitality Group bought the bistro in 2019 and adopted the system across its kitchens.</p></li>
+    <li><p class="when">Restaurants in Savannah, 2007 to 2014</p><h3>Line Cook to Sous Chef</h3><p>I worked my way up from line cook to sous chef in Savannah restaurants.</p></li>
+  </ol>
+</section>
 
-  <section class="creds" id="credentials" aria-labelledby="cred-h">
-    <h2 id="cred-h" class="section-title">Education and certifications</h2>
-    <div class="cred-list">
-      <div>
-        <h3>A.A.S. Culinary Arts</h3>
-        <p class="meta">Lowcountry Culinary Institute, 2007</p>
-        <p>Culinary arts degree from Lowcountry Culinary Institute.</p>
-      </div>
-      <div>
-        <h3>Certifications</h3>
-        <p class="meta">Food safety and culinary</p>
-        <p>ServSafe Manager, Certified Executive Chef (ACF), and allergen awareness trainer.</p>
-      </div>
-    </div>
-  </section>
-
+<section id="more" class="more">
+  <div class="col" data-reveal>
+    <h2>Education and certifications</h2>
+    <h3>A.A.S. Culinary Arts</h3><p class="when">Lowcountry Culinary Institute, 2007</p><p>Culinary arts degree from Lowcountry Culinary Institute.</p>
+    <h3>Certifications</h3><p class="when">Food safety and culinary</p><p>ServSafe Manager, Certified Executive Chef (ACF), and allergen awareness trainer.</p>
+  </div>
+  <div class="col supper" data-reveal="right">
+    <h2>Community</h2>
+    <h3>Volunteer work</h3>
+    <p>Once a month for five years, I&#39;ve cooked Sunday supper at a neighborhood shelter in Savannah.</p>
+  </div>
+</section>
 </main>
 
-<footer id="contact">
+<footer id="contact" class="foot">
   <p class="foot-name">Dario Fenwick-Osei</p>
-  <p class="foot-loc">Savannah, Georgia</p>
+  <p class="foot-line">I build kitchens where cooks grow instead of burning out.</p>
+  <svg class="rail-line foot-rail" data-draw="scroll" viewBox="0 0 400 12" preserveAspectRatio="none" aria-hidden="true" focusable="false"><path d="M0 6H400" pathLength="1"></path></svg>
 </footer>
 
 </body>
