@@ -156,6 +156,12 @@ h2{font-size:clamp(32px,4vw,48px);line-height:1.04;font-weight:800;letter-spacin
 .close .slot{display:flex;flex-direction:column;align-items:center}
 .close .fine{margin-top:14px}
 
+.sample-link{display:inline-flex;align-items:center;min-height:44px;font-weight:700;color:var(--ink);text-underline-offset:4px}
+.sample-link:hover{color:var(--ember)}
+.hero .sample{margin-top:40px;font-size:15px;color:var(--muted)}
+.see{margin-top:28px;display:flex;flex-wrap:wrap;align-items:center;gap:4px 24px}
+.see p{flex-basis:100%;font-size:15px;color:var(--muted)}
+
 footer .w{display:flex;justify-content:space-between;gap:12px;flex-wrap:wrap;font-size:14px;color:var(--muted);padding-top:28px;padding-bottom:28px;border-top:1px solid var(--rule)}
 
 @media (max-width:900px){
@@ -227,6 +233,7 @@ footer .w{display:flex;justify-content:space-between;gap:12px;flex-wrap:wrap;fon
 <span class="cap l">Your résumé, as it is today</span>
 <span class="cap r">Your site, live on your phone</span>
 </div>
+<p class="sample"><a class="sample-link" href="samples/dario/" target="_blank" rel="noopener">See a full sample site</a><br>Made in a test build for Dario, a fictional chef. Every detail on it is made up.</p>
 </div>
 </section>
 
@@ -273,6 +280,11 @@ footer .w{display:flex;justify-content:space-between;gap:12px;flex-wrap:wrap;fon
 <div><h3>A matching résumé page</h3><p>Built from the same facts. Open it and save it as a PDF.</p></div>
 <div><h3>Free hosting</h3><p>No monthly bill. You download the files, and they're yours to keep.</p></div>
 <div><h3>Help with your own domain</h3><p>A walkthrough for buying and connecting a name like yourname.com.</p></div>
+</div>
+<div class="see">
+<a class="sample-link" href="samples/dario/" target="_blank" rel="noopener">See a sample site</a>
+<a class="sample-link" href="samples/dario/resume.html" target="_blank" rel="noopener">See its résumé page</a>
+<p>Both were made in a test build for a fictional chef. Every detail on them is made up.</p>
 </div>
 </div>
 </section>
