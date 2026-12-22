@@ -2,4 +2,4 @@ User-agent: *
 Allow: /
 Disallow: /foundations/
 
-Sitemap: https://streakbizsolutions.com/sitemap.xml
+Sitemap: https://opstowerai.com/sitemap.xml

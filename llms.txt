@@ -1,19 +1,21 @@
-# Mindhelm AI
+# OpsTower
 
-> Mindhelm AI (Streak Business Solutions) sets up websites, AI chatbots, automated follow-ups and Google Business Profile care for small businesses in Tampa Bay, Florida. Month-to-month plans, no contract. Phone (813) 586-3236, email hello@streakbizsolutions.com.
+> OpsTower is the operations command center for small businesses in Tampa Bay, Florida. We do it so you don't have to: websites, AI chatbots, missed-call text-back, follow-ups, review requests and Google Business Profile care, set up and run for you. You approve every message before it goes live. Month-to-month plans, no contract. Formerly Mindhelm AI / Streak Business Solutions. Phone (813) 586-3236, email hello@opstowerai.com.
 
-## Monthly plans
-- AI Website: $500 setup + $99/month. Up to 5 pages, built for phones, hosting, Google-ready, contact form, small changes, monthly report. Live in about two weeks.
-- AI Website + Chat: $700 setup + $149/month. Adds a chatbot trained on the business.
-- Growth bundle: $850 setup + $199/month. Website, chat and one automation.
-- AI Follow-up: $300 setup + $79/month. One automation: missed-call text-back, quote follow-up or review requests.
+## The four towers (each includes everything in the one before it)
+- Watch: AI Website $500 setup + $99/month (up to 5 pages, built for phones, hosting, Google-ready, contact form, small changes, monthly report; live in about two weeks). AI Website + Chat $700 + $149/month. Growth bundle (website, chat, one automation) $850 + $199/month.
+- Control: $1,000 setup + $297/month. Growth bundle plus missed-call text-back, past-customer reactivation and review requests.
+- Command: $1,250 setup + $449/month. Control plus no-show reminders, follow-up on Facebook and Instagram ad leads, and review requests sent when an invoice is paid.
+- OpsTower: $2,000 setup + $797/month. Everything: Command plus emergency calls sent straight to the owner's phone, a referral loop, a custom pipeline and priority support (reply within 4 business hours).
+- Add-on: one automation for $300 setup + $79/month, on top of a Watch plan.
 - Own a website outright: $1,500, optional care $49/month.
+- Moving up a tower costs only the difference in setup.
 
 ## Pages
-- [Home: services, plans, FAQ](https://streakbizsolutions.com/)
-- [Start a project](https://streakbizsolutions.com/start.html)
-- [Google Business Profile management](https://streakbizsolutions.com/google-profile/)
-- [AI video ads](https://streakbizsolutions.com/ai-ads.html)
-- [Marketing photos](https://streakbizsolutions.com/photos.html)
-- [RevOps tools](https://streakbizsolutions.com/revops.html)
-- [I Made It: personal websites from a résumé](https://streakbizsolutions.com/imadeit/)
+- [Home: towers, services, FAQ](https://opstowerai.com/)
+- [Start a project](https://opstowerai.com/start.html)
+- [Google Business Profile management](https://opstowerai.com/google-profile/)
+- [AI video ads](https://opstowerai.com/ai-ads.html)
+- [Marketing photos](https://opstowerai.com/photos.html)
+- [RevOps tools](https://opstowerai.com/revops.html)
+- [I Made It: personal websites from a résumé](https://opstowerai.com/imadeit/)
