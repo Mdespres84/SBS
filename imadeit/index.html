@@ -11,40 +11,21 @@
 <meta property="og:title" content="I Made It by OpsTower">
 <meta property="og:description" content="Paste your résumé. Leave with a website. Join the waitlist.">
 <meta property="og:url" content="https://opstower.ai/imadeit/">
-<meta name="theme-color" content="#eef1f6">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Chakra+Petch:wght@500;600;700&family=IBM+Plex+Sans:wght@400;500;600&family=IBM+Plex+Mono:wght@500;600&display=swap" rel="stylesheet">
 <style>
-:root{
-  --paper:#eef1f6; --white:#fff; --ink:#0b0e15; --body:#3b4252; --muted:#5e6878; --rule:#d9dee8;
-  --night:#0b0e15; --panel:#10141e; --raised:#161b28; --line:#1e2436; --line-hi:#2a3249;
-  --on-night:#f1f5f9; --night-muted:#94a3b8; --night-faint:#64748b;
-  --ember:#f97316; --ember-hi:#fb923c; --ember-soft:rgba(249,115,22,.14);
-  --signal:#60a5fa; --signal-soft:rgba(59,130,246,.12);
-}
+:root{--paper:#080B1F;--white:#121845;--ink:#F2F3FA;--body:#D6D9F0;--muted:#B4B8D6;--rule:#2B3270;--night:#0B1030;--panel:#0E1336;--raised:#161D52;--line:#2B3270;--line-hi:#3A43A0;--on-night:#F2F3FA;--night-muted:#B4B8D6;--night-faint:#8A90B8;--ember:#FF5A36;--ember-hi:#FF8E6E;--ember-soft:rgba(255,90,54,.16);--signal:#9D8CFF;--signal-soft:rgba(157,140,255,.12)}
 *{box-sizing:border-box}
-html{scroll-behavior:smooth;-webkit-text-size-adjust:100%}
-body{margin:0;background:var(--paper);color:var(--body);font:17px/1.6 Inter,system-ui,sans-serif;-webkit-font-smoothing:antialiased}
 h1,h2,h3,p{margin:0}
-h1,h2,h3{color:var(--ink);letter-spacing:-.03em}
+h1,h2,h3{color:var(--ink);}
 a{color:inherit}
 .w{max-width:1160px;margin:0 auto;padding:0 max(16px,4vw)}
 .sr{position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0);white-space:nowrap}
 :focus-visible{outline:3px solid var(--ember);outline-offset:3px;border-radius:6px}
-
-/* header */
-.top{display:flex;justify-content:space-between;align-items:center;gap:16px;padding-top:20px;padding-bottom:20px}
-.brand{font-weight:800;font-size:20px;letter-spacing:-.03em;color:var(--ink);text-decoration:none}
-.brand i{font-style:normal;color:var(--ember)}
-.brand small{font-weight:500;font-size:13px;letter-spacing:0;color:var(--muted);margin-left:6px}
-.nav-cta{display:inline-flex;align-items:center;min-height:42px;padding:0 18px;border-radius:10px;background:var(--ink);color:#fff;font-weight:600;font-size:15px;text-decoration:none}
-.nav-cta:hover{background:#1e2436}
-
-/* forms */
 .frm{display:flex;gap:10px;flex-wrap:wrap;width:100%;max-width:520px}
 .frm input{flex:1 1 220px;min-height:54px;border-radius:12px;border:1.5px solid #c5ccd8;background:#fff;padding:0 16px;font:inherit;font-size:16px;color:var(--ink)}
-.frm input:focus{border-color:var(--ink);outline:none;box-shadow:0 0 0 4px rgba(11,14,21,.08)}
+.frm input:focus{border-color:var(--ink);outline:none;box-shadow:0 0 0 4px rgba(8,11,31,.08)}
 .frm button{min-height:54px;padding:0 24px;border:0;border-radius:12px;background:var(--ember);color:var(--ink);font:inherit;font-size:16px;font-weight:700;cursor:pointer}
 .frm button:hover{background:var(--ember-hi)}
 .frm button[disabled]{opacity:.6;cursor:wait}
@@ -52,18 +33,14 @@ a{color:inherit}
 .done{max-width:520px;background:var(--ink);color:#fff;border-radius:12px;padding:16px 20px;font-weight:600}
 .err{color:#b42318;font-size:15px;font-weight:600;margin-top:8px}
 .fine{font-size:14px;color:var(--muted)}
-
-/* hero */
 .hero{text-align:center;padding:40px 0 72px;overflow:hidden}
-.hero h1{font-size:clamp(44px,7vw,84px);line-height:.98;letter-spacing:-.05em;font-weight:800;max-width:16ch;margin:0 auto 20px}
+.hero h1{font-size:clamp(44px,7vw,84px);line-height:.98;font-weight:700;max-width:16ch;margin:0 auto 20px}
 .hero .lede{font-size:clamp(17px,1.6vw,20px);max-width:34em;margin:0 auto 28px;color:var(--body)}
 .hero .slot{display:flex;flex-direction:column;align-items:center}
 .hero .fine{margin-top:12px}
-
-/* the transformation */
 .stage{position:relative;max-width:900px;height:500px;margin:56px auto 0}
 .doc{position:absolute;left:4%;top:56px;width:min(330px,42%);height:400px;background:#fff;border-radius:6px;box-shadow:0 24px 60px rgba(15,23,42,.14);padding:30px 26px;text-align:left;transform:rotate(-4deg)}
-.doc .n{font-weight:700;font-size:17px;color:var(--ink);letter-spacing:-.01em}
+.doc .n{font-weight:700;font-size:17px;color:var(--ink);}
 .doc .h{font-size:11px;font-weight:700;color:#7a8597;margin:18px 0 4px;letter-spacing:.04em}
 .doc .l{height:8px;border-radius:4px;background:#e3e8ef;margin:9px 0}
 .doc .hl{background:var(--ember-soft);height:10px}
@@ -72,39 +49,33 @@ a{color:inherit}
 .phone{position:absolute;right:6%;top:0;width:250px;height:480px;border-radius:38px;background:var(--night);padding:11px;box-shadow:0 34px 80px rgba(15,23,42,.28)}
 .scr{height:100%;border-radius:28px;background:var(--panel);overflow:hidden;color:var(--on-night);text-align:left;padding:26px 18px}
 .scr .av{width:56px;height:56px;border-radius:50%;background:linear-gradient(135deg,#334155,#64748b);margin-bottom:16px}
-.scr h4{margin:0;font-size:21px;line-height:1.12;letter-spacing:-.03em;font-weight:750}
+.scr h4{margin:0;font-size:21px;line-height:1.12;font-weight:700}
 .scr p{font-size:11.5px;color:var(--night-muted);line-height:1.5;margin:10px 0 14px}
 .scr .b{display:inline-block;background:var(--ember);color:var(--ink);font-weight:700;font-size:11px;padding:7px 12px;border-radius:7px}
 .scr .k{margin-top:18px;border-top:1px solid var(--line);padding-top:12px;font-size:11px;color:#cbd5e1}
-.scr .k b{display:block;font-size:22px;color:var(--ember-hi);letter-spacing:-.02em}
+.scr .k b{display:block;font-size:22px;color:var(--ember-hi);}
 .cap{position:absolute;font-size:14px;font-weight:600;color:var(--muted)}
-.cap.l{left:6%;bottom:0}.cap.r{right:6%;bottom:0;width:250px;text-align:center}
+.cap.l{left:6%;bottom:0}
+.cap.r{right:6%;bottom:0;width:250px;text-align:center}
 .example{position:absolute;right:calc(6% + 14px);top:-12px;background:#fff;color:var(--muted);font-size:12px;font-weight:600;padding:4px 10px;border-radius:999px;box-shadow:0 4px 12px rgba(15,23,42,.08);z-index:2}
-
 @media (prefers-reduced-motion:no-preference){
-  .doc .hl{animation:mark 1s .5s both ease-out}
-  .phone{animation:rise .8s 1.2s both cubic-bezier(.2,.7,.2,1)}
-  @keyframes mark{from{background:#e3e8ef}to{background:var(--ember-soft)}}
-  @keyframes rise{from{opacity:0;transform:translateY(18px)}to{opacity:1;transform:none}}
+.doc .hl{animation:mark 1s .5s both ease-out}
+.phone{animation:rise .8s 1.2s both cubic-bezier(.2,.7,.2,1)}
+@keyframes mark{from{background:#DCDEE8}to{background:var(--ember-soft)}}
+@keyframes rise{from{opacity:0;transform:translateY(18px)}to{opacity:1;transform:none}}
 }
-
-/* sections */
 section.band{padding:104px 0}
 .white{background:#fff}
-h2{font-size:clamp(32px,4vw,48px);line-height:1.04;font-weight:800;letter-spacing:-.04em;max-width:18ch}
+h2{font-size:clamp(32px,4vw,48px);line-height:1.04;font-weight:700;max-width:18ch}
 .intro{display:flex;flex-direction:column;gap:14px;margin-bottom:48px}
 .intro p{max-width:38em;font-size:18px}
-
-/* how it works */
 .how{display:grid;grid-template-columns:minmax(0,5fr) minmax(0,7fr);gap:56px;align-items:center}
 .steps{list-style:none;margin:0;padding:0;display:flex;flex-direction:column;gap:28px}
 .steps li{display:grid;grid-template-columns:36px 1fr;gap:16px}
 .steps .n{width:36px;height:36px;border-radius:50%;background:var(--ink);color:#fff;font-weight:700;font-size:15px;display:flex;align-items:center;justify-content:center}
 .steps h3{font-size:20px;margin-bottom:4px}
 .steps p{font-size:16px}
-
-/* the app window */
-.win{background:var(--panel);border:1px solid var(--line-hi);border-radius:14px;box-shadow:0 36px 80px rgba(11,14,21,.25);overflow:hidden;color:var(--on-night)}
+.win{background:var(--panel);border:1px solid var(--line-hi);border-radius:14px;box-shadow:0 36px 80px rgba(8,11,31,.25);overflow:hidden;color:var(--on-night)}
 .bar{height:36px;display:flex;align-items:center;gap:7px;padding:0 14px;border-bottom:1px solid var(--line);background:#0e121b}
 .bar span{width:10px;height:10px;border-radius:50%;background:var(--line-hi)}
 .bar em{margin-left:12px;font-style:normal;font-size:12px;color:var(--night-faint);background:var(--raised);padding:3px 12px;border-radius:6px}
@@ -112,12 +83,14 @@ h2{font-size:clamp(32px,4vw,48px);line-height:1.04;font-weight:800;letter-spacin
 .rail{border-right:1px solid var(--line);padding:20px 14px;font-size:12.5px;color:var(--night-muted)}
 .rail div{display:flex;gap:9px;align-items:center;padding:5px 0}
 .rail b{width:14px;height:14px;border-radius:50%;border:2px solid var(--line-hi);flex:none}
-.rail .d{color:var(--on-night)}.rail .d b{background:var(--ember);border-color:var(--ember)}
-.rail .c{color:var(--on-night);font-weight:650}.rail .c b{border-color:var(--ember);box-shadow:0 0 0 4px var(--ember-soft)}
+.rail .d{color:var(--on-night)}
+.rail .d b{background:var(--ember);border-color:var(--ember)}
+.rail .c{color:var(--on-night);font-weight:650}
+.rail .c b{border-color:var(--ember);box-shadow:0 0 0 4px var(--ember-soft)}
 .pane{padding:24px 24px 22px}
 .pane h3{color:var(--on-night);font-size:19px;margin-bottom:4px}
 .pane>p{color:var(--night-muted);font-size:13.5px}
-.reason{margin:14px 0;padding:11px 13px;border-radius:10px;background:var(--signal-soft);border:1px solid rgba(96,165,250,.22);font-size:13px;color:#cbd5e1;line-height:1.45}
+.reason{margin:14px 0;padding:11px 13px;border-radius:10px;background:var(--signal-soft);border:1px solid rgba(157,140,255,.22);font-size:13px;color:#cbd5e1;line-height:1.45}
 .reason strong{color:var(--signal)}
 .opts{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:10px}
 .o{background:var(--raised);border:1px solid var(--line-hi);border-radius:11px;padding:13px;font-size:12px;color:var(--night-muted);line-height:1.45}
@@ -128,73 +101,99 @@ h2{font-size:clamp(32px,4vw,48px);line-height:1.04;font-weight:800;letter-spacin
 .acts span{font-size:12.5px;font-weight:600;padding:8px 13px;border-radius:8px;border:1px solid var(--line-hi)}
 .acts span:first-child{background:var(--ember);border-color:var(--ember);color:var(--ink)}
 .note{margin-top:12px;font-size:11.5px;color:var(--night-faint)}
-
-/* what you get */
 .get{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:0 56px;border-top:1px solid var(--rule)}
 .get div{padding:24px 0;border-bottom:1px solid var(--rule)}
 .get h3{font-size:19px;margin-bottom:4px}
 .get p{font-size:16px}
-
-/* promise */
 .night{background:var(--night);color:var(--night-muted)}
 .night h2{color:#fff}
 .promise{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:40px;margin-top:48px}
 .promise h3{color:#fff;font-size:19px;margin-bottom:6px}
-
-/* pricing */
 .prices{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:20px}
 .price{background:#fff;border:1px solid var(--rule);border-radius:18px;padding:32px;display:flex;flex-direction:column;gap:10px}
 .price.main{border:2px solid var(--ink)}
 .price .what{font-weight:700;color:var(--ink)}
-.amt{font-weight:800;font-size:52px;letter-spacing:-.04em;color:var(--ink);line-height:1}
+.amt{font-weight:700;font-size:52px;color:var(--ink);line-height:1}
 .amt small{font-weight:500;font-size:17px;letter-spacing:0;color:var(--muted)}
 .founding{font-weight:700;color:var(--ink);background:var(--ember-soft);border-radius:8px;padding:8px 12px;align-self:flex-start}
-
-/* closing */
 .close{text-align:center}
 .close h2{margin:0 auto 14px}
 .close .lede{max-width:32em;margin:0 auto 28px;font-size:18px}
 .close .slot{display:flex;flex-direction:column;align-items:center}
 .close .fine{margin-top:14px}
-
 .sample-link{display:inline-flex;align-items:center;min-height:44px;font-weight:700;color:var(--ink);text-underline-offset:4px}
 .sample-link:hover{color:var(--ember)}
 .hero .sample{margin-top:40px;font-size:15px;color:var(--muted)}
 .see{margin-top:28px;display:flex;flex-wrap:wrap;align-items:center;gap:4px 24px}
 .see p{flex-basis:100%;font-size:15px;color:var(--muted)}
-
-footer .w{display:flex;justify-content:space-between;gap:12px;flex-wrap:wrap;font-size:14px;color:var(--muted);padding-top:28px;padding-bottom:28px;border-top:1px solid var(--rule)}
-
 @media (max-width:900px){
-  .how{grid-template-columns:minmax(0,1fr)}
-  .promise,.prices,.get{grid-template-columns:minmax(0,1fr)}
-  .get{gap:0}
-  section.band{padding:72px 0}
+.how{grid-template-columns:minmax(0,1fr)}
+.promise,.prices,.get{grid-template-columns:minmax(0,1fr)}
+.get{gap:0}
+section.band{padding:72px 0}
 }
 @media (max-width:720px){
-  .stage{height:auto;display:flex;flex-direction:column;align-items:center;gap:20px;margin-top:44px}
-  .doc,.phone,.flow,.cap,.example{position:relative;left:auto;right:auto;top:auto;bottom:auto;transform:none}
-  .doc{width:100%;max-width:300px;height:auto;padding-bottom:36px;transform:rotate(-2deg)}
-  .doc{order:1}.cap.l{order:2}.flow{order:3}.example{order:4}.phone{order:5}.cap.r{order:6}
-  .flow{gap:8px}
-  .flow svg{display:none}
-  .flow::before{content:'';width:4px;height:40px;border-radius:2px;background:var(--ember)}
-  .example{align-self:center;margin-bottom:-28px}
-  .cap.r{width:auto}
-  .app{grid-template-columns:minmax(0,1fr)}
-  .rail{display:none}
-  .opts{grid-template-columns:minmax(0,1fr)}
+.stage{height:auto;display:flex;flex-direction:column;align-items:center;gap:20px;margin-top:44px}
+.doc,.phone,.flow,.cap,.example{position:relative;left:auto;right:auto;top:auto;bottom:auto;transform:none}
+.doc{width:100%;max-width:300px;height:auto;padding-bottom:36px;transform:rotate(-2deg)}
+.doc{order:1}
+.cap.l{order:2}
+.flow{order:3}
+.example{order:4}
+.phone{order:5}
+.cap.r{order:6}
+.flow{gap:8px}
+.flow svg{display:none}
+.flow::before{content:'';width:4px;height:40px;border-radius:2px;background:var(--ember)}
+.example{align-self:center;margin-bottom:-28px}
+.cap.r{width:auto}
+.app{grid-template-columns:minmax(0,1fr)}
+.rail{display:none}
+.opts{grid-template-columns:minmax(0,1fr)}
 }
-</style>
-</head>
-<body>
+.frm input{background:var(--field);border-color:var(--line)}
+.frm input:focus{border-color:var(--v);box-shadow:0 0 0 4px var(--vG)}
+.frm button,.scr .b,.acts span:first-child{color:#160600}
+.frm button{box-shadow:0 0 28px -4px var(--oG);font-family:var(--b)}
+.done{background:var(--field);border:1px solid var(--v)}
+.err{color:#ff8a80}
+.doc{background:#F7F7FB;color:#12141F}.doc .n{color:#12141F}.doc .l{background:#DCDEE8}
+.white{background:#0E133699;border-block:1px solid var(--line)}
+.steps .n{background:#9D8CFF1f;border:1.5px solid var(--v);color:var(--ink);font-family:var(--m)}
+.price,.get div{background:var(--glass)}
+.price{border-color:var(--line);border-radius:16px}
+.price.main{border:1px solid var(--o);box-shadow:0 0 0 1px var(--o),0 0 60px -10px var(--oG)}
+.get{border-top:0;gap:18px}
+.get div{border:1px solid var(--line);border-radius:16px;padding:22px}
+.night{border-block:1px solid var(--line)}
+.example{background:var(--field);border:1px solid var(--line)}
+.flow svg path{stroke:var(--o)}
 
-<header>
-<div class="w top">
-<a class="brand" href="#top" aria-label="I Made It by OpsTower, home">I Made It<i>.</i><small>by OpsTower</small></a>
-<a class="nav-cta" href="#join">Join the waitlist</a>
-</div>
-</header>
+</style>
+<meta name="color-scheme" content="dark">
+<meta name="theme-color" content="#080B1F">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='14' fill='%230B0D17'/%3E%3Cg fill='none' stroke='%23FF5A36' stroke-width='2.4' stroke-linecap='round'%3E%3Cpath d='M25.5 7.5Q22.5 12 25.5 16.5M38.5 7.5Q41.5 12 38.5 16.5'/%3E%3C/g%3E%3Ccircle cx='32' cy='12' r='4' fill='%23FF5A36'/%3E%3Cpath d='M18 21h28l-4 10H22z' fill='%23EEF0F7'/%3E%3Cpath d='M22.5 24h19l-1.1 3.3H23.6z' fill='%230B0D17'/%3E%3Cpath d='M27 31h10l2 23H25z' fill='%23EEF0F7'/%3E%3Crect x='17' y='54' width='30' height='4' rx='1' fill='%23EEF0F7'/%3E%3C/svg%3E">
+<link rel="stylesheet" href="../assets/theme.css">
+<meta property="og:image" content="https://opstower.ai/assets/og.png">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="OpsTower: You're on the job. We've got the phones.">
+<meta name="twitter:card" content="summary_large_image">
+</head>
+<body class="im">
+<svg width="0" height="0" style="position:absolute" aria-hidden="true">
+ <symbol id="mA" viewBox="0 0 64 64">
+  <g fill="none" stroke="var(--o)" stroke-width="2.4" stroke-linecap="round"><path d="M25.5 3.5Q22.5 8 25.5 12.5M38.5 3.5Q41.5 8 38.5 12.5"/><path d="M20.5 1Q15.5 8 20.5 15M43.5 1Q48.5 8 43.5 15" opacity=".55"/></g>
+  <circle cx="32" cy="8" r="4" fill="var(--o)"/>
+  <path d="M18 18h28l-4 11H22z" fill="currentColor"/><path d="M22.5 21h19l-1.2 3.6H23.7z" fill="var(--cut)"/>
+  <path d="M27 29h10l2.2 27H24.8z" fill="currentColor"/><rect x="16" y="57" width="32" height="4" rx="1" fill="currentColor"/>
+ </symbol>
+</svg>
+
+<header class="top product-bar"><div class="in">
+ <a class="product" href="#top" aria-label="I Made It by OpsTower, home"><b>I Made It</b><small>by <svg width="14" height="14" aria-hidden="true"><use href="#mA"/></svg> Ops<strong>Tower</strong></small></a>
+ <a class="btn go" href="#join">Join the waitlist</a>
+</div></header>
 
 <main id="top">
 <section class="hero">
@@ -220,7 +219,7 @@ footer .w{display:flex;justify-content:space-between;gap:12px;flex-wrap:wrap;fon
 <div class="h">SKILLS</div><div class="l" style="width:80%"></div><div class="l" style="width:64%"></div>
 </div>
 <div class="flow">
-<svg width="120" height="20" viewBox="0 0 120 20"><path d="M2 10h104" stroke="#f97316" stroke-width="4" stroke-linecap="round"/><path d="M100 2l14 8-14 8z" fill="#f97316"/></svg>
+<svg width="120" height="20" viewBox="0 0 120 20"><path d="M2 10h104" stroke="#FF5A36" stroke-width="4" stroke-linecap="round"/><path d="M100 2l14 8-14 8z" fill="#FF5A36"/></svg>
 <span>11 guided steps</span>
 </div>
 <span class="example">Example site</span>
@@ -329,13 +328,14 @@ footer .w{display:flex;justify-content:space-between;gap:12px;flex-wrap:wrap;fon
 </section>
 </main>
 
-<footer>
-<div class="w">
-<span>I Made It by OpsTower</span>
-<span>We only use your email for I Made It updates. Never sold.</span>
-<span><a href="terms.html">Terms</a> · <a href="privacy.html">Privacy</a></span>
-</div>
-</footer>
+<footer class="site"><div class="in">
+ <div class="meta">
+  <a class="logo" href="../index.html" aria-label="OpsTower home"><svg width="1.15em" height="1.15em" aria-hidden="true"><use href="#mA"/></svg><span>Ops<b>Tower</b></span></a>
+  <span>We do it so you don't have to. · Tampa Bay, FL · <a href="tel:+18135863236">(813) 586-3236</a></span>
+  <p>We only use your email for I Made It updates. Never sold.</p>
+ </div>
+ <nav class="fnav" aria-label="More from OpsTower"><a href="../start.html">Start a project</a><a href="../google-profile/">Google Profile care</a><a href="../ai-ads.html">AI video ads</a><a href="../photos.html">Marketing photos</a><a href="../revops.html">RevOps consulting</a><a href="../foundations/">The book</a><a href="terms.html">Terms</a><a href="privacy.html">Privacy</a></nav>
+</div></footer>
 
 <script>
 /* ===== Settings ===== */

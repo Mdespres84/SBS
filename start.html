@@ -10,88 +10,26 @@
 <meta property="og:description" content="Tell us what you need: AI video ads, marketing photos, a website, RevOps help or Google profile care." />
 <meta property="og:url" content="https://opstower.ai/start.html" />
 <meta property="og:type" content="website" />
-<meta name="color-scheme" content="light dark" />
-<meta name="theme-color" content="#eef1f6" media="(prefers-color-scheme: light)" />
-<meta name="theme-color" content="#0b0e15" media="(prefers-color-scheme: dark)" />
-<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='14' fill='%230B0D17'/%3E%3Cg fill='none' stroke='%23FF5A36' stroke-width='2.4' stroke-linecap='round'%3E%3Cpath d='M25.5 7.5Q22.5 12 25.5 16.5M38.5 7.5Q41.5 12 38.5 16.5'/%3E%3C/g%3E%3Ccircle cx='32' cy='12' r='4' fill='%23FF5A36'/%3E%3Cpath d='M18 21h28l-4 10H22z' fill='%23EEF0F7'/%3E%3Cpath d='M22.5 24h19l-1.1 3.3H23.6z' fill='%230B0D17'/%3E%3Cpath d='M27 31h10l2 23H25z' fill='%23EEF0F7'/%3E%3Crect x='17' y='54' width='30' height='4' rx='1' fill='%23EEF0F7'/%3E%3C/svg%3E" />
 <link rel="preconnect" href="https://fonts.googleapis.com" />
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
-<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800;900&family=IBM+Plex+Mono:wght@500&display=swap" rel="stylesheet" />
+<link href="https://fonts.googleapis.com/css2?family=Chakra+Petch:wght@500;600;700&family=IBM+Plex+Sans:wght@400;500;600&family=IBM+Plex+Mono:wght@500;600&display=swap" rel="stylesheet" />
 <style>
-:root{color-scheme:light dark;
-  --paper:light-dark(#eef1f6,#0b0e15);
-  --water:light-dark(#e3eaf4,#10141e);
-  --water2:light-dark(#cbd8ea,#161b28);
-  --land:light-dark(#f5e6cf,#1a1712);
-  --ink:light-dark(#0b0e15,#f1f5f9);
-  --ink2:light-dark(#3b4252,#94a3b8);
-  --rule:light-dark(#d9dee8,#1e2436);
-  --mag:#f97316;
-  --mag-text:light-dark(#c2410c,#fb923c);
-  --mag-ink:#0b0e15;
-  --tile:light-dark(#0b0e15,#f1f5f9);
-  --tile-ink:light-dark(#ffffff,#0b0e15);
-  --night:light-dark(#0b0e15,#10141e);--night-ink:#f1f5f9;--night-2:#94a3b8;--night-mag:#f97316;
-  --display:'Inter',system-ui,-apple-system,'Segoe UI',sans-serif;
-  --text:'Inter',system-ui,-apple-system,'Segoe UI',sans-serif;
-  --mono:'IBM Plex Mono',ui-monospace,Menlo,monospace;
-  --nav:68px}
-:root[data-theme=light]{color-scheme:light}
-:root[data-theme=dark]{color-scheme:dark}
-@supports not (color:light-dark(#000,#fff)){:root{--paper:#eef1f6;--water:#e3eaf4;--water2:#cbd8ea;--land:#f5e6cf;--ink:#0b0e15;--ink2:#3b4252;--rule:#d9dee8;--mag:#f97316;--mag-text:#c2410c;--mag-ink:#0b0e15;--tile:#0b0e15;--tile-ink:#fff;--night:#0b0e15}}
-*,*::before,*::after{box-sizing:border-box;min-width:0}
-html{scroll-behavior:smooth;scroll-padding-top:calc(var(--nav) + 12px)}
-body{margin:0;background:var(--paper);color:var(--ink);font:17px/1.6 var(--text);overflow-x:clip;-webkit-font-smoothing:antialiased}
-img,svg{max-width:100%}
-a{color:inherit}
-h1,h2,h3{font-family:var(--display);letter-spacing:-.03em;line-height:1.05;margin:0;text-wrap:balance}
-h2{font-size:clamp(32px,4.4vw,52px);font-weight:800}
-h3{font-size:21px;font-weight:700;letter-spacing:-.01em;line-height:1.2}
+:root{--paper:#0B1030;--water:#0E133699;--ink:#F2F3FA;--ink2:#B4B8D6;--rule:#2B3270;--mag:#FF5A36;--mag-text:#FF8E6E;--mag-ink:#160600;--night:#0B1030;--night-ink:#F2F3FA;--night-2:#B4B8D6;--night-mag:#FF5A36;--display:var(--h);--text:var(--b);--mono:var(--m);--bad:#ff8a80}
+h1,h2,h3{font-family:var(--display);line-height:1.05;margin:0;text-wrap:balance}
+h2{font-size:clamp(32px,4.4vw,52px);font-weight:700}
+h3{font-size:21px;font-weight:700;line-height:1.2}
 p{margin:0}
 .sr{position:absolute!important;width:1px;height:1px;overflow:hidden;clip-path:inset(50%);white-space:nowrap}
-.skip{position:absolute;left:12px;top:-60px;z-index:100;background:var(--mag);color:var(--mag-ink);padding:10px 16px;border-radius:10px;font-weight:700}
-.skip:focus{top:12px}
 .wrap{max-width:1240px;margin:0 auto;padding:0 max(5vw,16px)}
 .band{padding-block:clamp(64px,9vw,128px)}
 .lede{font-size:clamp(17px,1.5vw,19px);color:var(--ink2);max-width:62ch;margin-top:18px}
 .water{background:var(--water)}
-:focus-visible{outline:3px solid var(--mag);outline-offset:3px;border-radius:4px}
-
-/* buttons: magenta for every action */
-.btn{display:inline-flex;align-items:center;justify-content:center;gap:10px;min-height:52px;padding:0 26px;border-radius:10px;font:700 16px/1 var(--text);text-decoration:none;cursor:pointer;border:2px solid var(--mag);transition:background .2s,color .2s}
-.btn-p{background:var(--mag);color:var(--mag-ink)}
-.btn-p:hover{background:color-mix(in srgb,var(--mag) 86%,var(--ink))}
-.btn-g{background:transparent;color:var(--ink);border-color:var(--rule)}
-.btn-g:hover{border-color:var(--ink)}
-/* nav */
-.nav{position:sticky;top:0;z-index:50;height:var(--nav);background:color-mix(in srgb,var(--paper) 88%,transparent);backdrop-filter:blur(10px);-webkit-backdrop-filter:blur(10px);border-bottom:1px solid var(--rule)}
-.nav .wrap{height:100%;display:flex;align-items:center;gap:20px}
-.logo{display:inline-flex;align-items:baseline;font:800 20px/1 var(--display);letter-spacing:-.03em;text-decoration:none;color:var(--ink)}
-.logo span{color:var(--mag)}
-.links{display:flex;gap:4px;list-style:none;padding:0;margin-block:0}
-.links a{position:relative;display:inline-flex;align-items:center;min-height:44px;padding:0 13px;font-weight:600;font-size:15px;text-decoration:none;color:var(--ink2);border-radius:8px}
-.links a:hover,.links a[aria-current]{color:var(--ink)}
-/* a dashed chart line draws under a link on hover, and stays under the section you're in */
-.links a::after{content:"";position:absolute;left:13px;right:13px;bottom:8px;height:2px;background:repeating-linear-gradient(90deg,var(--mag) 0 6px,transparent 6px 10px);transform:scaleX(0);transform-origin:left;transition:transform .3s cubic-bezier(.3,.8,.2,1)}
-.links a:hover::after,.links a[aria-current]::after{transform:scaleX(1)}
-.nav .btn{min-height:44px;padding:0 20px;font-size:15px}
-.burger{display:none;margin-left:auto;width:44px;height:44px;border:1px solid var(--rule);border-radius:10px;background:transparent;color:var(--ink);cursor:pointer;align-items:center;justify-content:center}
-@media (max-width:1200px){.links{display:none}.burger{display:inline-flex}.nav .btn{display:none}}
-/* phone menu: drops down under the bar */
-.mnav{position:absolute;left:0;right:0;top:100%;display:grid;padding:6px max(5vw,16px) 20px;background:var(--paper);border-bottom:1px solid var(--rule);box-shadow:0 24px 40px -30px rgba(0,0,0,.6)}
-.mnav[hidden]{display:none}
-.mnav a:not(.btn){display:flex;align-items:center;min-height:54px;font:700 21px var(--display);text-decoration:none;color:var(--ink);border-bottom:1px solid var(--rule)}
-.mnav .btn{margin-top:18px}
-@media (min-width:1201px){.mnav{display:none!important}}
-
-/* ---- Start a project form ---- */
-:root{--bad:light-dark(#b3261e,#ff8a80)}
 .kicker{font:500 13px/1 var(--mono);letter-spacing:.08em;text-transform:uppercase;color:var(--mag-text);margin-bottom:16px}
 [hidden]{display:none!important}
 .form-wrap a{color:var(--mag-text);font-weight:600}
 .form-wrap{max-width:760px;margin:0 auto;padding:clamp(32px,6vw,64px) max(5vw,16px) 96px}
 .preview{font:500 13px/1.4 var(--mono);background:var(--water);border:1px dashed var(--rule);padding:10px 14px;border-radius:8px;margin-bottom:28px}
-h1{font:800 clamp(36px,6vw,56px)/1.05 var(--display);letter-spacing:-.045em;margin:0 0 12px}
+h1{font:700 clamp(36px,6vw,56px)/1.05 var(--display);margin:0 0 12px}
 .form-wrap .lede{margin:12px 0 32px;max-width:56ch}
 fieldset{border:0;padding:0;margin:0 0 34px}
 legend{font:700 21px/1.2 var(--display);margin-bottom:14px;padding:0}
@@ -109,7 +47,9 @@ legend{font:700 21px/1.2 var(--display);margin-bottom:14px;padding:0}
 label.f{display:block;font-weight:600;margin:0 0 6px}
 .row{margin-bottom:18px}
 .two{display:grid;grid-template-columns:1fr 1fr;gap:16px}
-@media (max-width:560px){.two{grid-template-columns:1fr}}
+@media (max-width:560px){
+.two{grid-template-columns:1fr}
+}
 input[type=text],input[type=email],input[type=tel],input[type=url],select,textarea{
   width:100%;font:inherit;color:var(--ink);background:var(--paper);border:1.5px solid var(--rule);border-radius:8px;padding:11px 12px}
 textarea{min-height:110px;resize:vertical}
@@ -131,41 +71,41 @@ fieldset.svc.on{display:block}
 .err{color:var(--bad);font-weight:600;margin:12px 0 0}
 .done{display:none}
 .done.on{display:block}
-.done h2{font:800 34px/1.1 var(--display);margin:0 0 10px}
+.done h2{font:700 34px/1.1 var(--display);margin:0 0 10px}
 .fine{font-size:13.5px;color:var(--ink2);margin-top:14px}
-@media (prefers-reduced-motion:no-preference){fieldset.svc.on{animation:in .25s ease-out}@keyframes in{from{opacity:0;transform:translateY(6px)}}}
-
-footer{background:var(--night);color:var(--night-2);padding:28px 0 calc(28px + env(safe-area-inset-bottom,0px))}
-footer :focus-visible{outline-color:var(--night-mag)}
-.foot{display:flex;flex-wrap:wrap;justify-content:space-between;align-items:center;gap:16px 24px;font-size:15px}
-.foot nav{display:flex;flex-wrap:wrap;gap:0 18px;max-width:640px}
-.foot a{color:var(--night-2);text-decoration:none;display:inline-flex;align-items:center;min-height:44px}
-.foot a:hover{color:var(--night-ink)}
-.foot .logo{color:var(--night-ink)}
-body::after{content:"";position:fixed;inset:0;z-index:70;pointer-events:none;opacity:.05;background:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='180' height='180'%3E%3Cfilter id='n'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='.85' numOctaves='3' stitchTiles='stitch'/%3E%3CfeColorMatrix values='0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 .9 0'/%3E%3C/filter%3E%3Crect width='100%25' height='100%25' filter='url(%23n)'/%3E%3C/svg%3E")}
-@media (prefers-reduced-motion:reduce){html{scroll-behavior:auto}*{animation:none!important;transition:none!important}}
+@media (prefers-reduced-motion:no-preference){
+fieldset.svc.on{animation:in .25s ease-out}
+@keyframes in{from{opacity:0;transform:translateY(6px)}}
+}
 </style>
+<meta name="color-scheme" content="dark">
+<meta name="theme-color" content="#080B1F">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='14' fill='%230B0D17'/%3E%3Cg fill='none' stroke='%23FF5A36' stroke-width='2.4' stroke-linecap='round'%3E%3Cpath d='M25.5 7.5Q22.5 12 25.5 16.5M38.5 7.5Q41.5 12 38.5 16.5'/%3E%3C/g%3E%3Ccircle cx='32' cy='12' r='4' fill='%23FF5A36'/%3E%3Cpath d='M18 21h28l-4 10H22z' fill='%23EEF0F7'/%3E%3Cpath d='M22.5 24h19l-1.1 3.3H23.6z' fill='%230B0D17'/%3E%3Cpath d='M27 31h10l2 23H25z' fill='%23EEF0F7'/%3E%3Crect x='17' y='54' width='30' height='4' rx='1' fill='%23EEF0F7'/%3E%3C/svg%3E">
+<link rel="stylesheet" href="assets/theme.css">
+<meta property="og:image" content="https://opstower.ai/assets/og.png">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="OpsTower: You're on the job. We've got the phones.">
+<meta name="twitter:card" content="summary_large_image">
 </head>
-<body>
+<body class="chart form-page">
+<svg width="0" height="0" style="position:absolute" aria-hidden="true">
+ <symbol id="mA" viewBox="0 0 64 64">
+  <g fill="none" stroke="var(--o)" stroke-width="2.4" stroke-linecap="round"><path d="M25.5 3.5Q22.5 8 25.5 12.5M38.5 3.5Q41.5 8 38.5 12.5"/><path d="M20.5 1Q15.5 8 20.5 15M43.5 1Q48.5 8 43.5 15" opacity=".55"/></g>
+  <circle cx="32" cy="8" r="4" fill="var(--o)"/>
+  <path d="M18 18h28l-4 11H22z" fill="currentColor"/><path d="M22.5 21h19l-1.2 3.6H23.7z" fill="var(--cut)"/>
+  <path d="M27 29h10l2.2 27H24.8z" fill="currentColor"/><rect x="16" y="57" width="32" height="4" rx="1" fill="currentColor"/>
+ </symbol>
+</svg>
 <a class="skip" href="#top">Skip to content</a>
-<header class="nav">
-  <div class="wrap">
-    <a href="index.html" class="logo" aria-label="OpsTower home">OpsTower<span>.</span></a>
-    <nav aria-label="Main" style="margin-left:auto"><ul class="links">
-      <li><a href="index.html#ai-setup">AI services</a></li>
-      <li><a href="ai-ads.html">AI video ads</a></li>
-      <li><a href="photos.html">Marketing photos</a></li>
-      <li><a href="index.html#websites">Websites</a></li>
-      <li><a href="revops.html">RevOps</a></li>
-      <li><a href="/imadeit/">I Made It</a></li>
-    </ul></nav>
-    <a href="tel:+18135863236" class="btn btn-p">Call (813) 586-3236</a>
-    <button class="burger" type="button" aria-label="Open menu" aria-expanded="false" aria-controls="mnav"><svg width="22" height="22" viewBox="0 0 22 22" aria-hidden="true"><path d="M3 6h16M3 11h16M3 16h16" stroke="currentColor" stroke-width="2.2" stroke-linecap="round"/></svg></button>
-  </div>
-  <nav class="mnav" id="mnav" aria-label="Menu" hidden>
-    <a href="index.html#ai-setup">AI services</a><a href="ai-ads.html">AI video ads</a><a href="photos.html">Marketing photos</a><a href="index.html#websites">Websites</a><a href="revops.html">RevOps</a><a href="/imadeit/">I Made It</a>
-    <a href="tel:+18135863236" class="btn btn-p">Call (813) 586-3236</a>
-  </nav>
+<header class="top"><div class="in">
+ <a class="logo" href="index.html" aria-label="OpsTower home"><svg width="1.15em" height="1.15em" aria-hidden="true"><use href="#mA"/></svg><span>Ops<b>Tower</b></span></a>
+ <span class="status"><i></i>Control Room online</span>
+ <nav class="main" aria-label="Main"><a href="index.html#catch">What we catch</a><a href="index.html#cost">Missed-call cost</a><a href="index.html#towers">Packages</a><a href="index.html#faq">Questions</a></nav>
+ <a class="btn go" href="tel:+18135863236">Call (813) 586-3236</a>
+ <button class="burger" type="button" aria-label="Open menu" aria-expanded="false" aria-controls="mnav"><svg width="22" height="22" viewBox="0 0 22 22" aria-hidden="true"><path d="M3 6h16M3 11h16M3 16h16" stroke="currentColor" stroke-width="2.2" stroke-linecap="round"/></svg></button>
+</div>
+ <nav class="mnav" id="mnav" aria-label="Menu" hidden><a href="index.html#catch">What we catch</a><a href="index.html#cost">Missed-call cost</a><a href="index.html#towers">Packages</a><a href="index.html#faq">Questions</a><a href="start.html" aria-current="page">Start a project</a><a href="google-profile/">Google Profile care</a><a href="ai-ads.html">AI video ads</a><a href="photos.html">Marketing photos</a><a href="revops.html">RevOps consulting</a><a href="foundations/">The book</a><a href="imadeit/">I Made It</a><a class="btn go" href="tel:+18135863236">Call (813) 586-3236</a></nav>
 </header>
 
 <main id="top" tabindex="-1" class="form-wrap">
@@ -314,17 +254,14 @@ body::after{content:"";position:fixed;inset:0;z-index:70;pointer-events:none;opa
   </section>
 </main>
 
-<footer>
-  <div class="wrap foot">
-    <div>
-      <a href="index.html" class="logo">OpsTower<span>.</span></a>
-      <p style="margin-top:8px">AI setup, websites, AI video ads, marketing photos and tools for RevOps teams. Tampa, FL. © 2026 OpsTower.</p>
-    </div>
-    <nav aria-label="Footer">
-      <a href="index.html#ai-setup">AI services</a><a href="ai-ads.html">AI video ads</a><a href="photos.html">Marketing photos</a><a href="index.html#websites">Websites</a><a href="revops.html">RevOps</a><a href="start.html">Start a project</a><a href="privacy.html">Privacy</a>
-    </nav>
-  </div>
-</footer>
+<footer class="site"><div class="in">
+ <div class="meta">
+  <a class="logo" href="index.html" aria-label="OpsTower home"><svg width="1.15em" height="1.15em" aria-hidden="true"><use href="#mA"/></svg><span>Ops<b>Tower</b></span></a>
+  <span>We do it so you don't have to. · Tampa Bay, FL · <a href="tel:+18135863236">(813) 586-3236</a></span>
+  <p>© 2026 OpsTower</p>
+ </div>
+ <nav class="fnav" aria-label="More from OpsTower"><a href="start.html">Start a project</a><a href="google-profile/">Google Profile care</a><a href="ai-ads.html">AI video ads</a><a href="photos.html">Marketing photos</a><a href="revops.html">RevOps consulting</a><a href="foundations/">The book</a><a href="imadeit/">I Made It</a><a href="privacy.html">Privacy</a></nav>
+</div></footer>
 <script>
 const $ = (s, r = document) => r.querySelector(s);
 /* phone menu */
