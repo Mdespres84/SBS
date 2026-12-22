@@ -1,1157 +1,373 @@
-<!DOCTYPE html>
+<!doctype html>
 <html lang="en">
 <head>
-<meta charset="UTF-8" />
-<meta name="viewport" content="width=device-width, initial-scale=1" />
-<title>OpsTower — Your Operations Command Center in Tampa Bay</title>
-<link rel="canonical" href="https://opstower.ai/" />
-<meta name="claude:search" content="A one-page website for a small consulting business that sets up AI tools, builds websites and offers fractional revenue operations. Styled like a nautical chart, with a plotted course, depth soundings and a stippled compass rose, drawn behind the whole page, with a ship's course that follows the visitor down the page, an exploded view of the AI services stack, log entries that blow apart into particles, a plan that types itself, foil pricing cards, a lighthouse at the contact section, plus a split-flap headline, a before-and-after website slider and a pricing calculator." />
-<meta name="description" content="OpsTower: we do it so you don't have to. Your operations command center for Tampa Bay businesses: missed-call text-back, review requests, AI chatbots, automated follow-ups, Google Business Profile management, tool integrations and team training. Custom websites and booking sites. Tools for RevOps teams." />
-<meta property="og:title" content="OpsTower — We do it so you don't have to." />
-<meta property="og:description" content="Chatbots that answer customers, follow-ups that send themselves, and tools that finally talk to each other. Tampa, FL." />
-<meta property="og:url" content="https://opstower.ai/" />
-<meta property="og:type" content="website" />
-<meta name="theme-color" content="#eef1f6" media="(prefers-color-scheme: light)" />
-<meta name="theme-color" content="#0b0e15" media="(prefers-color-scheme: dark)" />
-<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns=%22http://www.w3.org/2000/svg%22 viewBox=%220 0 64 64%22%3E%3Crect width=%2264%22 height=%2264%22 rx=%2214%22 fill=%22%230b0e15%22/%3E%3Ctext x=%2214%22 y=%2246%22 font-family=%22Arial,sans-serif%22 font-weight=%22900%22 font-size=%2240%22 fill=%22%23fff%22%3ES%3C/text%3E%3Ccircle cx=%2248%22 cy=%2243%22 r=%225%22 fill=%22%23f97316%22/%3E%3C/svg%3E" />
-<link rel="preconnect" href="https://fonts.googleapis.com" />
-<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
-<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800;900&family=IBM+Plex+Mono:wght@500&display=swap" rel="stylesheet" />
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>OpsTower | Missed-call text-back and follow-ups for Tampa Bay trades</title>
+<meta name="description" content="OpsTower texts back every missed call, follows up on quotes and asks for reviews for Tampa Bay roofing, plumbing and HVAC businesses. You approve every message. Month to month.">
+<link rel="canonical" href="https://opstower.ai/">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="OpsTower">
+<meta property="og:url" content="https://opstower.ai/">
+<meta property="og:title" content="OpsTower | You're on the job. We've got the phones.">
+<meta property="og:description" content="Missed calls get a text back in seconds. Quotes get followed up. Finished jobs get a review request. You approve every message. Month to month, Tampa Bay.">
+<meta name="twitter:card" content="summary">
+<meta name="theme-color" content="#080B1F">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='14' fill='%230B0D17'/%3E%3Cg fill='none' stroke='%23FF5A36' stroke-width='2.4' stroke-linecap='round'%3E%3Cpath d='M25.5 7.5Q22.5 12 25.5 16.5M38.5 7.5Q41.5 12 38.5 16.5'/%3E%3C/g%3E%3Ccircle cx='32' cy='12' r='4' fill='%23FF5A36'/%3E%3Cpath d='M18 21h28l-4 10H22z' fill='%23EEF0F7'/%3E%3Cpath d='M22.5 24h19l-1.1 3.3H23.6z' fill='%230B0D17'/%3E%3Cpath d='M27 31h10l2 23H25z' fill='%23EEF0F7'/%3E%3Crect x='17' y='54' width='30' height='4' rx='1' fill='%23EEF0F7'/%3E%3C/svg%3E">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Chakra+Petch:wght@500;600;700&family=IBM+Plex+Sans:wght@400;500;600&family=IBM+Plex+Mono:wght@500;600&display=swap" rel="stylesheet">
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "ProfessionalService", "name": "OpsTower", "alternateName": ["Streak Business Solutions", "Mindhelm AI"], "url": "https://opstower.ai/", "telephone": "+1-813-586-3236", "email": "info@streakbizsolutions.com", "areaServed": {"@type": "Place", "name": "Tampa Bay, Florida"}, "description": "Websites, AI chatbots, automated follow-ups and Google Business Profile care for small businesses in Tampa Bay. Month-to-month, no contract.", "hasOfferCatalog": {"@type": "OfferCatalog", "name": "The four towers: Watch, Control, Command, OpsTower", "itemListElement": [{"@type": "Offer", "name": "AI Website", "description": "Up to 5 pages, mobile, hosting, Google-ready, contact form, small changes, monthly report", "priceSpecification": [{"@type": "PriceSpecification", "price": 500, "priceCurrency": "USD", "name": "Setup"}, {"@type": "UnitPriceSpecification", "price": 99, "priceCurrency": "USD", "unitCode": "MON", "name": "Monthly"}]}, {"@type": "Offer", "name": "AI Website + Chat", "description": "AI Website plus a chatbot trained on your business", "priceSpecification": [{"@type": "PriceSpecification", "price": 700, "priceCurrency": "USD", "name": "Setup"}, {"@type": "UnitPriceSpecification", "price": 149, "priceCurrency": "USD", "unitCode": "MON", "name": "Monthly"}]}, {"@type": "Offer", "name": "Growth bundle", "description": "Website, chat and one automation", "priceSpecification": [{"@type": "PriceSpecification", "price": 850, "priceCurrency": "USD", "name": "Setup"}, {"@type": "UnitPriceSpecification", "price": 199, "priceCurrency": "USD", "unitCode": "MON", "name": "Monthly"}]}, {"@type": "Offer", "name": "Add-on: one automation", "description": "One automation added to a Watch plan: missed-call text-back, quote follow-up or review requests", "priceSpecification": [{"@type": "PriceSpecification", "price": 300, "priceCurrency": "USD", "name": "Setup"}, {"@type": "UnitPriceSpecification", "price": 79, "priceCurrency": "USD", "unitCode": "MON", "name": "Monthly"}]}, {"@type": "Offer", "name": "Control", "description": "Growth bundle plus missed-call text-back, past-customer reactivation and review requests", "priceSpecification": [{"@type": "PriceSpecification", "price": 1000, "priceCurrency": "USD", "name": "Setup"}, {"@type": "UnitPriceSpecification", "price": 297, "priceCurrency": "USD", "unitCode": "MON", "name": "Monthly"}]}, {"@type": "Offer", "name": "Command", "description": "Control plus no-show reminders, Facebook and Instagram lead follow-up and review requests when an invoice is paid", "priceSpecification": [{"@type": "PriceSpecification", "price": 1250, "priceCurrency": "USD", "name": "Setup"}, {"@type": "UnitPriceSpecification", "price": 449, "priceCurrency": "USD", "unitCode": "MON", "name": "Monthly"}]}, {"@type": "Offer", "name": "OpsTower", "description": "Everything: Command plus emergency call routing, referral loop, custom pipeline and priority support (reply within 4 business hours)", "priceSpecification": [{"@type": "PriceSpecification", "price": 2000, "priceCurrency": "USD", "name": "Setup"}, {"@type": "UnitPriceSpecification", "price": 797, "priceCurrency": "USD", "unitCode": "MON", "name": "Monthly"}]}]}, "slogan": "We do it so you don't have to.", "@id": "https://opstower.ai/#org"}</script>
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "FAQPage", "mainEntity": [{"@type": "Question", "name": "Is a robot going to talk to my customers?", "acceptedAnswer": {"@type": "Answer", "text": "Only in ways you approve. You read every message before it goes live, and you can change or switch off anything."}}, {"@type": "Question", "name": "Do I need to learn new software?", "acceptedAnswer": {"@type": "Answer", "text": "No. We set it up and run it. You get a monthly report, not another app."}}, {"@type": "Question", "name": "Am I locked into a contract?", "acceptedAnswer": {"@type": "Answer", "text": "No. Every package is month to month."}}, {"@type": "Question", "name": "What does the setup fee cover?", "acceptedAnswer": {"@type": "Answer", "text": "Building your site or automations, registering your texting number with the carriers, and writing your messages with you."}}, {"@type": "Question", "name": "Can I start small?", "acceptedAnswer": {"@type": "Answer", "text": "Yes. Start with Watch or one add-on, then move up and pay only the setup difference."}}]}</script>
 <style>
-/* VOICE   occasion: a confident, calm consultant's landing page that has to close
-   IDEA    a nautical chart: OpsTower takes the helm and plots the course from "today" to "handled"
-   PICTURE the hero chart: dithered coast, depth soundings, stippled compass rose, a magenta course that draws itself
-   COLOUR  white chart paper, chart-water blues, buff land, NOAA magenta for the course and every action; night chart in dark
-   TYPE    Inter for headings and text (OpsTower brand, same as I Made It) + Plex Mono only for soundings and numbers
-   LAYOUT  laptop: chart full-bleed, copy in the open water top-left; phone: copy, then the chart in its own box
-   VOYAGE  below the hero the chart runs behind the whole page; the course follows the visitor down the margins and moors at the contact berth */
-:root{color-scheme:light dark;
-  --paper:light-dark(#eef1f6,#0b0e15);
-  --water:light-dark(#e3eaf4,#10141e);
-  --water2:light-dark(#cbd8ea,#161b28);
-  --land:light-dark(#f5e6cf,#1a1712);
-  --ink:light-dark(#0b0e15,#f1f5f9);
-  --ink2:light-dark(#3b4252,#94a3b8);
-  --rule:light-dark(#d9dee8,#1e2436);
-  --mag:#f97316;
-  --mag-text:light-dark(#c2410c,#fb923c);
-  --mag-ink:#0b0e15;
-  --tile:light-dark(#0b0e15,#f1f5f9);
-  --tile-ink:light-dark(#ffffff,#0b0e15);
-  --night:light-dark(#0b0e15,#10141e);--night-ink:#f1f5f9;--night-2:#94a3b8;--night-mag:#f97316;
-  --display:'Inter',system-ui,-apple-system,'Segoe UI',sans-serif;
-  --text:'Inter',system-ui,-apple-system,'Segoe UI',sans-serif;
-  --mono:'IBM Plex Mono',ui-monospace,Menlo,monospace;
-  --nav:68px}
-:root[data-theme=light]{color-scheme:light}
-:root[data-theme=dark]{color-scheme:dark}
-@supports not (color:light-dark(#000,#fff)){:root{--paper:#eef1f6;--water:#e3eaf4;--water2:#cbd8ea;--land:#f5e6cf;--ink:#0b0e15;--ink2:#3b4252;--rule:#d9dee8;--mag:#f97316;--mag-text:#c2410c;--mag-ink:#0b0e15;--tile:#0b0e15;--tile-ink:#fff;--night:#0b0e15}}
-*,*::before,*::after{box-sizing:border-box;min-width:0}
-html{scroll-behavior:smooth;scroll-padding-top:calc(var(--nav) + 12px)}
-body{margin:0;background:var(--paper);color:var(--ink);font:17px/1.6 var(--text);overflow-x:clip;-webkit-font-smoothing:antialiased}
-img,svg{max-width:100%}
+:root{color-scheme:dark;--bg:#080B1F;--glass:#121845cc;--line:#2B3270;--ink:#F2F3FA;--mute:#B4B8D6;--o:#FF5A36;--oG:#FF5A3699;--v:#9D8CFF;--vG:#9D8CFF66;--cut:#080B1F;--h:'Chakra Petch',system-ui,sans-serif;--b:'IBM Plex Sans',system-ui,sans-serif;--m:'IBM Plex Mono',ui-monospace,monospace}
+*{box-sizing:border-box;min-width:0}
+html{scroll-behavior:smooth;scroll-padding-top:80px}
+body{margin:0;color:var(--ink);font:17px/1.6 var(--b);overflow-x:clip;background:var(--bg);
+ background-image:linear-gradient(#9D8CFF0d 1px,transparent 1px),linear-gradient(90deg,#9D8CFF0d 1px,transparent 1px),radial-gradient(ellipse at 50% -10%,#2A1F7A 0%,transparent 60%),radial-gradient(ellipse at 100% 60%,#3A1530 0%,transparent 50%);background-size:48px 48px,48px 48px,100% 100%,100% 100%;background-attachment:fixed}
+body::after{content:"";position:fixed;inset:0;pointer-events:none;background:repeating-linear-gradient(0deg,#ffffff05 0 1px,transparent 1px 3px);z-index:40}
+h1,h2,h3{font-family:var(--h);line-height:1.04;margin:0 0 .4em;font-weight:700}
+h1{font-size:clamp(42px,6vw,76px)}h2{font-size:clamp(32px,4.2vw,52px)}h3{font-size:21px;font-weight:600}
+p{margin:0 0 1em;max-width:62ch}
 a{color:inherit}
-h1,h2,h3{font-family:var(--display);letter-spacing:-.03em;line-height:1.05;margin:0;text-wrap:balance}
-h2{font-size:clamp(32px,4.4vw,52px);font-weight:800}
-h3{font-size:21px;font-weight:700;letter-spacing:-.01em;line-height:1.2}
-p{margin:0}
-.sr{position:absolute!important;width:1px;height:1px;overflow:hidden;clip-path:inset(50%);white-space:nowrap}
-.skip{position:absolute;left:12px;top:-60px;z-index:100;background:var(--mag);color:var(--mag-ink);padding:10px 16px;border-radius:10px;font-weight:700}
-.skip:focus{top:12px}
-.wrap{max-width:1240px;margin:0 auto;padding:0 max(5vw,16px)}
-.band{padding-block:clamp(64px,9vw,128px)}
-.plans{margin-top:clamp(40px,6vw,64px);padding:clamp(20px,3vw,32px);border:1px solid var(--rule);border-radius:16px;background:var(--paper);position:relative}
-.plan{background:var(--paper)}
-.plans h3{font:800 clamp(22px,2.4vw,28px)/1.15 var(--display);letter-spacing:-.02em;margin:0}
-.plans-sub{color:var(--ink2);margin:8px 0 0}
-.plan-row{display:grid;gap:14px;margin:20px 0 8px;grid-template-columns:repeat(auto-fit,minmax(210px,1fr))}
-.plan{border:1px solid var(--rule);border-radius:12px;padding:18px}
-.plan h4{margin:0 0 6px;font:700 18px/1.2 var(--display)}
-.plan p{margin:6px 0 0;font-size:15px;color:var(--ink2)}
-.plan .plan-p{color:var(--ink);font-size:16px}
-.plan .plan-p b{font-size:22px;color:var(--mag-text)}
-.lede{font-size:clamp(17px,1.5vw,19px);color:var(--ink2);max-width:62ch;margin-top:18px}
-.water{background:var(--water)}
-:focus-visible{outline:3px solid var(--mag);outline-offset:3px;border-radius:4px}
-
-/* buttons: magenta for every action */
-.btn{display:inline-flex;align-items:center;justify-content:center;gap:10px;min-height:52px;padding:0 26px;border-radius:10px;font:700 16px/1 var(--text);text-decoration:none;cursor:pointer;border:2px solid var(--mag);transition:background .2s,color .2s}
-.btn-p{background:var(--mag);color:var(--mag-ink)}
-.btn-p:hover{background:color-mix(in srgb,var(--mag) 86%,var(--ink))}
-.btn-g{background:transparent;color:var(--ink);border-color:var(--rule)}
-.btn-g:hover{border-color:var(--ink)}
-/* nav */
-.nav{position:sticky;top:0;z-index:50;height:var(--nav);background:color-mix(in srgb,var(--paper) 88%,transparent);backdrop-filter:blur(10px);-webkit-backdrop-filter:blur(10px);border-bottom:1px solid var(--rule)}
-.nav .wrap{height:100%;display:flex;align-items:center;gap:20px}
-.logo{display:inline-flex;align-items:baseline;font:800 20px/1 var(--display);letter-spacing:-.03em;text-decoration:none;color:var(--ink)}
-.logo span{color:var(--mag)}
-.links{display:flex;gap:4px;list-style:none;padding:0;margin-block:0}
-.links a{position:relative;display:inline-flex;align-items:center;min-height:44px;padding:0 13px;font-weight:600;font-size:15px;text-decoration:none;color:var(--ink2);border-radius:8px}
-.links a:hover,.links a[aria-current]{color:var(--ink)}
-/* a dashed chart line draws under a link on hover, and stays under the section you're in */
-.links a::after{content:"";position:absolute;left:13px;right:13px;bottom:8px;height:2px;background:repeating-linear-gradient(90deg,var(--mag) 0 6px,transparent 6px 10px);transform:scaleX(0);transform-origin:left;transition:transform .3s cubic-bezier(.3,.8,.2,1)}
-.links a:hover::after,.links a[aria-current]::after{transform:scaleX(1)}
-.nav .btn{min-height:44px;padding:0 20px;font-size:15px}
-.burger{display:none;margin-left:auto;width:44px;height:44px;border:1px solid var(--rule);border-radius:10px;background:transparent;color:var(--ink);cursor:pointer;align-items:center;justify-content:center}
-@media (max-width:1200px){.links{display:none}.burger{display:inline-flex}.nav .btn{display:none}}
-/* phone menu: drops down under the bar */
-.mnav{position:absolute;left:0;right:0;top:100%;display:grid;padding:6px max(5vw,16px) 20px;background:var(--paper);border-bottom:1px solid var(--rule);box-shadow:0 24px 40px -30px rgba(0,0,0,.6)}
-.mnav[hidden]{display:none}
-.mnav a:not(.btn){display:flex;align-items:center;min-height:54px;font:700 21px var(--display);text-decoration:none;color:var(--ink);border-bottom:1px solid var(--rule)}
-.mnav .btn{margin-top:18px}
-@media (min-width:1201px){.mnav{display:none!important}}
-
-/* hero */
-.hero{position:relative;overflow:hidden;border-bottom:1px solid var(--rule)}
-.hero-art{position:relative;height:340px;background:var(--paper)}
-.hero-art canvas{position:absolute;inset:0;width:100%;height:100%;display:block}
-.hero-copy{position:relative;z-index:1;padding:44px 0 36px}
-.hero-copy .lede{max-width:540px;color:var(--ink)}
-h1{font-size:clamp(40px,5.4vw,74px);font-weight:800;letter-spacing:-.045em}
-.flap{display:flex;gap:4px;margin-top:12px;font:500 clamp(24px,3.6vw,50px)/1 var(--mono);perspective:400px}
-.flap i{flex:none;position:relative;display:grid;place-items:center;width:1.05em;height:1.42em;font-style:normal;background:var(--tile);color:var(--tile-ink);border-radius:5px;transform-origin:50% 50%}
-.flap i::after{content:"";position:absolute;left:0;right:0;top:50%;height:1px;background:color-mix(in srgb,var(--paper) 55%,transparent)}
-.flap i.f{animation:flip .09s linear}
-@keyframes flip{50%{transform:rotateX(-80deg)}}
-.cta-row{display:flex;flex-wrap:wrap;gap:12px;margin-top:30px}
-.facts{display:flex;flex-wrap:wrap;gap:10px 26px;margin:28px 0 0;padding:0;list-style:none;font-size:15px;font-weight:600}
-.facts li{display:flex;align-items:center;gap:9px}
-.facts svg{flex:none;width:16px;height:16px;color:var(--mag-text)}
-@media (min-width:900px){
-  .hero{min-height:min(calc(100svh - var(--nav)),860px);display:grid;align-items:center}
-  .hero-art{position:absolute;inset:0;height:auto}
-  .hero-copy{padding:72px 0 110px;max-width:600px}
-  .hero-copy::before{content:"";position:absolute;inset:-40px -80px -40px -200px;z-index:-1;background:radial-gradient(closest-side,var(--paper) 55%,color-mix(in srgb,var(--paper) 0%,transparent));pointer-events:none}
+.band{padding-block:clamp(56px,8vw,112px);padding-left:max(5vw,16px,env(safe-area-inset-left,0px));padding-right:max(5vw,16px,env(safe-area-inset-right,0px))}
+.in{max-width:1240px;margin:0 auto}
+.mute{color:var(--mute)}
+.lede{font-size:20px;color:var(--mute)}
+.kicker{font:600 14px var(--m);color:var(--v);margin-bottom:12px;display:flex;align-items:center;gap:10px}
+.kicker::before{content:"";width:28px;height:2px;background:var(--o);box-shadow:0 0 10px var(--o)}
+.glow{color:var(--o);text-shadow:0 0 24px var(--oG)}
+.hud{position:relative;background:var(--glass);border:1px solid var(--line);border-radius:16px;backdrop-filter:blur(8px);box-shadow:inset 0 0 0 1px #ffffff08,0 0 40px -12px var(--vG)}
+.hud::before,.hud::after{content:"";position:absolute;width:18px;height:18px;border:2px solid var(--o);pointer-events:none}
+.hud::before{top:-1px;left:-1px;border-right:0;border-bottom:0;border-top-left-radius:16px}
+.hud::after{bottom:-1px;right:-1px;border-left:0;border-top:0;border-bottom-right-radius:16px}
+header.top{position:sticky;top:env(safe-area-inset-top,0px);z-index:30;background:#080B1Fd9;backdrop-filter:blur(12px);border-bottom:1px solid var(--line);padding-left:max(5vw,16px,env(safe-area-inset-left,0px));padding-right:max(5vw,16px,env(safe-area-inset-right,0px))}
+body::before{content:"";position:fixed;inset:0 0 auto;height:env(safe-area-inset-top,0px);background:var(--bg);z-index:31}
+.top .in{display:flex;align-items:center;gap:22px;min-height:68px}
+.logo{display:flex;align-items:center;gap:.35em;font:500 25px/1 var(--h);text-decoration:none}
+.logo b{font-weight:700}
+.status{font:500 13px var(--m);color:var(--mute);display:flex;align-items:center;gap:8px}
+.dot{width:8px;height:8px;border-radius:50%;background:var(--o);box-shadow:0 0 10px var(--o);display:inline-block}
+.top nav{display:flex;gap:24px;margin-left:auto;font-weight:600}
+.top nav a{text-decoration:none;color:var(--mute)}.top nav a:hover{color:var(--ink)}
+.btn{display:inline-flex;align-items:center;justify-content:center;gap:10px;min-height:54px;padding:0 26px;border-radius:12px;font:700 17px var(--b);text-decoration:none;border:0;cursor:pointer;transition:transform .15s,box-shadow .2s}
+.btn.go{background:var(--o);color:#160600;box-shadow:0 0 0 1px #FF8E6E,0 0 28px -4px var(--oG)}
+.btn.go:hover{transform:translateY(-2px);box-shadow:0 0 0 1px #FFB199,0 0 44px 0 var(--oG)}
+.btn.ghost{background:#9D8CFF14;color:var(--ink);border:1.5px solid var(--v);box-shadow:0 0 22px -8px var(--vG)}
+.btn.ghost:hover{background:#9D8CFF2a}
+.btn:focus-visible,button:focus-visible,input:focus-visible{outline:3px solid var(--v);outline-offset:3px}
+.hero .in{display:grid;grid-template-columns:minmax(0,.95fr) minmax(0,1.05fr);gap:clamp(28px,4vw,56px);align-items:center}
+.ctas{display:flex;gap:12px;flex-wrap:wrap;margin:26px 0 18px}
+.trust{display:flex;gap:20px;flex-wrap:wrap;font:500 14px var(--m);color:var(--mute)}
+.trust span::before{content:"▸ ";color:var(--o)}
+.console{padding:18px;display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:14px}
+.console .head{grid-column:1/-1;display:flex;justify-content:space-between;align-items:center;font:600 13px var(--m);color:var(--mute)}
+.console .head b{color:var(--ink);font-family:var(--h);font-size:16px;display:flex;align-items:center;gap:8px}
+.radar{aspect-ratio:1;position:relative}
+.radar svg{width:100%;height:100%;display:block}
+.feed{display:flex;flex-direction:column;gap:8px;font-size:14px}
+.ev{background:#0B1030;border:1px solid var(--line);border-left:3px solid var(--v);border-radius:10px;padding:9px 11px}
+.ev.hot{border-left-color:var(--o)}
+.ev time{font:500 12px var(--m);color:var(--v)}
+.ev.hot time{color:#FFB199}
+.ev b{display:block;font-weight:600;font-size:14px}
+.ev span{color:var(--mute);font-size:13px}
+.meters{grid-column:1/-1;display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:10px}
+.meter{background:#0B1030;border:1px solid var(--line);border-radius:12px;padding:10px 12px}
+.meter strong{display:block;font:700 30px/1.1 var(--h)}
+.meter small{font:500 12px var(--m);color:var(--mute)}
+.meter .barx{height:4px;background:#1B2160;border-radius:2px;margin-top:8px;overflow:hidden}
+.meter .barx i{display:block;height:100%;background:var(--o);box-shadow:0 0 8px var(--o);width:0;transition:width 1s}
+@media (prefers-reduced-motion:no-preference){
+ .spin{animation:spin 6s linear infinite;transform-origin:150px 150px}.spinR{animation:spin 18s linear infinite reverse;transform-origin:150px 150px}
+ @keyframes spin{to{transform:rotate(360deg)}}
+ .blip{animation:blip 3s ease-out infinite}@keyframes blip{0%{opacity:1}80%,100%{opacity:.15}}
+ .ev.new{animation:in .5s ease-out}@keyframes in{from{opacity:0;transform:translateX(12px)}}
+ .dot{animation:pulse 2s infinite}@keyframes pulse{50%{opacity:.35}}
+ @supports (animation-timeline:view()){.rise{animation:rise linear both;animation-timeline:view();animation-range:entry 0% cover 30%}@keyframes rise{from{opacity:.25;transform:translateY(40px) scale(.98)}to{opacity:1;transform:none}}}
 }
-
-/* problem: a ship's log with a without / with switch */
-.lbl{font-weight:700;color:var(--mag-text);font-size:16px;font-family:var(--text);letter-spacing:0}
-.log{margin-top:30px;background:var(--paper);border:1px solid var(--rule);border-radius:22px;overflow:hidden;max-width:880px}
-.log-top{display:flex;flex-wrap:wrap;align-items:center;justify-content:space-between;gap:8px 20px;padding:10px clamp(16px,3vw,28px);border-bottom:1px solid var(--rule);background:var(--water)}
-.log-top span{font:500 14px var(--mono);color:var(--ink2)}
-.sw{display:inline-flex;align-items:center;gap:12px;min-height:44px;padding:0;border:0;background:none;font:700 16px var(--text);color:var(--ink);cursor:pointer}
-.sw .tr{position:relative;flex:none;width:52px;height:30px;border-radius:999px;background:var(--ink2);transition:background .25s}
-.sw .tr::after{content:"";position:absolute;top:3px;left:3px;width:24px;height:24px;border-radius:50%;background:var(--paper);transition:transform .3s cubic-bezier(.3,.8,.2,1)}
-.sw[aria-checked=true] .tr{background:var(--mag)}
-.sw[aria-checked=true] .tr::after{transform:translateX(22px)}
-.log ol{list-style:none;margin:0;padding:0}
-.log li{display:grid;grid-template-columns:3.6em minmax(0,1fr);gap:2px 16px;padding:15px clamp(16px,3vw,28px);border-bottom:1px solid var(--rule)}
-.log li:last-child{border-bottom:0}
-.log time{font:500 15px/1.65 var(--mono);color:var(--ink2);grid-row:span 2}
-.log .ew{font-weight:600}
-.log .e{-webkit-box-decoration-break:clone;box-decoration-break:clone;background:linear-gradient(var(--mag),var(--mag)) no-repeat 0 58%/0 2px;transition:background-size .45s cubic-bezier(.3,.8,.2,1) calc(var(--n) * 60ms),color .3s calc(var(--n) * 60ms)}
-.log .o{display:grid;font-size:16px}
-.log .o>span{grid-area:1/1;transition:opacity .3s calc(var(--n) * 60ms),visibility .3s calc(var(--n) * 60ms)}
-.log .o0{color:var(--ink2)}
-.log .o1{color:var(--mag-text);font-weight:700;opacity:0;visibility:hidden}
-.log .o1::before{content:"✓ ";content:"✓ " / ""}
-.log.with .e{background-size:100% 2px;color:var(--ink2)}
-.log.with .o0{opacity:0;visibility:hidden}
-.log.with .o1{opacity:1;visibility:visible}
-.close{font:700 clamp(24px,2.8vw,36px)/1.2 var(--display);letter-spacing:-.015em;margin-top:30px}
-
-/* services: a chart legend; each entry lights as the ship passes it */
-.svc-head{display:grid;gap:18px;grid-template-columns:minmax(0,1fr)}
-@media (min-width:900px){.svc-head{grid-template-columns:minmax(0,1.1fr) minmax(0,1fr);align-items:end}}
-.svc{list-style:none;margin:44px 0 0;padding:0;display:grid;gap:16px;grid-template-columns:repeat(auto-fit,minmax(min(100%,440px),1fr))}
-.svc li{display:grid;grid-template-columns:auto minmax(0,1fr);gap:6px 22px;align-items:start;background:var(--paper);border:1px solid var(--rule);border-radius:20px;padding:clamp(20px,2.6vw,30px);transition:border-color .5s}
-.svc svg{width:clamp(50px,5vw,64px);height:auto;color:var(--ink);transition:color .5s}
-.svc h3{font-size:clamp(20px,2vw,24px)}
-.svc p{color:var(--ink2);margin-top:8px}
-.svc .tag{grid-column:2;display:flex;flex-wrap:wrap;gap:8px;margin-top:8px}
-.svc li.lit{border-color:var(--mag-text)}
-.svc li.lit svg{color:var(--mag-text)}
-.chip{display:inline-flex;align-items:center;min-height:30px;padding:0 12px;border-radius:999px;background:var(--water);font-size:14px;font-weight:600;color:var(--ink)}
-@media (max-width:600px){.svc li{grid-template-columns:minmax(0,1fr)}.svc .tag{grid-column:1}}
-
-/* how it works: four waypoints in a row */
-.wps{list-style:none;margin:40px 0 0;padding:clamp(22px,3vw,36px);display:grid;gap:26px;grid-template-columns:minmax(0,1fr);background:var(--paper);border:1px solid var(--rule);border-radius:22px}
-.wps li{position:relative;padding-left:62px}
-.wps li::before{content:"";position:absolute;left:21px;top:50px;bottom:-22px;border-left:2px dashed var(--rule)}
-.wps li:last-child::before{display:none}
-.wps .n{position:absolute;left:0;top:0;width:44px;height:44px;border-radius:50%;display:grid;place-items:center;background:var(--paper);border:3px solid var(--mag);font:500 17px var(--mono);color:var(--ink)}
-.wps li:first-child .n{background:var(--mag);color:var(--mag-ink)}
-.wps .when{display:block;font-weight:700;font-size:15px;color:var(--mag-text);margin-bottom:4px}
-.wps h3{font-size:clamp(20px,2vw,24px)}
-.wps p{color:var(--ink2);margin-top:8px}
-@media (min-width:900px){
-  .wps{grid-template-columns:repeat(4,minmax(0,1fr));gap:32px}
-  .wps li{padding:66px 0 0}
-  .wps li::before{left:52px;right:-28px;top:21px;bottom:auto;border-left:0;border-top:2px dashed var(--rule)}
-}
-
-/* before / after */
-.ba-wrap{margin-top:44px}
-.ba{position:relative;aspect-ratio:16/9;border-radius:20px;overflow:hidden;border:1px solid var(--rule);background:#fff;container-type:inline-size;touch-action:pan-y;cursor:ew-resize;user-select:none;-webkit-user-select:none}
-.ba-pane{position:absolute;inset:0;overflow:hidden}
-.ba-before{clip-path:inset(0 calc(100% - var(--pos)) 0 0)}
-.ba-line{position:absolute;top:0;bottom:0;left:var(--pos);width:2px;margin-left:-1px;background:#fff;box-shadow:0 0 0 1px rgba(11,14,21,.25)}
-.ba-handle{position:absolute;top:50%;left:50%;transform:translate(-50%,-50%);width:48px;height:48px;border-radius:50%;border:3px solid #fff;background:#f97316;color:#0b0e15;font:800 20px/1 var(--text);display:flex;align-items:center;justify-content:center;gap:4px;cursor:ew-resize;padding:0}
-.ba-tag{position:absolute;bottom:12px;padding:5px 11px;border-radius:999px;font-size:13px;font-weight:700;background:rgba(11,14,21,.8);color:#fff;pointer-events:none}
-.ba-tag-l{left:12px}.ba-tag-r{right:12px;background:#f97316;color:#0b0e15}
-.ba-cap{font-size:14px;color:var(--ink2);margin-top:12px}
-.ba-cap a{color:var(--mag-text);font-weight:700}
-@media (max-width:600px){.ba{aspect-ratio:4/3}.ba-tag{font-size:12px;padding:3px 8px;bottom:8px}}
-.ba-after{background:#16181c}
-.ba-after img{display:block;width:100%;height:100%;object-fit:cover;object-position:top left;pointer-events:none}
-.ba-before{background:#e9ebee;font-family:Helvetica,Arial,sans-serif;color:#1c1e21;padding:0}
-.f-top{display:flex;align-items:center;gap:2cqw;background:#fff;border-bottom:1px solid #ccd0d5;padding:1.6cqw 3cqw;font-size:1.5cqw;color:#606770}
-.f-top b{font-size:2.2cqw;color:#1c1e21}
-.f-search{margin-left:auto;background:#f0f2f5;border-radius:999px;padding:.7cqw 2cqw;color:#8a8d91}
-.f-feed{width:72%;margin:1.8cqw auto 0;display:grid;gap:1.4cqw}
-.f-post{background:#fff;border:1px solid #dddfe2;border-radius:.8cqw;padding:1.4cqw 1.8cqw}
-.f-who{display:flex;align-items:center;gap:.9cqw;font-size:1.35cqw;color:#606770}
-.f-who i{width:2.6cqw;height:2.6cqw;border-radius:50%;background:#c4c9d0}
-.f-who b{color:#1c1e21}
-.f-post p{font-size:1.65cqw;margin-top:.8cqw;line-height:1.35}
-.f-meta{font-size:1.25cqw;color:#8a8d91;margin-top:.8cqw;border-top:1px solid #ebedf0;padding-top:.7cqw}
-.f-new{justify-self:center;background:#1c1e21;color:#fff;font-size:1.3cqw;font-weight:700;padding:.6cqw 1.8cqw;border-radius:999px;margin-top:-.2cqw}
-
-/* lists of offers */
-.grid3{display:grid;gap:34px 40px;grid-template-columns:repeat(auto-fit,minmax(min(100%,300px),1fr));margin-top:48px}
-.grid3>div{border-top:2px solid var(--ink);padding-top:18px}
-.grid3 p{color:var(--ink2);margin-top:8px}
-.examples{display:flex;flex-wrap:wrap;gap:12px;margin-top:40px;align-items:center}
-.ex{display:inline-flex;flex-direction:column;justify-content:center;min-height:56px;padding:8px 18px;border-radius:14px;border:1px solid var(--rule);text-decoration:none;font-weight:700;background:var(--paper)}
-.ex span{font-weight:500;font-size:14px;color:var(--ink2)}
-.ex:hover{border-color:var(--mag-text)}
-.examples p{font-size:15px;color:var(--ink2);flex-basis:100%;margin-top:4px}
-.examples p a{font-weight:700;color:var(--mag-text)}
-
-/* pricing */
-.jump{display:flex;flex-wrap:wrap;gap:8px;margin-top:28px}
-.jump a{display:inline-flex;align-items:center;min-height:44px;padding:0 18px;border-radius:999px;border:1px solid var(--rule);background:var(--paper);font-weight:700;font-size:15px;text-decoration:none}
-.jump a:hover{border-color:var(--mag-text)}
-.ph{display:flex;flex-wrap:wrap;align-items:baseline;gap:4px 14px;margin:56px 0 18px;font-size:clamp(24px,2.6vw,30px)}
-.ph small{font:500 16px var(--text);color:var(--ink2);letter-spacing:0}
-.ph:first-of-type{margin-top:40px}
-.calc{display:grid;gap:28px;grid-template-columns:minmax(0,1fr);background:var(--paper);border:1px solid var(--rule);border-radius:22px;padding:clamp(22px,3.4vw,40px)}
-@media (min-width:860px){.calc{grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:56px}}
-.calc label{display:block;font-weight:700;font-size:17px}
-.range{width:100%;height:44px;margin-top:10px;accent-color:var(--mag-text);-webkit-appearance:none;appearance:none;background:transparent;cursor:pointer}
-.range::-webkit-slider-runnable-track{height:8px;border-radius:8px;background:linear-gradient(90deg,var(--mag) var(--f,25%),var(--rule) var(--f,25%))}
-.range::-moz-range-track{height:8px;border-radius:8px;background:var(--rule)}
-.range::-moz-range-progress{height:8px;border-radius:8px;background:var(--mag)}
-.range::-webkit-slider-thumb{-webkit-appearance:none;width:30px;height:30px;margin-top:-11px;border-radius:50%;background:var(--paper);border:4px solid var(--mag)}
-.range::-moz-range-thumb{width:22px;height:22px;border-radius:50%;background:var(--paper);border:4px solid var(--mag)}
-.scale{position:relative;height:20px;margin:0 15px;font:500 14px var(--mono);color:var(--ink2)}
-.scale span{position:absolute;top:0;transform:translateX(-50%)}
-.tiers{list-style:none;margin:22px 0 0;padding:0;display:grid;gap:8px}
-.tiers li{display:grid;grid-template-columns:minmax(0,1fr) auto;gap:4px 16px;padding:12px 16px;border-radius:12px;border:1px solid var(--rule);transition:background .25s,border-color .25s}
-.tiers li.on{border-color:var(--mag-text);background:color-mix(in srgb,var(--mag) 7%,var(--paper))}
-.tiers b{font-weight:700}.tiers span{color:var(--ink2);font-size:15px}.tiers em{font:500 17px var(--mono);font-style:normal;white-space:nowrap;align-self:center;grid-row:1/3;grid-column:2}
-.out{display:flex;flex-direction:column;justify-content:center;gap:6px}
-.out .big{font:800 clamp(52px,7vw,88px)/1 var(--display);letter-spacing:-.03em;font-variant-numeric:tabular-nums}
-.out .sub{font-size:18px;font-weight:600}
-.note{font-size:15px;color:var(--ink2);margin-top:18px;max-width:70ch}
-.tbl{overflow-x:auto;border:1px solid var(--rule);border-radius:18px;background:var(--paper)}
-table{width:100%;border-collapse:collapse;font-size:16px}
-th,td{padding:14px 18px;text-align:left;border-bottom:1px solid var(--rule)}
-th{font-size:14px;color:var(--ink2);font-weight:700}
-td.n,th.n{text-align:right;font-family:var(--mono);white-space:nowrap}
-tr:last-child td{border-bottom:0}
-tr.best td{background:color-mix(in srgb,var(--mag) 7%,var(--paper))}
-.badge{display:inline-block;margin-left:8px;padding:2px 9px;border-radius:999px;background:var(--mag);color:var(--mag-ink);font:700 12px/1.6 var(--text);vertical-align:3px;letter-spacing:0}
-.ret{display:grid;gap:18px;grid-template-columns:repeat(auto-fit,minmax(min(100%,270px),1fr))}
-.ret>div{position:relative;border:1px solid var(--rule);border-radius:22px;padding:28px;background:var(--paper)}
-.ret>div.rec{border:2px solid var(--mag)}
-.ret .price{font:800 46px/1 var(--display);margin-top:12px;font-variant-numeric:tabular-nums}
-.ret .per{color:var(--ink2);font-size:15px;margin-top:6px}
-.ret ul{margin:18px 0 0;padding:16px 0 0;border-top:1px solid var(--rule);list-style:none;display:grid;gap:8px;font-size:15px}
-.ret li{padding-left:22px;position:relative}
-.ret li::before{content:"";position:absolute;left:2px;top:.55em;width:9px;height:9px;border-radius:50%;border:2px solid var(--mag)}
-@media (max-width:600px){table{font-size:14px}th,td{padding:10px 12px}.stack-t thead{display:none}.stack-t tr{display:grid;padding-block:8px;border-bottom:1px solid var(--rule)}.stack-t tr:last-child{border-bottom:0}.stack-t td{display:flex;justify-content:space-between;gap:12px;border:0;padding:4px 14px;text-align:right}.stack-t td::before{content:attr(data-l);color:var(--ink2);font:600 13px var(--text);text-align:left}}
-
-/* questions: all open, in a grid */
-.qa{display:grid;gap:16px;grid-template-columns:repeat(auto-fit,minmax(min(100%,380px),1fr));margin-top:40px}
-.qa>div{background:var(--paper);border:1px solid var(--rule);border-radius:18px;padding:22px 24px}
-.qa h3{font:700 18px/1.35 var(--text);letter-spacing:0}
-.qa p{color:var(--ink2);margin-top:8px}
-
-/* the voyage: the chart behind every section after the hero, and the course over it */
-main{position:relative;overflow:clip}
-.voyage{position:relative;isolation:isolate}
-.voyage>section{position:relative;z-index:1}
-#sea{position:absolute;left:0;top:0;width:100%;height:100%;z-index:-3;image-rendering:pixelated}
-#route{position:absolute;left:0;top:0;z-index:-1;overflow:visible;pointer-events:none}
-.r-plan{fill:none;stroke:var(--ink2);stroke-width:2;stroke-dasharray:2 8;stroke-linecap:round;opacity:.75}
-.r-made{fill:none;stroke:var(--mag);stroke-width:3.5;stroke-linecap:round;stroke-linejoin:round}
-.buoy circle{fill:var(--paper);stroke:var(--ink2);stroke-width:2.5;transition:fill .3s,stroke .3s}
-.buoy.on circle{fill:var(--mag);stroke:var(--mag)}
-.buoy text,.snd{font:500 11px var(--mono);fill:var(--ink2)}
-.snd{opacity:.8}
-.anchor path,.anchor circle{fill:none;stroke:var(--ink);stroke-width:2.2;stroke-linecap:round}
-.r-lab{font:600 14px var(--text);fill:var(--ink);paint-order:stroke;stroke:var(--paper);stroke-width:5px;stroke-linejoin:round}
-#vessel path{fill:var(--mag);stroke:var(--paper);stroke-width:2}
-/* neatline: the alternating latitude scale down both edges of a printed chart */
-.voyage::before,.voyage::after{content:"";position:absolute;top:0;bottom:0;z-index:-2;width:6px;border:1px solid var(--ink);background:repeating-linear-gradient(to bottom,var(--ink) 0 64px,var(--paper) 64px 128px);display:none}
-.voyage::before{left:8px}.voyage::after{right:8px}
-@media (min-width:1280px){.voyage::before,.voyage::after{display:block}}
-@media (max-width:899px){.voyage .wrap{padding-left:44px}#sea{opacity:.7}}
-
-/* contact: the berth where the course ends */
-.berth{position:relative;background:var(--night);color:var(--night-ink);border-radius:clamp(22px,3vw,32px);padding:clamp(28px,6vw,80px) clamp(22px,5vw,72px)}
-.berth h2{font-size:clamp(38px,5.6vw,80px);max-width:12em}
-.berth .lede{color:var(--night-2);max-width:56ch}
-.berth .btn-g{color:var(--night-ink);border-color:#2a3249}
-.berth .btn-g:hover{border-color:var(--night-ink)}
-.berth .btn-p{background:var(--night-mag);border-color:var(--night-mag);color:#0b0e15}
-.berth :focus-visible{outline-color:var(--night-mag)}
-.direct{margin-top:22px;font-size:16px;color:var(--night-2);display:flex;flex-wrap:wrap;gap:8px 16px;align-items:center}
-.direct a{color:var(--night-ink);font-weight:600}
-.copy{min-height:44px;padding:0 16px;border-radius:999px;border:1px solid #2a3249;background:transparent;color:var(--night-ink);font:600 15px var(--text);cursor:pointer}
-footer{background:var(--night);color:var(--night-2);padding:28px 0 calc(28px + env(safe-area-inset-bottom,0px))}
-footer :focus-visible{outline-color:var(--night-mag)}
-.foot{display:flex;flex-wrap:wrap;justify-content:space-between;align-items:center;gap:16px 24px;font-size:15px}
-.foot nav{display:flex;flex-wrap:wrap;gap:0 18px;max-width:640px}
-.foot a{color:var(--night-2);text-decoration:none;display:inline-flex;align-items:center;min-height:44px}
-.foot a:hover{color:var(--night-ink)}
-.foot .logo{color:var(--night-ink)}
-
-/* phone book bar */
-.bar{position:fixed;left:0;right:0;bottom:0;z-index:40;display:none;gap:10px;padding:10px 16px calc(10px + env(safe-area-inset-bottom,0px));background:color-mix(in srgb,var(--paper) 92%,transparent);backdrop-filter:blur(10px);-webkit-backdrop-filter:blur(10px);border-top:1px solid var(--rule);transform:translateY(110%);transition:transform .3s;visibility:hidden}
-.bar.show{transform:none;visibility:visible}
-.bar .btn{flex:1;min-height:50px}
-.bar .btn-g{flex:0 0 auto;padding:0 22px}
-@media (max-width:760px){html{scroll-padding-bottom:84px}.bar{display:flex}footer{padding-bottom:calc(96px + env(safe-area-inset-bottom,0px))}}
-
-/* ===== bold effects ===== */
-/* film grain over the whole page */
-body::after{content:"";position:fixed;inset:0;z-index:70;pointer-events:none;opacity:.05;background:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='180' height='180'%3E%3Cfilter id='n'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='.85' numOctaves='3' stitchTiles='stitch'/%3E%3CfeColorMatrix values='0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 .9 0'/%3E%3C/filter%3E%3Crect width='100%25' height='100%25' filter='url(%23n)'/%3E%3C/svg%3E")}
-/* particles: log entries that blow apart, bursts at buoys and the anchor */
-.fx{position:fixed;inset:0;width:100%;height:100%;pointer-events:none;z-index:65}
-.log li.dust .e{visibility:hidden}
-.log.with .e{opacity:.55}
-/* exploded view of the AI stack */
-.xv{position:relative;margin-top:8px}
-.xv-in{position:relative;display:flex;flex-direction:column;align-items:center;justify-content:center;gap:4px}
-.xv-fig{position:relative;width:min(100%,880px);height:clamp(340px,46vw,470px)}
-.xv-stage{--s:clamp(92px,17vw,176px);position:absolute;left:34%;top:52%;width:0;height:0;transform-style:preserve-3d;transform:rotateX(58deg) rotateZ(var(--rz,-38deg))}
-.plate{position:absolute;left:calc(var(--s) / -2);top:calc(var(--s) / -2);width:var(--s);height:var(--s);display:grid;place-items:center;border:2px solid var(--ink);border-radius:14px;background:var(--paper);box-shadow:7px 7px 0 var(--water2);transform:translateZ(var(--z,0px))}
-.plate svg{width:44%;height:auto;color:var(--ink)}
-.plate:last-child{border-color:var(--mag-text)}
-.xv-lines{position:absolute;inset:0;width:100%;height:100%;overflow:visible;pointer-events:none}
-.xv-lines line{stroke:var(--ink2);stroke-width:1.5;stroke-dasharray:3 4}
-.xv-lines circle{fill:var(--mag)}
-.xv-labels{position:absolute;left:62%;right:0;top:0;margin:0;padding:0;list-style:none}
-.xv-labels li{position:absolute;left:0;top:0;font:700 clamp(14px,1.6vw,19px)/1.2 var(--display);white-space:nowrap}
-.xv-labels small{display:block;font:500 13px var(--mono);color:var(--ink2);margin-bottom:2px}
-.xv-cap{font-weight:700;color:var(--ink2);text-align:center;min-height:1.6em}
-@media (max-width:899px){.xv-stage{left:30%}.xv-labels{left:57%}.xv-labels li{white-space:normal;width:40vw}}
-/* the plan that types itself */
-.term{margin:40px 0 0;background:var(--night);color:#e2e8f0;border-radius:18px;padding:18px 22px;font:500 clamp(12.5px,1.35vw,15px)/1.75 var(--mono);white-space:pre-wrap;min-height:calc(6 * 1.75em + 36px)}
-.term b{color:var(--night-mag);font-weight:500}
-.term .cur{display:inline-block;width:.6em;height:1.15em;margin-left:2px;background:#e2e8f0;vertical-align:-3px;animation:blink 1s steps(1) infinite}
-@keyframes blink{50%{opacity:0}}
-.wps{margin-top:16px}
-.wps.build li{opacity:0;transform:translateY(16px);clip-path:inset(0 0 100% 0);transition:opacity .45s,transform .55s cubic-bezier(.2,.8,.2,1),clip-path .55s cubic-bezier(.6,0,.2,1)}
-.wps.build li.in{opacity:1;transform:none;clip-path:inset(-20px -40px -20px -20px)}
-/* website: the screen tilts up and zooms in */
-.ba-wrap{transform-origin:50% 100%;will-change:transform}
-.chrome{display:flex;align-items:center;gap:7px;height:38px;padding:0 14px;background:var(--tile);border-radius:20px 20px 0 0}
-.chrome i{width:11px;height:11px;border-radius:50%;background:#ff6159}.chrome i+i{background:#ffbd2e}.chrome i+i+i{background:#28c941}
-.chrome span{margin-left:10px;font:500 12px var(--mono);color:var(--tile-ink);opacity:.75;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
-.chrome+.ba{border-radius:0 0 20px 20px;border-top:0}
-/* wipes: blocks revealed left to right */
-.wipe{clip-path:inset(0 100% 0 0);transition:clip-path .8s cubic-bezier(.6,0,.2,1)}
-.wipe.in{clip-path:inset(-10px -10px -10px -10px)}
-/* foil pricing cards that tilt with the pointer */
-.holo{transform:perspective(900px) rotateX(var(--rx,0deg)) rotateY(var(--ry,0deg));transition:transform .5s cubic-bezier(.2,.8,.2,1)}
-.holo.live{transition:transform .08s linear}
-.holo::before,.holo::after{content:"";position:absolute;inset:0;border-radius:inherit;pointer-events:none}
-.holo::before{background:linear-gradient(115deg,transparent 28%,rgba(249,115,22,var(--fo,.13)) 40%,rgba(96,165,250,var(--fo,.13)) 50%,rgba(251,191,36,var(--fo,.13)) 60%,transparent 72%);background-size:300% 300%;background-position:var(--mx,50%) var(--my,50%)}
-.holo::after{background:radial-gradient(circle at var(--gx,50%) var(--gy,50%),rgba(255,255,255,.5),transparent 42%);opacity:var(--go,0);transition:opacity .3s}
-.ret>div.rec{--fo:.24}
-@media not ((hover:hover) and (pointer:fine)){.holo::before{animation:foil 7s ease-in-out infinite alternate}}
-@keyframes foil{from{background-position:0% 30%}to{background-position:100% 70%}}
-/* lighthouse at the berth */
-.berth{overflow:hidden;isolation:isolate}
-.berth>canvas{position:absolute;inset:0;width:100%;height:100%;z-index:-1}
-
-@media (prefers-reduced-motion:reduce){
-  .xv{height:auto}.xv-in{position:relative;top:auto;height:auto;padding:20px 0}
-
-  html{scroll-behavior:auto}
-  *,*::before,*::after{animation:none!important;transition:none!important}
-}
-/* RevOps pointer strip */
-.rv-strip{padding-block:0 clamp(48px,6vw,80px)}
-.rv-in{display:flex;flex-wrap:wrap;align-items:center;justify-content:space-between;gap:14px 28px;padding:22px 26px;border:1px dashed var(--rule);border-radius:18px;background:color-mix(in srgb,var(--paper) 80%,transparent)}
-.rv-in p{color:var(--ink2);max-width:72ch}
-.rv-in b{color:var(--ink)}
-.rv-link{display:inline-flex;align-items:center;gap:8px;min-height:44px;font-weight:700;color:var(--mag-text);text-decoration:none}
-.rv-link:hover{text-decoration:underline;text-underline-offset:4px}
+.mods{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:18px;margin-top:30px}
+.mod{padding:22px;transition:transform .2s,box-shadow .2s}
+.mod:hover{transform:translateY(-4px);box-shadow:inset 0 0 0 1px #ffffff10,0 0 50px -10px var(--oG)}
+.mod .row{display:flex;justify-content:space-between;align-items:center;margin-bottom:14px}
+.mod .ic{width:46px;height:46px;border-radius:12px;display:grid;place-items:center;background:#FF5A361f;box-shadow:0 0 20px -6px var(--oG)}
+.mod .st{font:600 12px var(--m);color:#C9C0FF;display:flex;align-items:center;gap:6px}
+.mod .st::before{content:"";width:7px;height:7px;border-radius:50%;background:#7CF0A0;box-shadow:0 0 8px #7CF0A0}
+.mod p{color:var(--mute);margin:6px 0 0}
+.mod .tier{display:inline-block;margin-top:14px;font:600 12px var(--m);color:var(--v);border:1px solid var(--line);border-radius:6px;padding:2px 8px}
+.calc .in{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:clamp(24px,4vw,56px);align-items:center}
+.slider{margin-bottom:24px}
+.slider label{display:flex;justify-content:space-between;gap:10px;font-weight:600;margin-bottom:8px}
+.slider output{font:700 22px var(--h);color:var(--o);text-shadow:0 0 14px var(--oG)}
+input[type=range]{width:100%;accent-color:var(--o);height:30px}
+.gauge{padding:24px;text-align:center}
+.gauge svg{width:100%;max-width:420px;height:auto}
+.gauge .amt{font:700 clamp(46px,6vw,72px)/1 var(--h);color:var(--o);text-shadow:0 0 30px var(--oG);margin-top:-8px}
+.gauge .sub{font:500 13px var(--m);color:var(--mute);margin:6px 0 16px}
+.cmp{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:8px;margin:14px 0 18px}
+.cmp div{background:#0B1030;border:1px solid var(--line);border-radius:10px;padding:8px}
+.cmp b{display:block;font:700 18px var(--h)}
+.cmp span{font:500 12px var(--m);color:var(--mute)}
+.cmp .ok{border-color:#7CF0A0;box-shadow:0 0 16px -6px #7CF0A0}
+.verdict{font-weight:600;margin:0 auto 16px}
+.towers{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:18px;margin-top:28px;align-items:stretch}
+.tw{padding:24px;display:flex;flex-direction:column;transition:box-shadow .25s,transform .25s}
+.tw.pick{border-color:var(--o);box-shadow:0 0 0 1px var(--o),0 0 60px -10px var(--oG);transform:translateY(-6px)}
+.tw .badge{font:600 12px var(--m);color:#160600;background:var(--o);border-radius:6px;padding:3px 8px;align-self:flex-start;margin-bottom:10px;box-shadow:0 0 14px var(--oG)}
+.tw .lvl{display:flex;gap:4px;margin-bottom:12px}
+.tw .lvl i{width:22px;height:6px;border-radius:2px;background:#1B2160}
+.tw .lvl i.on{background:var(--o);box-shadow:0 0 8px var(--o)}
+.price{font:700 46px/1 var(--h);margin:6px 0 2px}
+.price small{font:500 15px var(--b);color:var(--mute)}
+.setup{font:500 13px var(--m);color:var(--mute)}
+.tw ul{list-style:none;padding:0;margin:16px 0 22px;font-size:15px}
+.tw li{padding:7px 0 7px 22px;position:relative;border-top:1px solid var(--line)}
+.tw li::before{content:"▸";position:absolute;left:2px;color:var(--o)}
+.tw .btn{margin-top:auto;width:100%}
+.quiz{margin-top:32px;padding:24px;display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.6fr);gap:24px;align-items:center}
+.q{margin-bottom:14px}.q p{margin:0 0 8px;font-weight:600}
+.opts{display:flex;gap:8px;flex-wrap:wrap}
+.opts button{min-height:46px;padding:0 16px;border-radius:10px;border:1.5px solid var(--line);background:#0B1030;color:var(--ink);font:600 15px var(--b);cursor:pointer}
+.opts button[aria-pressed=true]{border-color:var(--o);box-shadow:0 0 16px -4px var(--oG)}
+.answer{font:700 22px var(--h);color:var(--o);text-shadow:0 0 16px var(--oG);min-height:30px}
+.steps{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:18px;margin-top:30px}
+.step{padding:24px}
+.step b{font:700 15px var(--m);color:var(--v);display:block;margin-bottom:10px}
+.step h3{font-size:24px}
+.step p{color:var(--mute);margin:0}
+details{border-bottom:1px solid var(--line);padding:20px 0}
+summary{cursor:pointer;font:600 19px var(--h);list-style:none;display:flex;justify-content:space-between;gap:16px;min-height:28px}
+summary::after{content:"+";color:var(--o);font-size:26px;line-height:1}
+details[open] summary::after{content:"−"}
+details p{margin:10px 0 0;color:var(--mute)}
+.book .in{display:grid;grid-template-columns:minmax(0,.9fr) minmax(0,1.1fr);gap:clamp(24px,4vw,56px);align-items:start}
+.cal{padding:24px}
+.days{display:grid;grid-template-columns:repeat(5,minmax(0,1fr));gap:8px;margin:12px 0 18px}
+.days button,.slots button{min-height:54px;border-radius:10px;border:1.5px solid var(--line);background:#0B1030;color:var(--ink);font:600 14px var(--b);cursor:pointer;line-height:1.2;padding:6px 4px}
+.days button small{display:block;font:500 12px var(--m);color:var(--mute)}
+.days button[aria-pressed=true],.slots button[aria-pressed=true]{border-color:var(--o);box-shadow:0 0 18px -4px var(--oG)}
+.slots{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:8px;margin-bottom:18px}
+.slots button{min-height:46px}
+.cal label{display:grid;gap:6px;font-weight:600;font-size:15px;margin-bottom:12px}
+.cal input{font:16px var(--b);min-height:50px;padding:0 14px;border-radius:10px;border:1.5px solid var(--line);background:#0B1030;color:var(--ink)}
+.conf{background:#9D8CFF22;border:1px solid var(--v);border-radius:10px;padding:12px 14px;margin-top:12px}
+.phone{font:700 clamp(28px,3.4vw,40px) var(--h)}
+footer{border-top:1px solid var(--line);color:var(--mute);font-size:15px}
+footer .in{display:flex;justify-content:space-between;gap:20px;flex-wrap:wrap;align-items:center}
+.mcta{position:fixed;left:0;right:0;bottom:0;z-index:35;display:none;gap:10px;padding:10px max(16px,env(safe-area-inset-left,0px)) calc(10px + env(safe-area-inset-bottom,0px));background:#080B1Ff2;border-top:1px solid var(--line)}
+.mcta .btn{flex:1;min-height:48px;padding:0 12px;font-size:15px}
+@media(max-width:1000px){.towers{grid-template-columns:repeat(2,minmax(0,1fr))}.mods{grid-template-columns:repeat(2,minmax(0,1fr))}.top .status{display:none}}
+@media(max-width:860px){.hero .in,.calc .in,.book .in,.quiz{grid-template-columns:minmax(0,1fr)}.top nav,.top .btn{display:none}.mcta{display:flex}body{padding-bottom:76px}}
+@media(max-width:600px){.mods,.towers,.steps{grid-template-columns:minmax(0,1fr)}.console{grid-template-columns:minmax(0,1fr)}.radar{max-width:240px;margin:0 auto;width:100%}.cmp{grid-template-columns:repeat(2,minmax(0,1fr))}.tw.pick{transform:none}.days{gap:5px}}
+@media (prefers-reduced-motion:reduce){*{transition:none!important;scroll-behavior:auto!important}}
+.ex{font:500 11px var(--m);color:var(--mute);border:1px solid var(--line);border-radius:4px;padding:1px 6px;letter-spacing:.04em}
+.skip{position:absolute;left:12px;top:-80px;z-index:60;background:var(--o);color:#160600;padding:10px 16px;border-radius:10px;font-weight:700}.skip:focus{top:12px}
+.anc{position:absolute;width:0;height:0;overflow:hidden}
+.bookact{display:grid;gap:10px}
+.bookact .btn{width:100%}
+.phone a{text-decoration:none}.phone a:hover{color:var(--o)}
+.fnav{display:flex;flex-wrap:wrap;gap:8px 20px;margin-top:4px}
+.fnav a{color:var(--mute);text-decoration:none}.fnav a:hover{color:var(--ink);text-decoration:underline}
+footer .meta{display:grid;gap:6px}
 </style>
-<script type="application/ld+json">{"@context": "https://schema.org", "@type": "ProfessionalService", "name": "OpsTower", "alternateName": ["Streak Business Solutions", "Mindhelm AI"], "url": "https://opstower.ai/", "telephone": "+1-813-586-3236", "email": "hello@opstower.ai", "areaServed": {"@type": "Place", "name": "Tampa Bay, Florida"}, "address": {"@type": "PostalAddress", "addressLocality": "Tampa", "addressRegion": "FL", "addressCountry": "US"}, "description": "Websites, AI chatbots, automated follow-ups and Google Business Profile care for small businesses in Tampa Bay. Month-to-month, no contract.", "hasOfferCatalog": {"@type": "OfferCatalog", "name": "The four towers: Watch, Control, Command, OpsTower", "itemListElement": [{"@type": "Offer", "name": "AI Website", "description": "Up to 5 pages, mobile, hosting, Google-ready, contact form, small changes, monthly report", "priceSpecification": [{"@type": "PriceSpecification", "price": 500, "priceCurrency": "USD", "name": "Setup"}, {"@type": "UnitPriceSpecification", "price": 99, "priceCurrency": "USD", "unitCode": "MON", "name": "Monthly"}]}, {"@type": "Offer", "name": "AI Website + Chat", "description": "AI Website plus a chatbot trained on your business", "priceSpecification": [{"@type": "PriceSpecification", "price": 700, "priceCurrency": "USD", "name": "Setup"}, {"@type": "UnitPriceSpecification", "price": 149, "priceCurrency": "USD", "unitCode": "MON", "name": "Monthly"}]}, {"@type": "Offer", "name": "Growth bundle", "description": "Website, chat and one automation", "priceSpecification": [{"@type": "PriceSpecification", "price": 850, "priceCurrency": "USD", "name": "Setup"}, {"@type": "UnitPriceSpecification", "price": 199, "priceCurrency": "USD", "unitCode": "MON", "name": "Monthly"}]}, {"@type": "Offer", "name": "Add-on: one automation", "description": "One automation added to a Watch plan: missed-call text-back, quote follow-up or review requests", "priceSpecification": [{"@type": "PriceSpecification", "price": 300, "priceCurrency": "USD", "name": "Setup"}, {"@type": "UnitPriceSpecification", "price": 79, "priceCurrency": "USD", "unitCode": "MON", "name": "Monthly"}]}, {"@type": "Offer", "name": "Control", "description": "Growth bundle plus missed-call text-back, past-customer reactivation and review requests", "priceSpecification": [{"@type": "PriceSpecification", "price": 1000, "priceCurrency": "USD", "name": "Setup"}, {"@type": "UnitPriceSpecification", "price": 297, "priceCurrency": "USD", "unitCode": "MON", "name": "Monthly"}]}, {"@type": "Offer", "name": "Command", "description": "Control plus no-show reminders, Facebook and Instagram lead follow-up and review requests when an invoice is paid", "priceSpecification": [{"@type": "PriceSpecification", "price": 1250, "priceCurrency": "USD", "name": "Setup"}, {"@type": "UnitPriceSpecification", "price": 449, "priceCurrency": "USD", "unitCode": "MON", "name": "Monthly"}]}, {"@type": "Offer", "name": "OpsTower", "description": "Everything: Command plus emergency call routing, referral loop, custom pipeline and priority support (reply within 4 business hours)", "priceSpecification": [{"@type": "PriceSpecification", "price": 2000, "priceCurrency": "USD", "name": "Setup"}, {"@type": "UnitPriceSpecification", "price": 797, "priceCurrency": "USD", "unitCode": "MON", "name": "Monthly"}]}]}, "slogan": "We do it so you don't have to.", "@id": "https://opstower.ai/#org"}</script>
-<script type="application/ld+json">{"@context": "https://schema.org", "@type": "FAQPage", "mainEntity": [{"@type": "Question", "name": "Do I have to sign a long-term contract?", "acceptedAnswer": {"@type": "Answer", "text": "No. Work is scoped one piece at a time or as a package. You can start small and add more when the first piece is working."}}, {"@type": "Question", "name": "What does AI setup or a website cost?", "acceptedAnswer": {"@type": "Answer", "text": "Watch starts at $500 to set up and $99 a month for a website with hosting, changes and a monthly report, or $1,500 to own a site outright. Control is $1,000 + $297 a month, Command $1,250 + $449, and OpsTower, everything we do, $2,000 + $797. Month to month, and the price is set before any work starts."}}, {"@type": "Question", "name": "Do you work on-site or remotely?", "acceptedAnswer": {"@type": "Answer", "text": "Remote by default. On-site help is available for businesses across Tampa Bay."}}, {"@type": "Question", "name": "Which CRM and tools do you work with?", "acceptedAnswer": {"@type": "Answer", "text": "Whatever you already run. We set up AI around your current CRM, inbox, calendar and forms instead of asking you to switch."}}, {"@type": "Question", "name": "Do I own my website?", "acceptedAnswer": {"@type": "Answer", "text": "Yes. Your site runs on low-cost hosting under your own domain, and you own the files and the address, with no lock-in."}}, {"@type": "Question", "name": "How do payment and billing work?", "acceptedAnswer": {"@type": "Answer", "text": "Monthly plans: the setup fee to start, then month to month with no contract. Larger project work takes a 50% deposit to start, with the balance due on delivery. The scope and price are agreed before anything starts."}}]}</script>
 </head>
 <body>
-<a class="skip" href="#top">Skip to content</a>
+<svg width="0" height="0" style="position:absolute" aria-hidden="true">
+ <symbol id="mA" viewBox="0 0 64 64">
+  <g fill="none" stroke="var(--o)" stroke-width="2.4" stroke-linecap="round"><path d="M25.5 3.5Q22.5 8 25.5 12.5M38.5 3.5Q41.5 8 38.5 12.5"/><path d="M20.5 1Q15.5 8 20.5 15M43.5 1Q48.5 8 43.5 15" opacity=".55"/></g>
+  <circle cx="32" cy="8" r="4" fill="var(--o)"/>
+  <path d="M18 18h28l-4 11H22z" fill="currentColor"/><path d="M22.5 21h19l-1.2 3.6H23.7z" fill="var(--cut)"/>
+  <path d="M27 29h10l2.2 27H24.8z" fill="currentColor"/><rect x="16" y="57" width="32" height="4" rx="1" fill="currentColor"/>
+ </symbol>
+</svg>
 
-<header class="nav">
-  <div class="wrap">
-    <a href="/" class="logo" aria-label="OpsTower home">OpsTower<span>.</span></a>
-    <nav aria-label="Main" style="margin-left:auto"><ul class="links">
-      <li><a href="#ai-setup">AI services</a></li>
-      <li><a href="ai-ads.html">AI video ads</a></li>
-      <li><a href="photos.html">Marketing photos</a></li>
-      <li><a href="#websites">Websites</a></li>
-      <li><a href="revops.html">RevOps</a></li>
-      <li><a href="/imadeit/">I Made It</a></li>
-    </ul></nav>
-    <a href="start.html" class="btn btn-p">Start a project</a>
-    <button class="burger" type="button" aria-label="Open menu" aria-expanded="false" aria-controls="mnav"><svg width="22" height="22" viewBox="0 0 22 22" aria-hidden="true"><path d="M3 6h16M3 11h16M3 16h16" stroke="currentColor" stroke-width="2.2" stroke-linecap="round"/></svg></button>
+<a class="skip" href="#main">Skip to content</a>
+
+<header class="top"><div class="in">
+ <a class="logo" href="#top" aria-label="OpsTower home"><svg width="1.15em" height="1.15em" aria-hidden="true"><use href="#mA"/></svg><span>Ops<b>Tower</b></span></a>
+ <span class="status"><i class="dot"></i>Control Room online</span>
+ <nav><a href="#catch">What we catch</a><a href="#cost">Missed-call cost</a><a href="#towers">Packages</a><a href="#faq">Questions</a></nav>
+ <a class="btn go" href="#book">Book a 15-min call</a>
+</div></header>
+
+<main id="main">
+<section class="band hero" id="top"><div class="in">
+ <div>
+  <div class="kicker">Tampa Bay · roofing · plumbing · HVAC</div>
+  <h1>You're on the job. <span class="glow">We've got the phones.</span></h1>
+  <p class="lede">Miss a call and the customer gets a text back in seconds. Quotes get followed up. Finished jobs get a review request. You approve every message first. We do it so you don't have to.</p>
+  <div class="ctas"><a class="btn go" href="#book">Book a 15-minute call</a><a class="btn ghost" href="#cost">See what missed calls cost you</a></div>
+  <div class="trust"><span>Month to month</span><span>You approve every message</span><span>Set up for you</span></div>
+ </div>
+ <div class="hud console rise" aria-label="Example Control Room console. Times, numbers and messages are made up.">
+  <div class="head"><b><i class="dot"></i>Control Room</b><span class="ex" title="Times, numbers and messages are made up">Example</span></div>
+  <div class="radar">
+   <svg viewBox="0 0 300 300" aria-hidden="true">
+    <defs><radialGradient id="rg"><stop offset="0" stop-color="#FF5A36" stop-opacity=".55"/><stop offset="1" stop-color="#FF5A36" stop-opacity="0"/></radialGradient>
+    <linearGradient id="sw" x1="0" y1="0" x2="1" y2="0"><stop offset="0" stop-color="#FF5A36" stop-opacity="0"/><stop offset="1" stop-color="#FF5A36" stop-opacity=".55"/></linearGradient></defs>
+    <g fill="none" stroke="#9D8CFF"><circle cx="150" cy="150" r="140" opacity=".5"/><circle cx="150" cy="150" r="100" opacity=".35"/><circle cx="150" cy="150" r="60" opacity=".3"/><path d="M150 10V290M10 150H290" opacity=".2"/></g>
+    <g class="spinR" fill="none" stroke="#9D8CFF" stroke-width="3" opacity=".7"><path d="M150 4a146 146 0 0 1 103 43"/><path d="M296 150a146 146 0 0 1-43 103"/><path d="M150 296a146 146 0 0 1-103-43"/></g>
+    <path class="spin" d="M150 150L290 150A140 140 0 0 0 249 51Z" fill="url(#sw)"/>
+    <g id="blips"></g>
+    <circle cx="150" cy="150" r="26" fill="url(#rg)"/>
+    <g transform="translate(130 128) scale(.62)" style="color:#F2F3FA"><use href="#mA"/></g>
+   </svg>
   </div>
-  <nav class="mnav" id="mnav" aria-label="Menu" hidden>
-    <a href="#ai-setup">AI services</a><a href="ai-ads.html">AI video ads</a><a href="photos.html">Marketing photos</a><a href="#websites">Websites</a><a href="revops.html">RevOps</a><a href="/imadeit/">I Made It</a>
-    <a href="start.html" class="btn btn-p">Start a project</a>
-  </nav>
-</header>
-
-<main id="top" tabindex="-1">
-<!-- HERO: the chart -->
-<section class="hero" aria-labelledby="h1">
-  <div class="wrap">
-    <div class="hero-copy" id="hero-copy">
-      <p class="lbl tagline">We do it so you don't have to.</p>
-      <h1 id="h1"><span class="sr">Put AI to work on your follow-ups, bookings, reviews, inbox, scheduling and pipeline.</span><span aria-hidden="true">Put AI to work on your</span></h1>
-      <div class="flap" id="flap" aria-hidden="true"></div>
-      <p class="lede">Chatbots that answer customers, follow-ups that send themselves, and tools that finally talk to each other. We set up practical AI around how you already work, then train your team to use it.</p>
-      <div class="cta-row">
-        <a href="start.html?service=RevOps%20consulting" class="btn btn-p">Book a free AI setup call</a>
-        <a href="#ai-setup" class="btn btn-g">See what we set up</a>
-        <a href="#towers-h" class="btn btn-g">See the four towers</a>
-      </div>
-      <ul class="facts">
-        <li><svg viewBox="0 0 16 16" aria-hidden="true"><circle cx="8" cy="8" r="6" fill="none" stroke="currentColor" stroke-width="2"/><circle cx="8" cy="8" r="2" fill="currentColor"/></svg>15+ years building sales and ops systems</li>
-        <li><svg viewBox="0 0 16 16" aria-hidden="true"><circle cx="8" cy="8" r="6" fill="none" stroke="currentColor" stroke-width="2"/><circle cx="8" cy="8" r="2" fill="currentColor"/></svg>No long-term contracts</li>
-        <li><svg viewBox="0 0 16 16" aria-hidden="true"><circle cx="8" cy="8" r="6" fill="none" stroke="currentColor" stroke-width="2"/><circle cx="8" cy="8" r="2" fill="currentColor"/></svg>Remote, or on-site across Tampa Bay</li>
-      </ul>
-    </div>
+  <div class="feed" id="feed"></div>
+  <div class="meters">
+   <div class="meter"><strong id="m1">0</strong><small>calls caught</small><div class="barx"><i id="b1"></i></div></div>
+   <div class="meter"><strong id="m2">0</strong><small>texts sent</small><div class="barx"><i id="b2"></i></div></div>
+   <div class="meter"><strong id="m3">0</strong><small>jobs booked</small><div class="barx"><i id="b3"></i></div></div>
   </div>
-  <div class="hero-art" aria-hidden="true"><canvas id="chart"></canvas></div>
-</section>
+ </div>
+</div></section>
 
-<div class="voyage" id="voyage">
-<canvas id="sea" aria-hidden="true"></canvas>
-<svg id="route" aria-hidden="true" focusable="false"></svg>
+<section class="band" id="catch"><div class="in">
+ <span class="anc" id="what-we-build"></span><span class="anc" id="ai-setup"></span><span class="anc" id="websites"></span>
+ <div class="kicker">What we catch</div>
+ <h2>Every gap in your day, covered.</h2>
+ <p class="lede">Most small businesses don't lose work to competitors. They lose it in the gaps. Each of these runs on its own once it's set up.</p>
+ <div class="mods" id="mods"></div>
+ <div class="ctas"><a class="btn go" href="#book">Book a call to cover my gaps</a><a class="btn ghost" href="#towers">See the packages</a></div>
+</div></section>
 
-<!-- PROBLEM: a ship's log, without and with -->
-<section class="band" aria-labelledby="p-h">
-  <div class="wrap">
-    <h2 id="p-h" class="lbl">Sound familiar?</h2>
-    <p class="lede" style="color:var(--ink)">A usual day at a busy small business. Flip the switch to see the same day with the busywork handled.</p>
-    <div class="log" id="log">
-      <div class="log-top">
-        <span>Ship's log · a usual Tuesday</span>
-        <button class="sw" type="button" role="switch" aria-checked="false" id="sw"><span class="tr" aria-hidden="true"></span>With OpsTower</button>
-      </div>
-      <ol>
-        <li style="--n:0"><time>21:04</time><p class="ew"><span class="e">A customer asks about pricing on your website.</span></p><p class="o"><span class="o0">They hear back the next afternoon, if at all.</span><span class="o1">The chatbot answers and takes their details.</span></p></li>
-        <li style="--n:1"><time>09:10</time><p class="ew"><span class="e">Last week's quote still has no reply.</span></p><p class="o"><span class="o0">Nobody has chased it.</span><span class="o1">A follow-up went out on schedule.</span></p></li>
-        <li style="--n:2"><time>11:30</time><p class="ew"><span class="e">A job wraps up with a happy customer.</span></p><p class="o"><span class="o0">Nobody asks for a review.</span><span class="o1">A review request goes out on its own.</span></p></li>
-        <li style="--n:3"><time>13:45</time><p class="ew"><span class="e">The same customer details go into the CRM, the inbox and a spreadsheet.</span></p><p class="o"><span class="o0">Typed three times, by hand.</span><span class="o1">The form sends them to your CRM by itself.</span></p></li>
-        <li style="--n:4"><time>15:20</time><p class="ew"><span class="e">The fourth call today asking about your hours.</span></p><p class="o"><span class="o0">Someone stops what they're doing to answer.</span><span class="o1">Your hours are right on Google, and the chatbot answers too.</span></p></li>
-        <li style="--n:5"><time>17:00</time><p class="ew"><span class="e">Which AI tools would fix any of this?</span></p><p class="o"><span class="o0">Nobody has had a spare hour to find out.</span><span class="o1">Set up, connected, and your team trained to use it.</span></p></li>
-      </ol>
-    </div>
-    <p class="close">That's the work we take off your plate.</p>
+<section class="band calc" id="cost"><div class="in">
+ <div>
+  <div class="kicker">Missed-call cost</div>
+  <h2>What's walking out the door?</h2>
+  <p class="lede">Set the sliders to your numbers. Nothing is saved or sent.</p>
+  <div class="slider"><label for="sCalls">Calls you miss in a week <output id="oCalls"></output></label><input type="range" id="sCalls" min="1" max="40" value="6"></div>
+  <div class="slider"><label for="sRate">How many of those would have booked <output id="oRate"></output></label><input type="range" id="sRate" min="5" max="80" step="5" value="25"></div>
+  <div class="slider"><label for="sJob">Your profit on an average job <output id="oJob"></output></label><input type="range" id="sJob" min="100" max="5000" step="50" value="600"></div>
+ </div>
+ <div class="hud gauge rise" aria-live="polite">
+  <svg viewBox="0 0 300 172" aria-hidden="true">
+   <path d="M20 150A130 130 0 0 1 280 150" fill="none" stroke="#1B2160" stroke-width="18" stroke-linecap="round"/>
+   <path id="arc" d="M20 150A130 130 0 0 1 280 150" fill="none" stroke="#FF5A36" stroke-width="18" stroke-linecap="round" pathLength="100" stroke-dasharray="0 100" style="transition:stroke-dasharray .5s"/>
+   <g fill="#B4B8D6" font-family="IBM Plex Mono,monospace" font-size="12"><text x="12" y="170">$0</text><text x="288" y="170" text-anchor="end" id="gmax"></text></g>
+  </svg>
+  <div class="amt" id="risk">$0</div>
+  <div class="sub">work walking away each month</div>
+  <div class="cmp" id="cmp"></div>
+  <p class="verdict" id="verdict"></p>
+  <a class="btn go" href="#book" style="width:100%">Stop the leak: book a call</a>
+ </div>
+</div></section>
+
+<section class="band" id="towers"><div class="in">
+ <span class="anc" id="pricing"></span><span class="anc" id="plans"></span>
+ <div class="kicker">Packages</div>
+ <h2>The four towers.</h2>
+ <p class="lede">Each one includes everything below it and costs less than its parts. Month to month. Move up any time and pay only the setup difference.</p>
+ <div class="towers" id="towerCards"></div>
+ <div class="hud quiz rise">
+  <div><h3>Not sure? Three taps.</h3><p class="mute" style="margin:0">We'll point you at a tower. You can still talk it over on the call.</p><p class="answer" id="answer" aria-live="polite"></p></div>
+  <div id="quiz"></div>
+ </div>
+</div></section>
+
+<section class="band" style="padding-top:0"><div class="in">
+ <div class="kicker">How it works</div>
+ <h2>Up and running without you lifting a finger.</h2>
+ <div class="steps" id="steps"></div>
+</div></section>
+
+<section class="band" id="faq" style="padding-top:0"><div class="in" style="max-width:880px">
+ <div class="kicker">Questions</div>
+ <h2>What owners ask us.</h2>
+ <div id="faqs"></div>
+</div></section>
+
+<section class="band book" id="book"><div class="in">
+ <span class="anc" id="contact"></span>
+ <div>
+  <div class="kicker">Book a call</div>
+  <h2>Pick 15 minutes. We'll show you what we'd catch.</h2>
+  <p class="lede">No pitch deck. We look at where calls and quotes slip through for your business, and you decide from there.</p>
+  <p class="mute" style="margin-bottom:4px">Rather call?</p>
+  <div class="phone"><a href="tel:+18135863236">(813) 586-3236</a></div>
+  <p class="mute" style="margin-top:14px">Or email <a href="mailto:info@streakbizsolutions.com">info@streakbizsolutions.com</a></p>
+ </div>
+ <div class="hud cal" id="cal">
+  <h3 style="margin:0">Choose a day</h3>
+  <div class="days" id="days"></div>
+  <h3 style="margin:0 0 10px">Choose a time (Eastern)</h3>
+  <div class="slots" id="slots"></div>
+  <div class="bookact">
+   <a class="btn go" id="bookMail" href="mailto:info@streakbizsolutions.com?subject=Call%20request">Email us this time</a>
+   <a class="btn ghost" href="tel:+18135863236">Call (813) 586-3236</a>
   </div>
-</section>
-
-<!-- AI SERVICES: a chart legend that lights as the ship passes -->
-<section class="band" id="ai-setup" aria-labelledby="ai-h">
-  <div class="wrap">
-    <div class="svc-head">
-      <h2 id="ai-h">Practical AI for your business</h2>
-      <p class="lede">We set up AI tools that fit how you already work, connect them to the software you use, and train your team. Remote by default, with on-site help for Tampa Bay businesses. You get working systems, not a slide deck.</p>
-    </div>
-    <div class="xv" id="xv">
-      <div class="xv-in">
-        <div class="xv-fig" aria-hidden="true">
-          <div class="xv-stage" id="xv-stage"></div>
-          <svg class="xv-lines" id="xv-lines"></svg>
-          <ol class="xv-labels" id="xv-labels"></ol>
-        </div>
-        <p class="xv-cap" id="xv-cap" aria-hidden="true">Six parts, one system.</p>
-      </div>
-    </div>
-    <ul class="svc">
-      <li>
-        <svg viewBox="0 0 80 80" aria-hidden="true"><path d="M32 70h16l-3-40h-10z" fill="none" stroke="currentColor" stroke-width="3" stroke-linejoin="round"/><rect x="33" y="20" width="14" height="10" rx="2" fill="none" stroke="currentColor" stroke-width="3"/><path d="M40 12v8" stroke="currentColor" stroke-width="3"/><path d="M50 25l18-8M50 25l18 8M30 25l-18-8M30 25l-18 8" stroke="var(--mag)" stroke-width="3" stroke-linecap="round"/><path d="M24 70h32" stroke="currentColor" stroke-width="3" stroke-linecap="round"/></svg>
-        <div><h3>AI chatbots</h3><p>Answer customer questions on your website around the clock, capture leads, and hand off to your team when a person is needed.</p></div>
-        <div class="tag"><span class="chip">Answers at 9 p.m.</span><span class="chip">Captures the lead</span><span class="chip">Hands off to a person</span></div>
-      </li>
-      <li>
-        <svg viewBox="0 0 80 80" aria-hidden="true"><path d="M40 14l14 40H26z" fill="none" stroke="currentColor" stroke-width="3" stroke-linejoin="round"/><path d="M20 62q20 10 40 0" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round"/><circle cx="40" cy="40" r="5" fill="var(--mag)"/><path d="M60 24q6 6 0 12M66 20q10 10 0 20" fill="none" stroke="var(--mag)" stroke-width="3" stroke-linecap="round"/></svg>
-        <div><h3>Automated follow-ups</h3><p>Quote follow-ups, appointment reminders, and review requests that go out on time without anyone remembering to send them.</p></div>
-        <div class="tag"><span class="chip">Quotes</span><span class="chip">Reminders</span><span class="chip">Review requests</span></div>
-      </li>
-      <li>
-        <svg viewBox="0 0 80 80" aria-hidden="true"><path d="M26 70V12" stroke="currentColor" stroke-width="3" stroke-linecap="round"/><path d="M26 14h34l-8 12 8 12H26" fill="none" stroke="currentColor" stroke-width="3" stroke-linejoin="round"/><path d="M38 26l3 6 6 1-4.5 4 1 6-5.5-3-5.5 3 1-6-4.5-4 6-1z" fill="var(--mag)"/><path d="M16 70h22" stroke="currentColor" stroke-width="3" stroke-linecap="round"/></svg>
-        <div><h3>Google Business Profile management</h3><p>Review responses, regular posts, accurate hours and services, and a monthly report on how customers find you.</p></div>
-        <div class="tag"><span class="chip">Reviews answered</span><span class="chip">Regular posts</span><span class="chip">Monthly report</span></div>
-      </li>
-      <li>
-        <svg viewBox="0 0 80 80" aria-hidden="true"><circle cx="40" cy="40" r="26" fill="none" stroke="currentColor" stroke-width="3"/><path d="M40 18l6 22-6 22-6-22z" fill="none" stroke="currentColor" stroke-width="3" stroke-linejoin="round"/><path d="M40 18l6 22H34z" fill="var(--mag)"/><path d="M40 8v6M40 66v6M8 40h6M66 40h6" stroke="currentColor" stroke-width="3" stroke-linecap="round"/></svg>
-        <div><h3>AI training for your team</h3><p>Hands-on sessions so your people use AI for email, writing, and research safely and well.</p></div>
-        <div class="tag"><span class="chip">Hands-on</span><span class="chip">Email and writing</span><span class="chip">Safe use</span></div>
-      </li>
-      <li>
-        <svg viewBox="0 0 80 80" aria-hidden="true"><circle cx="16" cy="40" r="7" fill="none" stroke="currentColor" stroke-width="3"/><circle cx="64" cy="20" r="7" fill="none" stroke="currentColor" stroke-width="3"/><circle cx="64" cy="60" r="7" fill="none" stroke="currentColor" stroke-width="3"/><path d="M23 40c18 0 16-20 34-20M23 40c18 0 16 20 34 20" fill="none" stroke="var(--mag)" stroke-width="3" stroke-dasharray="5 5"/></svg>
-        <div><h3>Connect your tools</h3><p>Link AI to your CRM, inbox, calendar, and forms so information moves on its own instead of by copy and paste.</p></div>
-        <div class="tag"><span class="chip">CRM</span><span class="chip">Inbox</span><span class="chip">Calendar</span><span class="chip">Forms</span></div>
-      </li>
-      <li>
-        <svg viewBox="0 0 80 80" aria-hidden="true"><circle cx="40" cy="16" r="6" fill="none" stroke="currentColor" stroke-width="3"/><path d="M40 22v44M28 32h24" stroke="currentColor" stroke-width="3" stroke-linecap="round"/><path d="M16 46q2 20 24 20t24-20" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round"/><path d="M12 50l4-6 6 4M68 50l-4-6-6 4" fill="none" stroke="var(--mag)" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/></svg>
-        <div><h3>Support after launch</h3><p>We monitor, fix, and improve what we set up so it keeps working as your business changes.</p></div>
-        <div class="tag"><span class="chip">Monitoring</span><span class="chip">Fixes</span><span class="chip">Improvements</span></div>
-      </li>
-    </ul>
-  </div>
-</section>
-
-<!-- HOW IT WORKS: four waypoints -->
-<section class="band" aria-labelledby="how-h">
-  <div class="wrap">
-    <div class="svc-head">
-      <h2 id="how-h">From the first call to running on its own</h2>
-      <p class="lede">Every engagement starts with a conversation. We shape the work around where your hours go, one piece at a time or as a package.</p>
-    </div>
-    <pre class="term" id="term" aria-hidden="true"></pre>
-    <ol class="wps">
-      <li><span class="n" aria-hidden="true">1</span><span class="when">Free</span><h3>Talk it through</h3><p>A call about where the hours go: the questions your team answers all day, the follow-ups that slip, the tools that don't talk to each other.</p></li>
-      <li><span class="n" aria-hidden="true">2</span><span class="when">Before any work starts</span><h3>Agree on the plan</h3><p>We scope the work together and settle the price before anything starts. No long-term contract.</p></li>
-      <li><span class="n" aria-hidden="true">3</span><span class="when">Around your tools</span><h3>Build and connect</h3><p>We set up the AI around how you already work and connect it to the software you use. Remote by default, on-site across Tampa Bay.</p></li>
-      <li><span class="n" aria-hidden="true">4</span><span class="when">And after</span><h3>Train and support</h3><p>Hands-on training so your team uses it well, then we monitor, fix and improve it as your business changes.</p></li>
-    </ol>
-  </div>
-</section>
-
-<!-- WEBSITES: before/after -->
-<section class="band" id="websites" aria-labelledby="web-h">
-  <div class="wrap">
-    <div class="svc-head">
-      <h2 id="web-h">Websites that turn visitors into bookings</h2>
-      <p class="lede">Custom sites for small businesses, rentals and venues, built to load fast, look right on a phone and turn visitors into calls and bookings. Want a chatbot or automatic follow-ups on it? We build those in too.</p>
-    </div>
-    <div class="ba-wrap">
-      <div class="chrome" aria-hidden="true"><i></i><i></i><i></i><span>tampa-dads-meetup.tampadads.workers.dev</span></div>
-      <div class="ba" id="ba" style="--pos:50%">
-        <div class="ba-pane ba-after" aria-hidden="true">
-          <img src="images/tampa-dads-after.jpg" alt="" width="1376" height="774" loading="lazy" decoding="async">
-        </div>
-        <div class="ba-pane ba-before" aria-hidden="true">
-          <div class="f-top"><b>Dads group</b><span>94K members</span><span class="f-search">Search this group</span></div>
-          <div class="f-feed">
-            <div class="f-post"><div class="f-who"><i></i><b>Member</b><span>3 d</span></div><p>Anyone in Tampa want to grab a beer this week?? Comment below</p><div class="f-meta">2 comments</div></div>
-            <div class="f-post"><div class="f-who"><i></i><b>Member</b><span>5 d</span></div><p>poker at my place friday, who's in? DM me for the address</p><div class="f-meta">7 comments · <u>View more comments</u></div></div>
-            <div class="f-post"><div class="f-who"><i></i><b>Member</b><span>1 w</span></div><p>Was the fishing trip saturday or sunday? Can't find the post</p><div class="f-meta">1 comment</div></div>
-            <div class="f-new">↑ 186 new posts</div>
-          </div>
-        </div>
-        <div class="ba-line"><button class="ba-handle" type="button" role="slider" aria-label="Compare the old and new website" aria-valuemin="0" aria-valuemax="100" aria-valuenow="50" aria-valuetext="50% old site"><span aria-hidden="true">‹</span><span aria-hidden="true">›</span></button></div>
-        <span class="ba-tag ba-tag-l">Before</span><span class="ba-tag ba-tag-r">After</span>
-      </div>
-      <p class="ba-cap">Drag or use the arrow keys to compare. Tampa Dads Meetups: meetups that used to get buried in a busy group feed now have a site of their own. <a href="https://tampa-dads-meetup.tampadads.workers.dev/" target="_blank" rel="noopener">Visit the live site</a></p>
-    </div>
-    <div class="grid3">
-      <div><h3>Small-business websites</h3><p>A fast, phone-friendly site built around your services, your area and how customers reach you. Designed for your business, not pulled from a template.</p></div>
-      <div><h3>Booking and availability sites</h3><p>Direct-booking pages with a live availability calendar for rentals, venues and appointments, so customers book with you instead of through a marketplace.</p></div>
-      <div><h3>Event and venue sites</h3><p>Show off the space, the packages and the details people ask about, with an inquiry form that lands in your inbox.</p></div>
-      <div><h3>Service menus and quote requests</h3><p>A clear menu of what you offer and a request-a-quote form that collects the details you need before you call back.</p></div>
-      <div><h3>Hosting and a domain you own</h3><p>We set your site up on low-cost hosting under your own domain. You own the files and the address, with no lock-in.</p></div>
-      <div><h3>Updates when you need them</h3><p>New photos, prices or services when things change, plus a check that forms and links still work.</p></div>
-    </div>
-    <div class="plans towers" aria-labelledby="towers-h">
-      <h3 id="towers-h">The four towers</h3>
-      <p class="plans-sub">Each tower includes everything in the one before it. Month to month at every level, no contract. You approve every message before it goes live.</p>
-      <div class="plan-row">
-        <div class="plan"><h4>Watch</h4><p class="plan-p">from <b>$500</b> setup + <b>$99</b>/mo</p><p>Your website, with chat and one automation as you grow. Plans below.</p></div>
-        <div class="plan"><h4>Control</h4><p class="plan-p"><b>$1,000</b> setup + <b>$297</b>/mo</p><p>Website, chat and follow-up, plus a text back to every missed call, messages that bring past customers back, and review requests.</p></div>
-        <div class="plan"><h4>Command</h4><p class="plan-p"><b>$1,250</b> setup + <b>$449</b>/mo</p><p>Everything in Control, plus no-show reminders, fast follow-up on leads from your Facebook and Instagram ads, and review requests sent when an invoice is paid.</p></div>
-        <div class="plan"><h4>OpsTower</h4><p class="plan-p"><b>$2,000</b> setup + <b>$797</b>/mo</p><p>Everything we do. Command, plus emergency calls sent straight to your phone, a referral loop, a pipeline built for your business, and priority support: a reply within 4 business hours.</p></div>
-      </div>
-      <p class="plans-sub">Moving up a tower? You pay only the difference in setup.</p>
-      <p style="margin-top:16px"><a href="start.html?service=RevOps%20consulting" class="btn btn-p">Pick my tower</a> <a href="tel:+18135863236" class="btn btn-g">Call (813) 586-3236</a></p>
-    </div>
-    <div class="plans" aria-labelledby="plans-h">
-      <h3 id="plans-h">Watch: the first tower</h3>
-      <p class="plans-sub">Your website and front desk, watched for you. Month to month, no contract. Live in about two weeks.</p>
-      <div class="plan-row">
-        <div class="plan"><h4>AI Website</h4><p class="plan-p"><b>$500</b> setup + <b>$99</b>/mo</p><p>Up to 5 pages, built for phones, hosting, Google-ready, contact form to your inbox, small changes and a monthly one-page report.</p></div>
-        <div class="plan"><h4>AI Website + Chat</h4><p class="plan-p"><b>$700</b> setup + <b>$149</b>/mo</p><p>Everything in AI Website, plus a chatbot trained on your business that answers questions and sends you the leads.</p></div>
-        <div class="plan"><h4>Growth bundle</h4><p class="plan-p"><b>$850</b> setup + <b>$199</b>/mo</p><p>Website, chat and one automation, such as a text back to every call you miss.</p></div>
-        <div class="plan"><h4>Add-on: one automation</h4><p class="plan-p"><b>$300</b> setup + <b>$79</b>/mo</p><p>Add one automation to any Watch plan: missed-call text-back, quote follow-up or review requests. Tool costs included.</p></div>
-      </div>
-      <p class="plans-sub">Rather own it outright? A website is $1,500 once, with optional care for $49/mo.</p>
-      <p style="margin-top:16px"><a href="start.html?service=Website" class="btn btn-p">Start my website</a> <a href="tel:+18135863236" class="btn btn-g">Call (813) 586-3236</a></p>
-    </div>
-    <div class="examples">
-      <a class="ex" href="https://tampa-dads-meetup.tampadads.workers.dev/" target="_blank" rel="noopener">Tampa Dads Meetups <span>Meetup listings for local dads</span></a>
-      <a class="ex" href="https://yakinventures.com" target="_blank" rel="noopener">Yakinventures <span>Kayak and paddleboard rentals</span></a>
-      <a class="ex" href="https://opstower.ai/">OpsTower <span>This site</span></a>
-      <a href="start.html?service=Website" class="btn btn-p">Talk about a website</a>
-      <p>Need a personal website for your career instead? <a href="/imadeit/">See I Made It</a>.</p>
-    </div>
-  </div>
-</section>
-
-<!-- REVOPS: a quiet pointer to its own page -->
-<section class="rv-strip" aria-labelledby="rv-h">
-  <div class="wrap">
-    <div class="rv-in">
-      <p><b id="rv-h">Run revenue operations?</b> We build dashboards, integrations and automations for RevOps teams, and take on fractional RevOps case by case.</p>
-      <a href="revops.html" class="rv-link">RevOps tools <span aria-hidden="true">→</span></a>
-    </div>
-  </div>
-</section>
-
-<!-- FAQ: open questions -->
-<section class="band" aria-labelledby="faq-h">
-  <div class="wrap">
-    <h2 id="faq-h">Questions people ask first</h2>
-    <div class="qa">
-      <div><h3>Do I have to sign a long-term contract?</h3><p>No. Work is scoped one piece at a time or as a package. You can start small and add more when the first piece is working.</p></div>
-      <div><h3>What does AI setup or a website cost?</h3><p>Watch starts at $500 to set up and $99 a month for a website with hosting, changes and a monthly report, or $1,500 to own a site outright. Control is $1,000 + $297 a month, Command $1,250 + $449, and OpsTower, everything we do, $2,000 + $797. Month to month, and the price is set before any work starts.</p></div>
-      <div><h3>Do you work on-site or remotely?</h3><p>Remote by default. On-site help is available for businesses across Tampa Bay.</p></div>
-      <div><h3>Which CRM and tools do you work with?</h3><p>Whatever you already run. We set up AI around your current CRM, inbox, calendar and forms instead of asking you to switch.</p></div>
-      <div><h3>Do I own my website?</h3><p>Yes. Your site runs on low-cost hosting under your own domain, and you own the files and the address, with no lock-in.</p></div>
-      <div><h3>How do payment and billing work?</h3><p>Monthly plans: the setup fee to start, then month to month with no contract. Larger project work takes a 50% deposit to start, with the balance due on delivery. The scope and price are agreed before anything starts.</p></div>
-    </div>
-  </div>
-</section>
-
-<!-- CONTACT: the berth where the course ends -->
-<section class="band" id="contact" aria-labelledby="c-h">
-  <div class="wrap">
-    <div class="berth">
-      <canvas id="beam" aria-hidden="true"></canvas>
-      <h2 id="c-h">Let's put AI to work for you</h2>
-      <p class="lede">Tell us where the hours are going and we'll shape the work around it, one piece at a time or as a package. No long-term commitment required.</p>
-      <div class="cta-row">
-        <a href="start.html" class="btn btn-p">Start a project</a>
-        <a href="tel:+18135863236" class="btn btn-g">Call (813) 586-3236</a>
-        <a href="sms:+18135863236" class="btn btn-g">Text us</a>
-      </div>
-      <p class="direct">Or email <a href="mailto:hello@opstower.ai" id="addr">hello@opstower.ai</a> <button type="button" class="copy" data-copy="hello@opstower.ai">Copy address</button><span class="sr" role="status" id="copied"></span></p>
-    </div>
-  </div>
-</section>
-</div>
+  <p class="conf" id="conf" aria-live="polite">Pick a day and time. The email opens with them filled in, and we reply to confirm.</p>
+ </div>
+</div></section>
 </main>
 
-<footer>
-  <div class="wrap foot">
-    <div>
-      <a href="/" class="logo">OpsTower<span>.</span></a>
-      <p style="margin-top:8px">AI setup, websites, AI video ads, marketing photos and tools for RevOps teams. Tampa, FL. © 2026 OpsTower.</p>
-    </div>
-    <nav aria-label="Footer">
-      <a href="#ai-setup">AI services</a><a href="ai-ads.html">AI video ads</a><a href="photos.html">Marketing photos</a><a href="#websites">Websites</a><a href="revops.html">RevOps</a><a href="/imadeit/">I Made It</a><a href="privacy.html">Privacy</a><a href="https://pagespeed.web.dev/analysis?url=https%3A%2F%2Fopstower.ai%2F" target="_blank" rel="noopener">Test this site's speed</a>
-    </nav>
-  </div>
-</footer>
+<footer class="band" style="padding-block:32px"><div class="in">
+ <div class="meta">
+  <a class="logo" href="#top" style="font-size:20px" aria-label="OpsTower home"><svg width="1.15em" height="1.15em" aria-hidden="true"><use href="#mA"/></svg><span>Ops<b>Tower</b></span></a>
+  <span>We do it so you don't have to. · Tampa Bay, FL · <a href="tel:+18135863236">(813) 586-3236</a></span>
+ </div>
+ <nav class="fnav" aria-label="More from OpsTower">
+  <a href="start.html">Start a project</a><a href="google-profile/">Google Profile care</a><a href="ai-ads.html">AI video ads</a><a href="photos.html">Marketing photos</a><a href="revops.html">RevOps consulting</a><a href="foundations/">The book</a><a href="imadeit/">I Made It</a><a href="privacy.html">Privacy</a>
+ </nav>
+</div></footer>
 
-<!-- phone book bar -->
-<div class="bar" id="bar">
-  <a href="start.html" class="btn btn-p">Start a project</a>
-  <a href="tel:+18135863236" class="btn btn-g" aria-label="Call (813) 586-3236">Call</a>
-</div>
+<div class="mcta"><a class="btn go" href="#book">Book a call</a><a class="btn ghost" href="#cost">Missed-call cost</a></div>
 
-
-<script>
-{
-document.documentElement.classList.add('js');
-const reduce = matchMedia('(prefers-reduced-motion: reduce)').matches;
-const fine = matchMedia('(hover: hover) and (pointer: fine)').matches;
-const $ = (s, r = document) => r.querySelector(s);
-const $$ = (s, r = document) => [...r.querySelectorAll(s)];
-
-/* ---------- phone menu: drops down under the bar ---------- */
-const burger = $('.burger'), mnav = $('#mnav');
-const setMenu = open => { burger.setAttribute('aria-expanded', open); burger.setAttribute('aria-label', open ? 'Close menu' : 'Open menu'); mnav.hidden = !open; };
-burger.addEventListener('click', () => setMenu(mnav.hidden));
-mnav.addEventListener('click', e => { if (e.target.closest('a')) setMenu(false); });
-addEventListener('keydown', e => { if (e.key === 'Escape' && !mnav.hidden) { setMenu(false); burger.focus(); } });
-matchMedia('(min-width: 901px)').addEventListener('change', e => { if (e.matches) setMenu(false); });
-
-/* ---------- copy the email address: the button itself says it worked ---------- */
-document.addEventListener('click', e => {
-  const c = e.target.closest('[data-copy]'); if (!c) return;
-  const label = c.dataset.label || (c.dataset.label = c.textContent), live = $('#copied');
-  const show = msg => { c.textContent = msg; live.textContent = msg; clearTimeout(c._t); c._t = setTimeout(() => { c.textContent = label; live.textContent = ''; }, 2400); };
-  const fail = () => { getSelection().selectAllChildren($('#addr')); show('Selected, copy it'); };
-  try { navigator.clipboard.writeText(c.dataset.copy).then(() => show('Copied'), fail); } catch (err) { fail(); }
-});
-
-/* ---------- nav: the dashed line sits under the section you're in ---------- */
-const navLinks = $$('.links a[href^="#"]');
-const spy = new IntersectionObserver(es => es.forEach(e => { if (!e.isIntersecting) return;
-  navLinks.forEach(a => a.hash === '#' + e.target.id ? a.setAttribute('aria-current', 'location') : a.removeAttribute('aria-current')); }), { rootMargin: '-45% 0px -50% 0px' });
-$$('#voyage > section').forEach(sec => spy.observe(sec));
-
-/* ---------- split-flap headline ---------- */
-const flap = $('#flap'), words = ['FOLLOW-UPS', 'BOOKINGS', 'REVIEWS', 'INBOX', 'SCHEDULING', 'PIPELINE'], N = 10, ABC = ' ABCDEFGHIJKLMNOPQRSTUVWXYZ-';
-const cells = Array.from({ length: N }, () => { const i = document.createElement('i'); flap.append(i); return i; });
-const pad = w => (w + ' '.repeat(N)).slice(0, N);
-pad(words[0]).split('').forEach((c, k) => cells[k].textContent = c);
-let wi = 0, heroVis = true;
-function flipTo(w) {
-  pad(w).split('').forEach((target, k) => {
-    let cur = ABC.indexOf(cells[k].textContent || ' '); const goal = ABC.indexOf(target), steps = (goal - cur + ABC.length) % ABC.length;
-    if (!steps) return;
-    const jump = Math.max(1, Math.ceil(steps / 7)); let n = 0;
-    setTimeout(function tick() {
-      n += jump; cur = n >= steps ? goal : (cur + jump) % ABC.length;
-      cells[k].textContent = ABC[cur]; cells[k].classList.remove('f'); void cells[k].offsetWidth; cells[k].classList.add('f');
-      if (cur !== goal) setTimeout(tick, 70);
-    }, k * 45);
-  });
-}
-if (!reduce) setInterval(() => { if (heroVis && !document.hidden) { wi = (wi + 1) % words.length; flipTo(words[wi]); } }, 3000);
-
-/* ---------- hero chart: dithered coast, soundings, stippled compass rose, self-drawing course ---------- */
-const cv = $('#chart'), hero = $('.hero'), copyEl = $('#hero-copy');
-let ctx, W, H, dpr, base, sound = [], course = [], courseLen = 0, prog = reduce ? 1 : 0, ptr = null, active = 0, raf = 0, wide = false, C = {};
-let seed = 7; const rnd = () => (seed = seed * 16807 % 2147483647) / 2147483647;
-const hash = (x, y) => { const s = Math.sin(x * 127.1 + y * 311.7) * 43758.5453; return s - Math.floor(s); };
-const sm = t => t * t * (3 - 2 * t);
-function vnoise(x, y) { const xi = Math.floor(x), yi = Math.floor(y), u = sm(x - xi), v = sm(y - yi);
-  const a = hash(xi, yi), b = hash(xi + 1, yi), c = hash(xi, yi + 1), d = hash(xi + 1, yi + 1); return a + (b - a) * u + (c - a) * v + (a - b - c + d) * u * v; }
-function fbm(x, y) { let s = 0, a = .5, f = 1; for (let o = 0; o < 4; o++) { s += a * vnoise(x * f, y * f); f *= 2.03; a *= .5; } return s / .9375; }
-function elev(x, y) { const nx = x / W, ny = y / H, n = fbm(x / 230 + 3.1, y / 230 + 7.7) - .5;
-  const bias = wide ? (nx - .66) * 2.6 + Math.max(0, ny - .72) * .9 - Math.max(0, .2 - ny) * .3 : (nx - .7) * 2.4 + Math.max(0, .25 - ny) * .8;
-  return n * 1.05 + bias * .55; }
-function resolve(v) { const p = document.createElement('i'); p.style.color = `var(${v})`; document.body.append(p); const c = getComputedStyle(p).color; p.remove(); return c; }
-const B4 = [0, 8, 2, 10, 12, 4, 14, 6, 3, 11, 1, 9, 15, 7, 13, 5];
-function build() {
-  wide = innerWidth >= 900;
-  W = cv.clientWidth; H = cv.clientHeight; if (!W || !H) return;
-  dpr = Math.min(2, devicePixelRatio || 1);
-  cv.width = Math.round(W * dpr); cv.height = Math.round(H * dpr); ctx = cv.getContext('2d');
-  C = { paper: resolve('--paper'), water: resolve('--water'), water2: resolve('--water2'), land: resolve('--land'), ink: resolve('--ink'), ink2: resolve('--ink2'), mag: resolve('--mag') };
-  /* the coast, water bands and dither are written straight into pixels (fast on phones), at 1x or 2x */
-  const k = dpr >= 1.5 ? 2 : 1, BW = W * k, BH = H * k;
-  base = document.createElement('canvas'); base.width = BW; base.height = BH;
-  const b = base.getContext('2d');
-  const probe = document.createElement('canvas').getContext('2d', { willReadFrequently: true });
-  const rgb = c => { probe.clearRect(0, 0, 1, 1); probe.fillStyle = c; probe.fillRect(0, 0, 1, 1); return probe.getImageData(0, 0, 1, 1).data; };
-  const PX = { paper: rgb(C.paper), water: rgb(C.water), water2: rgb(C.water2), land: rgb(C.land), ink: rgb(C.ink), ink2: rgb(C.ink2) };
-  const img = b.createImageData(BW, BH), px = img.data;
-  const box = (x, y, w, h, c) => { const x1 = Math.min(BW, x + w), y1 = Math.min(BH, y + h);
-    for (let yy = y; yy < y1; yy++) { let o = (yy * BW + x) * 4; for (let xx = x; xx < x1; xx++, o += 4) { px[o] = c[0]; px[o + 1] = c[1]; px[o + 2] = c[2]; px[o + 3] = 255; } } };
-  const cs = 3, q = cs * k, cols = Math.ceil(W / cs), rows = Math.ceil(H / cs), E = new Float32Array(cols * rows);
-  for (let j = 0; j < rows; j++) for (let i = 0; i < cols; i++) E[j * cols + i] = elev(i * cs, j * cs);
-  const band = e => e > 0 ? 3 : e > -.07 ? 2 : e > -.16 ? 1 : 0, fills = [PX.paper, PX.water, PX.water2, PX.land];
-  for (let j = 0; j < rows; j++) for (let i = 0; i < cols; i++) {
-    const e = E[j * cols + i], kk = band(e), X = i * q, Y = j * q;
-    const r = i + 1 < cols ? band(E[j * cols + i + 1]) : kk, d = j + 1 < rows ? band(E[(j + 1) * cols + i]) : kk, edge = r !== kk || d !== kk;
-    if (edge && Math.max(r, d, kk) === 3) { box(X, Y, q, q, PX.ink); continue; } /* the coastline */
-    box(X, Y, q, q, fills[kk]);
-    if (kk === 3) { const shade = Math.min(1, e * 2.2) * .75 + .08; /* 1-bit ordered dither of the land's relief */
-      if (shade * 16 > B4[(j & 3) * 4 + (i & 3)]) box(X + (k - 1), Y + (k - 1), 2 * k - (k - 1), 2 * k - (k - 1), PX.ink2); }
-    else if (edge && (i + j) % 3 === 0) box(X + k, Y + k, k, k, PX.ink2); /* dotted depth contour */
-  }
-  b.putImageData(img, 0, 0); b.setTransform(k, 0, 0, k, 0, 0);
-  const isLand = (x, y) => elev(x, y) > 0;
-  /* keep-out box: the copy, so soundings never sit under words */
-  const cr = copyEl.getBoundingClientRect(), hr = cv.getBoundingClientRect();
-  const ko = wide ? { x0: cr.left - hr.left - 24, y0: cr.top - hr.top - 24, x1: cr.right - hr.left + 24, y1: cr.bottom - hr.top + 16 } : { x0: -1, y0: -1, x1: -1, y1: -1 };
-  const inKO = (x, y) => x > ko.x0 && x < ko.x1 && y > ko.y0 && y < ko.y1;
-  /* stippled compass rose */
-  seed = 11;
-  const rr0 = Math.min(W, H) * .11, rc = wide ? { x: Math.max(ko.x1 + rr0 * 1.6, W * .5), y: H * .3, r: rr0 } : { x: W * .24, y: H * .32, r: Math.min(W, H) * .2 };
-  let rose = false;
-  if (!isLand(rc.x, rc.y) && !isLand(rc.x + rc.r, rc.y)) {
-    rose = true; b.fillStyle = C.ink;
-    const L = [1, .5, .95, .5, .95, .5, .95, .5], waist = .11;
-    for (let n = 0; n < (wide ? 2600 : 1500); n++) {
-      const a = rnd() * Math.PI * 2, d = Math.sqrt(rnd()) * rc.r;
-      const deg = (a * 180 / Math.PI + 90 + 360) % 360, seg = Math.floor(deg / 45), t = (deg % 45) / 45;
-      const R = (t < .5 ? L[seg] + (waist - L[seg]) * t * 2 : waist + (L[(seg + 1) % 8] - waist) * (t - .5) * 2) * rc.r;
-      if (d < R && (t < .5 || rnd() < .22)) b.fillRect(rc.x + Math.cos(a) * d, rc.y + Math.sin(a) * d, 1.2, 1.2);
-    }
-    for (let n = 0; n < 900; n++) { const a = rnd() * Math.PI * 2, rr = rc.r * (1.06 + rnd() * .05); b.fillRect(rc.x + Math.cos(a) * rr, rc.y + Math.sin(a) * rr, 1.1, 1.1); }
-    b.globalAlpha = .7;
-    for (let k = 0; k < 72; k++) { const a = k / 72 * Math.PI * 2, r1 = rc.r * 1.15, r2 = rc.r * (k % 9 === 0 ? 1.27 : 1.2); b.fillRect(rc.x + Math.cos(a) * r1, rc.y + Math.sin(a) * r1, 1.2, 1.2); b.fillRect(rc.x + Math.cos(a) * r2, rc.y + Math.sin(a) * r2, 1.2, 1.2); }
-    b.globalAlpha = 1;
-    b.font = `700 ${Math.round(rc.r * .2 + 6)}px "Inter", system-ui, sans-serif`; b.textAlign = 'center'; b.textBaseline = 'alphabetic'; b.fillText('N', rc.x, rc.y - rc.r * 1.36);
-  }
-  /* soundings: depth numbers scattered through the water */
-  sound = []; seed = 5; const step = wide ? 50 : 40;
-  for (let y = step * .6; y < H - 10; y += step) for (let x = step * .5; x < W - 10; x += step) {
-    const px = x + (rnd() - .5) * step * .7, py = y + (rnd() - .5) * step * .7, e = elev(px, py);
-    if (e > -.03 || inKO(px, py) || (rose && Math.hypot(px - rc.x, py - rc.y) < rc.r * 1.5)) continue;
-    sound.push({ x: px, y: py, v: String(Math.max(2, Math.round(-e * 64))), s: 0 });
-  }
-  /* course: from open water to a harbour on the coast */
-  const P = wide ? [[.05, .9], [.24, .86], [.42, .78], [.55, .62], [.62, .45]] : [[.06, .92], [.3, .84], [.5, .7], [.6, .55], [.66, .42]];
-  const pts = P.map(([x, y], idx) => { let X = x * W; const Y = y * H; while (isLand(X, Y) && X > 20) X -= 8; if (idx === P.length - 1) { while (!isLand(X + 10, Y) && X < W - 30) X += 6; } return [X, Y]; });
-  course = [];
-  for (let s = 0; s < pts.length - 1; s++) { const p0 = pts[Math.max(0, s - 1)], p1 = pts[s], p2 = pts[s + 1], p3 = pts[Math.min(pts.length - 1, s + 2)];
-    for (let t = 0; t < 1; t += .04) { const t2 = t * t, t3 = t2 * t, cr2 = (a, b, c, d) => .5 * (2 * b + (-a + c) * t + (2 * a - 5 * b + 4 * c - d) * t2 + (-a + 3 * b - 3 * c + d) * t3);
-      course.push([cr2(p0[0], p1[0], p2[0], p3[0]), cr2(p0[1], p1[1], p2[1], p3[1])]); } }
-  course.push(pts[pts.length - 1]); course.wps = pts;
-  courseLen = 0; for (let k = 1; k < course.length; k++) courseLen += Math.hypot(course[k][0] - course[k - 1][0], course[k][1] - course[k - 1][1]);
-  draw();
-}
-const GL = '0123456789';
-function draw() {
-  if (!ctx || !base) return false;
-  ctx.setTransform(dpr, 0, 0, dpr, 0, 0); ctx.imageSmoothingEnabled = false; ctx.drawImage(base, 0, 0, W, H); ctx.imageSmoothingEnabled = true;
-  ctx.font = `500 ${wide ? 12 : 11}px "IBM Plex Mono", ui-monospace, monospace`; ctx.textAlign = 'center'; ctx.textBaseline = 'middle'; ctx.fillStyle = C.ink2;
-  let busy = false; const moving = ptr && performance.now() - active < 100;
-  for (const s of sound) {
-    let dx = 0, dy = 0, txt = s.v;
-    if (ptr) { const d = Math.hypot(s.x - ptr.x, s.y - ptr.y); if (d < 110) { const f = 1 - d / 110; dx = (s.x - ptr.x) / (d || 1) * f * 14; dy = (s.y - ptr.y) / (d || 1) * f * 14; if (moving) s.s = 6; } }
-    if (s.s > 0) { s.s--; busy = true; txt = s.v.split('').map(() => GL[(Math.random() * 10) | 0]).join(''); }
-    ctx.globalAlpha = s.s ? .95 : .6; ctx.fillText(txt, s.x + dx, s.y + dy);
-  }
-  ctx.globalAlpha = 1;
-  /* the course */
-  const want = courseLen * prog; let acc = 0, tip = course[0];
-  ctx.strokeStyle = C.mag; ctx.lineWidth = wide ? 3 : 2.5; ctx.setLineDash([10, 7]); ctx.lineCap = 'round'; ctx.beginPath(); ctx.moveTo(course[0][0], course[0][1]);
-  for (let k = 1; k < course.length; k++) { const seg = Math.hypot(course[k][0] - course[k - 1][0], course[k][1] - course[k - 1][1]);
-    if (acc + seg >= want) { const f = (want - acc) / seg; tip = [course[k - 1][0] + (course[k][0] - course[k - 1][0]) * f, course[k - 1][1] + (course[k][1] - course[k - 1][1]) * f]; ctx.lineTo(tip[0], tip[1]); break; }
-    acc += seg; ctx.lineTo(course[k][0], course[k][1]); tip = course[k]; }
-  ctx.stroke(); ctx.setLineDash([]);
-  const wps = course.wps, labF = `600 ${wide ? 14 : 13}px "Inter", system-ui, sans-serif`;
-  wps.forEach((p, k) => { const at = courseLen * (k / (wps.length - 1)); if (k && want + 1 < at * .98) return;
-    const last = k === wps.length - 1;
-    ctx.fillStyle = C.paper; ctx.strokeStyle = C.mag; ctx.lineWidth = 2.5; ctx.beginPath(); ctx.arc(p[0], p[1], last ? 9 : 6, 0, 7); ctx.fill(); ctx.stroke();
-    if (last) { ctx.fillStyle = C.mag; ctx.beginPath(); ctx.arc(p[0], p[1], 3.5, 0, 7); ctx.fill(); } });
-  const label = (t, p, dx, dy, al) => { ctx.font = labF; ctx.textAlign = al; ctx.textBaseline = 'middle'; ctx.lineWidth = 5; ctx.strokeStyle = C.paper; ctx.lineJoin = 'round'; ctx.strokeText(t, p[0] + dx, p[1] + dy); ctx.fillStyle = C.ink; ctx.fillText(t, p[0] + dx, p[1] + dy); };
-  label('Today', wps[0], 14, -16, 'left');
-  if (prog > .97) label('Handled', wps[wps.length - 1], -16, -20, 'right');
-  if (prog < 1) { ctx.fillStyle = C.mag; ctx.beginPath(); ctx.arc(tip[0], tip[1], 5, 0, 7); ctx.fill(); }
-  return busy;
-}
-let t0 = 0;
-function loop(t) { raf = 0;
-  if (prog < 1) { if (!t0) t0 = t; const lin = Math.min(1, (t - t0) / 2200); prog = 1 - (1 - lin) ** 3; }
-  const busy = draw();
-  if (prog < 1 || busy || (ptr && performance.now() - active < 600)) raf = requestAnimationFrame(loop);
-}
-const kick = () => { if (!raf && !reduce && heroVis) raf = requestAnimationFrame(loop); };
-let rT, lastW = cv.clientWidth, lastH = cv.clientHeight;
-const rebuild = force => { clearTimeout(rT); rT = setTimeout(() => { if (!force && cv.clientWidth === lastW && Math.abs(cv.clientHeight - lastH) < 80) return; lastW = cv.clientWidth; lastH = cv.clientHeight; build(); kick(); }, 150); };
-(document.fonts && document.fonts.ready ? document.fonts.ready : Promise.resolve()).then(() => { clearTimeout(rT); lastW = cv.clientWidth; lastH = cv.clientHeight; build(); kick(); });
-new ResizeObserver(() => rebuild(false)).observe(cv);
-matchMedia('(prefers-color-scheme: dark)').addEventListener('change', () => rebuild(true));
-new MutationObserver(() => rebuild(true)).observe(document.documentElement, { attributes: true, attributeFilter: ['data-theme'] });
-new IntersectionObserver(es => { heroVis = es[0].isIntersecting; if (heroVis) kick(); }).observe(hero);
-if (fine && !reduce) {
-  hero.addEventListener('pointermove', e => { const r = cv.getBoundingClientRect(); ptr = { x: e.clientX - r.left, y: e.clientY - r.top }; active = performance.now(); kick(); });
-  hero.addEventListener('pointerleave', () => { ptr = null; });
-}
-
-/* ---------- ship's log: without / with OpsTower ---------- */
-const sw = $('#sw'), logEl = $('#log');
-sw.addEventListener('click', () => { const on = sw.getAttribute('aria-checked') !== 'true'; sw.setAttribute('aria-checked', on); logEl.classList.toggle('with', on); });
-
-/* ---------- before / after ---------- */
-const ba = $('#ba'), handle = $('.ba-handle', ba);
-function setPos(p) { p = Math.max(0, Math.min(100, p)); ba.style.setProperty('--pos', p + '%'); handle.setAttribute('aria-valuenow', Math.round(p)); handle.setAttribute('aria-valuetext', Math.round(p) + '% old site'); }
-let drag = false, pend = null;
-const fromX = x => { const r = ba.getBoundingClientRect(); setPos((x - r.left) / r.width * 100); };
-ba.addEventListener('pointerdown', e => {
-  if (e.pointerType === 'mouse' || e.target.closest('.ba-handle')) { drag = true; ba.setPointerCapture(e.pointerId); fromX(e.clientX); }
-  else pend = { x: e.clientX, y: e.clientY, id: e.pointerId }; /* a touch: wait to see if it's a sideways drag or a scroll */
-});
-ba.addEventListener('pointermove', e => {
-  if (pend) { const dx = Math.abs(e.clientX - pend.x), dy = Math.abs(e.clientY - pend.y);
-    if (dx > 8 && dx > dy) { drag = true; ba.setPointerCapture(pend.id); pend = null; } else if (dy > 8) pend = null; }
-  if (drag) fromX(e.clientX);
-});
-const endDrag = () => { drag = false; pend = null; };
-ba.addEventListener('pointerup', endDrag); ba.addEventListener('pointercancel', endDrag);
-handle.addEventListener('keydown', e => { const v = +handle.getAttribute('aria-valuenow'), m = { ArrowLeft: -5, ArrowDown: -5, ArrowRight: 5, ArrowUp: 5, PageDown: -20, PageUp: 20 };
-  if (e.key in m) { setPos(v + m[e.key]); e.preventDefault(); } else if (e.key === 'Home') { setPos(0); e.preventDefault(); } else if (e.key === 'End') { setPos(100); e.preventDefault(); } });
-
-/* ---------- the voyage: chart behind the page, course that follows the reader ---------- */
-const voy = $('#voyage'), sea = $('#sea'), route = $('#route'), NS = 'http://www.w3.org/2000/svg';
-const svcEls = $$('.svc li');
-let V = null, made = null, vessel = null, total = 0, LS = null, YS = null, buoys = [], lits = [], seaKey = '', vRaf = 0;
-const ih = (x, y) => { let h = (Math.imul(x | 0, 374761393) + Math.imul(y | 0, 668265263)) | 0; h = Math.imul(h ^ (h >>> 13), 1274126177); return ((h ^ (h >>> 16)) >>> 0) / 4294967296; };
-function vn2(x, y) { const xi = Math.floor(x), yi = Math.floor(y), u = sm(x - xi), v = sm(y - yi);
-  const a = ih(xi, yi), b = ih(xi + 1, yi), c = ih(xi, yi + 1), d = ih(xi + 1, yi + 1); return a + (b - a) * u + (c - a) * v + (a - b - c + d) * u * v; }
-function fb2(x, y) { let s = 0, a = .5, f = 1; for (let o = 0; o < 4; o++) { s += a * vn2(x * f, y * f); f *= 2.03; a *= .5; } return s / .9375; }
-/* depth: open water behind the text, coast and shoals in the margins, a dredged channel down each lane, more land toward the harbour */
-function seaElev(x, y) {
-  const n = fb2(x / 240 + 1.3, y / 240 + 4.2) - .5;
-  if (!V.alt || (x >= V.cl - 8 && x <= V.cr + 8)) return Math.min(n * .75 - .2, -.02);
-  const o = (x < V.cl ? V.cl - x : x - V.cr) / Math.max(40, V.cl);
-  let e = n * .95 - .3 + o * .62 + Math.max(0, (y - (V.H - 1100)) / 1100) * .3;
-  if (Math.abs(x - V.laneL) < 16 || Math.abs(x - V.laneR) < 16) e = Math.min(e, -.1);
-  return e;
-}
-function drawSea() {
-  const cs = 3, cols = Math.ceil(V.W / cs), rows = Math.ceil(V.H / cs);
-  sea.width = cols; sea.height = rows;
-  const c = sea.getContext('2d'), img = c.createImageData(cols, rows), px = img.data;
-  const probe = document.createElement('canvas').getContext('2d', { willReadFrequently: true });
-  const rgb = v => { probe.clearRect(0, 0, 1, 1); probe.fillStyle = resolve(v); probe.fillRect(0, 0, 1, 1); return [...probe.getImageData(0, 0, 1, 1).data]; };
-  const P = { paper: rgb('--paper'), water: rgb('--water'), water2: rgb('--water2'), land: rgb('--land'), ink: rgb('--ink'), ink2: rgb('--ink2') };
-  const mix = (a, b, t) => a.map((v, i) => Math.round(v + (b[i] - v) * t));
-  const fills = [P.paper, P.water, P.water2, P.land], soft = fills.map(f => mix(f, P.ink2, .3));
-  const E = new Float32Array(cols * rows);
-  for (let j = 0; j < rows; j++) for (let i = 0; i < cols; i++) E[j * cols + i] = seaElev(i * cs + 1, j * cs + 1);
-  const band = e => e > 0 ? 3 : e > -.07 ? 2 : e > -.16 ? 1 : 0;
-  for (let j = 0; j < rows; j++) for (let i = 0; i < cols; i++) {
-    const e = E[j * cols + i], kk = band(e), x = i * cs;
-    const r = i + 1 < cols ? band(E[j * cols + i + 1]) : kk, d = j + 1 < rows ? band(E[(j + 1) * cols + i]) : kk, edge = r !== kk || d !== kk;
-    let col = fills[kk];
-    if (edge && Math.max(r, d, kk) === 3) col = P.ink; /* coastline */
-    else if (kk === 3) { if ((Math.min(1, e * 2.2) * .75 + .08) * 16 > B4[(j & 3) * 4 + (i & 3)]) col = P.ink2; } /* 1-bit dither of the land */
-    else if (edge && (i + j) % 3 === 0) col = (V.alt && (x < V.cl - 8 || x > V.cr + 8)) ? P.ink2 : soft[kk]; /* dotted depth contour, fainter behind text */
-    const o = (j * cols + i) * 4; px[o] = col[0]; px[o + 1] = col[1]; px[o + 2] = col[2]; px[o + 3] = 255;
-  }
-  c.putImageData(img, 0, 0);
-}
-const el = (tag, at, parent) => { const n = document.createElementNS(NS, tag); for (const k in at) n.setAttribute(k, at[k]); if (parent) parent.append(n); return n; };
-function layoutVoyage(force) {
-  const vr = voy.getBoundingClientRect(), W = voy.clientWidth, H = voy.offsetHeight; if (!W || !H) return;
-  const wr = $('.wrap', voy), wc = getComputedStyle(wr), rr = wr.getBoundingClientRect();
-  const cl = rr.left - vr.left + parseFloat(wc.paddingLeft), cr = rr.right - vr.left - parseFloat(wc.paddingRight);
-  const alt = innerWidth >= 900, laneL = Math.max(14, cl / 2), laneR = W - laneL;
-  V = { W, H, cl, cr, alt, laneL, laneR, top: vr.top + scrollY, left: vr.left + scrollX, last: V ? V.last : 0, armed: V ? V.armed : false };
-  const key = [W, Math.round(H / 240), Math.round(cl), document.documentElement.dataset.theme || '', matchMedia('(prefers-color-scheme: dark)').matches].join();
-  if (force || key !== seaKey) { seaKey = key; drawSea(); }
-  /* the course: down one margin, across in the gap between sections, down the other, into the berth */
-  const secs = $$(':scope > section', voy).map(sec => { const c = getComputedStyle(sec); return { top: sec.offsetTop, bot: sec.offsetTop + sec.offsetHeight, pt: parseFloat(c.paddingTop), pb: parseFloat(c.paddingBottom) }; });
-  let side = 0, x = laneL, d = `M${x} 0`; const bys = [];
-  const berth = $('.berth').getBoundingClientRect(), bt = berth.top - vr.top, bl = berth.left - vr.left, br = berth.right - vr.left;
-  let end;
-  secs.forEach((sc, i) => {
-    x = side ? laneR : laneL;
-    bys.push({ x, y: sc.top + sc.pt + 16, n: i + 1 });
-    if (i < secs.length - 1) {
-      const nx = secs[i + 1], yA = sc.bot - sc.pb * .55, yB = nx.top + nx.pt * .45;
-      if (alt) { const x2 = side ? laneL : laneR, ym = (yA + yB) / 2; d += ` L${x} ${yA} C${x} ${ym} ${x2} ${ym} ${x2} ${yB}`; side ^= 1; }
-    } else {
-      const ey = bt + 64, ex = side ? br + 12 : bl - 12; end = { x: ex, y: ey, side }; V.end = end;
-      d += ` L${x} ${ey - 34} Q${x} ${ey} ${ex} ${ey}`;
-    }
-  });
-  route.setAttribute('width', W); route.setAttribute('height', H); route.setAttribute('viewBox', `0 0 ${W} ${H}`);
-  route.textContent = '';
-  /* soundings in the margins, where there's room */
-  if (alt && cl > 110) {
-    const g = el('g', {}, route);
-    for (let y = 40; y < H - 40; y += 62) for (const [x0, x1] of [[26, cl - 20], [cr + 20, W - 26]]) for (let xx = x0; xx < x1; xx += 54) {
-      const sx = xx + (ih(xx, y) - .5) * 30, sy = y + (ih(y, xx) - .5) * 30;
-      if (sx < x0 || sx > x1 || Math.abs(sx - laneL) < 14 || Math.abs(sx - laneR) < 14) continue;
-      const e = seaElev(sx, sy); if (e > -.04) continue;
-      el('text', { x: sx.toFixed(1), y: sy.toFixed(1), class: 'snd', 'text-anchor': 'middle' }, g).textContent = Math.max(2, Math.round(-e * 60));
-    }
-  }
-  el('path', { d, class: 'r-plan' }, route);
-  made = el('path', { d, class: 'r-made' }, route);
-  buoys = bys.map(b => { const g = el('g', { class: 'buoy', transform: `translate(${b.x} ${b.y})` }, route); el('circle', { r: 7 }, g);
-    if (alt) el('text', { x: b.x < W / 2 ? 14 : -14, y: 4, 'text-anchor': b.x < W / 2 ? 'start' : 'end' }, g).textContent = b.n; return { g, y: b.y }; });
-  const an = el('g', { class: 'anchor', transform: `translate(${end.x} ${end.y + 2})` }, route);
-  el('circle', { cy: -10, r: 3 }, an); el('path', { d: 'M0 -7V10M-6 -2H6M-9 3Q-8 10 0 11Q8 10 9 3' }, an);
-  if (alt && cl > 120) el('text', { x: end.side ? end.x + 20 : end.x - 20, y: end.y - 22, class: 'r-lab', 'text-anchor': end.side ? 'start' : 'end' }, route).textContent = 'Handled';
-  vessel = el('g', { id: 'vessel' }, route); el('path', { d: 'M0 -12C5 -7 6 1 5 9H-5C-6 1 -5 -7 0 -12Z' }, vessel);
-  if (reduce) vessel.style.display = 'none';
-  /* sample the course so a scroll position maps to a distance along it */
-  total = made.getTotalLength(); made.style.strokeDasharray = `${total} ${total}`;
-  const n = Math.ceil(total / 8) + 1; LS = new Float32Array(n); YS = new Float32Array(n);
-  let my = -Infinity; for (let k = 0; k < n; k++) { const L = Math.min(total, k * 8), pt = made.getPointAtLength(L); LS[k] = L; my = Math.max(my, pt.y); YS[k] = my; }
-  const lenAtY = y => { let lo = 0, hi = n - 1; if (y < YS[0]) return 0; while (lo < hi) { const mid = (lo + hi + 1) >> 1; if (YS[mid] <= y) lo = mid; else hi = mid - 1; }
-    if (lo >= n - 1) return total; const f = YS[lo + 1] > YS[lo] ? (y - YS[lo]) / (YS[lo + 1] - YS[lo]) : 0; return LS[lo] + f * (LS[lo + 1] - LS[lo]); };
-  V.lenAtY = lenAtY;
-  buoys.forEach(b => b.len = lenAtY(b.y));
-  lits = svcEls.map(li => li.getBoundingClientRect().top - vr.top + 70);
-  updateVoyage();
-}
-function updateVoyage() {
-  vRaf = 0; if (!V || !V.lenAtY) return;
-  const y = scrollY + innerHeight * .62 - V.top, len = reduce ? total : V.lenAtY(y);
-  made.style.strokeDashoffset = total - len;
-  if (!reduce) { const p = made.getPointAtLength(len), q = made.getPointAtLength(Math.max(0, len - 6));
-    const ang = len < 6 ? 180 : Math.atan2(p.y - q.y, p.x - q.x) * 180 / Math.PI + 90;
-    vessel.setAttribute('transform', `translate(${p.x.toFixed(1)} ${p.y.toFixed(1)}) rotate(${ang.toFixed(1)})`); }
-  buoys.forEach(b => b.g.classList.toggle('on', len >= b.len - 1));
-  if (V.armed && !reduce && len >= total - 2 && V.last < total - 2) burst(V.end.x + V.left, V.end.y + V.top, 90);
-  V.last = len; V.armed = true;
-  svcEls.forEach((li, i) => li.classList.toggle('lit', reduce || y >= lits[i]));
-}
-addEventListener('scroll', () => { if (!vRaf) vRaf = requestAnimationFrame(() => { updateVoyage(); updateXV(); updateScreen(); }); }, { passive: true });
-let vT; const relayout = force => { clearTimeout(vT); vT = setTimeout(() => layoutVoyage(force), 150); };
-new ResizeObserver(() => relayout(false)).observe(voy);
-matchMedia('(prefers-color-scheme: dark)').addEventListener('change', () => relayout(true));
-new MutationObserver(() => relayout(true)).observe(document.documentElement, { attributes: true, attributeFilter: ['data-theme'] });
-(document.fonts && document.fonts.ready ? document.fonts.ready : Promise.resolve()).then(() => layoutVoyage(false));
-
-/* ---------- particles: one overlay canvas, particles kept in page coordinates so they stay put while you scroll ---------- */
-const fx = document.createElement('canvas'); fx.className = 'fx'; fx.setAttribute('aria-hidden', 'true'); document.body.append(fx);
-const fctx = fx.getContext('2d'); let parts = [], fxRaf = 0, fdpr = 1;
-const sizeFx = () => { fdpr = Math.min(2, devicePixelRatio || 1); fx.width = innerWidth * fdpr; fx.height = innerHeight * fdpr; };
-sizeFx(); addEventListener('resize', sizeFx);
-function fxLoop() {
-  fxRaf = 0; fctx.setTransform(fdpr, 0, 0, fdpr, 0, 0); fctx.clearRect(0, 0, innerWidth, innerHeight);
-  const sx = scrollX, sy = scrollY;
-  parts = parts.filter(q => {
-    if (q.d > 0) q.d--; else { q.x += q.vx; q.y += q.vy; q.vx *= .965; q.vy = q.vy * .965 - q.lift; q.vx += (Math.random() - .5) * .25; q.t++; }
-    const a = 1 - q.t / q.max; if (a <= 0) return false;
-    fctx.globalAlpha = a; fctx.fillStyle = q.c; fctx.fillRect(q.x - sx, q.y - sy, q.s, q.s); return true;
-  });
-  fctx.globalAlpha = 1;
-  if (parts.length) fxRaf = requestAnimationFrame(fxLoop);
-}
-const fxKick = () => { if (!fxRaf) fxRaf = requestAnimationFrame(fxLoop); };
-/* a 1-bit "dither explosion" when the ship drops anchor */
-function burst(x, y, n) {
-  const cols = [resolve('--mag'), resolve('--ink'), resolve('--water2')];
-  for (let k = 0; k < n; k++) { const a = Math.random() * Math.PI * 2, v = 1.5 + Math.random() * 4.5;
-    parts.push({ x, y, vx: Math.cos(a) * v, vy: Math.sin(a) * v, lift: 0, d: 0, t: 0, max: 40 + Math.random() * 30, s: 3, c: cols[k % 3] }); }
-  fxKick();
-}
-/* a log entry blows apart into the particles its letters are drawn with */
-function dissolve(row) {
-  const e = $('.e', row), cs = getComputedStyle(e), font = `${cs.fontStyle} ${cs.fontWeight} ${cs.fontSize} ${cs.fontFamily}`, ink = resolve('--ink'), mag = resolve('--mag');
-  const step = innerWidth < 700 ? 3 : 2, off = document.createElement('canvas').getContext('2d', { willReadFrequently: true });
-  const words = $$('.wd', e), first = words[0].getBoundingClientRect().left, span = Math.max(1, words[words.length - 1].getBoundingClientRect().right - first);
-  for (const w of words) {
-    const r = w.getBoundingClientRect(), cw = Math.ceil(r.width) + 4, ch = Math.ceil(r.height) + 4; if (!cw || !ch) continue;
-    off.canvas.width = cw; off.canvas.height = ch; off.font = font; off.textBaseline = 'middle'; off.fillStyle = '#000'; off.fillText(w.textContent, 2, ch / 2);
-    const data = off.getImageData(0, 0, cw, ch).data;
-    for (let y = 0; y < ch; y += step) for (let x = 0; x < cw; x += step) {
-      if (data[(y * cw + x) * 4 + 3] < 110) continue;
-      const px = r.left - 2 + x, lag = (px - first) / span;
-      parts.push({ x: px + scrollX, y: r.top - 2 + y + scrollY, vx: 1.2 + Math.random() * 2.6, vy: -Math.random() * 1.4, lift: .02, d: Math.round(lag * 22 + Math.random() * 6), t: 0, max: 46 + Math.random() * 26, s: step === 3 ? 2 : 1.6, c: Math.random() < .14 ? mag : ink });
-    }
-  }
-  row.classList.add('dust'); fxKick();
-  setTimeout(() => row.classList.remove('dust'), 1250);
-}
-$$('#log .e').forEach(e => { e.innerHTML = e.textContent.split(' ').map(w => `<span class="wd">${w}</span>`).join(' '); });
-sw.addEventListener('click', () => {
-  if (reduce || sw.getAttribute('aria-checked') !== 'true') return;
-  $$('#log li').forEach((li, i) => { const r = li.getBoundingClientRect(); if (r.bottom < 0 || r.top > innerHeight) return; li.classList.add('dust'); setTimeout(() => { li.classList.remove('dust'); dissolve(li); }, i * 110); });
-});
-
-/* ---------- exploded view: the AI stack comes apart as you scroll ---------- */
-const xv = $('#xv'), stage = $('#xv-stage'), xlines = $('#xv-lines'), xlabels = $('#xv-labels'), xcap = $('#xv-cap');
-const cards = $$('.svc li'), order = [5, 3, 4, 2, 1, 0]; /* bottom to top: support, training, tools, Google, follow-ups, chatbots */
-const plates = order.map((ci, i) => { const pl = document.createElement('div'); pl.className = 'plate'; pl.append($('svg', cards[ci]).cloneNode(true)); stage.append(pl); return pl; });
-const labs = order.map((ci, i) => { const li = document.createElement('li'); li.innerHTML = `<small>0${6 - i}</small>`; li.append($('h3', cards[ci]).textContent); xlabels.append(li); return li; }).reverse();
-plates.reverse(); /* top plate first, to match the labels */
-let xvP = -1;
-function updateXV() {
-  const r = xv.getBoundingClientRect();
-  if (!reduce && (r.bottom < -200 || r.top > innerHeight + 200) && xvP >= 0) return;
-  /* it opens while it scrolls through the screen: no pinning, no extra scroll */
-  const raw = reduce ? 1 : Math.min(1, Math.max(0, (innerHeight * .92 - r.top) / (innerHeight * .5)));
-  const p = sm(raw);
-  xvP = p;
-  const sz = plates[0].offsetWidth || 200, gap = 10 + p * sz * .3;
-  stage.style.setProperty('--rz', (-40 + p * 8) + 'deg');
-  plates.forEach((pl, k) => pl.style.setProperty('--z', ((2.5 - k) * gap).toFixed(1) + 'px'));
-  /* labels follow their plates, never closer than 40px apart */
-  const fr = stage.parentNode.getBoundingClientRect(); let prevY = -1e9; xlines.textContent = '';
-  const lx = xlabels.getBoundingClientRect().left - fr.left;
-  plates.forEach((pl, k) => {
-    const pr = pl.getBoundingClientRect(), cy = (pr.top + pr.bottom) / 2 - fr.top, y = Math.max(cy, prevY + 40); prevY = y;
-    const li = labs[k]; li.style.transform = `translateY(${(y - li.offsetHeight / 2).toFixed(1)}px)`; li.style.opacity = p.toFixed(3);
-    if (p > .05) { const x0 = pr.right - fr.left - 4;
-      el('line', { x1: x0, y1: cy, x2: lx - 10, y2: y, style: `opacity:${p}` }, xlines); el('circle', { cx: x0, cy, r: 3.5, style: `opacity:${p}` }, xlines); }
-  });
-  xcap.textContent = p > .92 ? 'Use one part, or the whole stack.' : 'Six parts, one system.';
-}
-updateXV(); addEventListener('resize', updateXV);
-
-/* ---------- website: the screen tilts up and zooms in as it arrives ---------- */
-const scr = $('.ba-wrap');
-function updateScreen() {
-  if (reduce) return; const r = scr.getBoundingClientRect(), p = Math.min(1, Math.max(0, (innerHeight - r.top) / (innerHeight * .7))), e = 1 - (1 - p) ** 3;
-  scr.style.transform = e >= 1 ? '' : `perspective(1600px) rotateX(${((1 - e) * 32).toFixed(2)}deg) scale(${(.82 + .18 * e).toFixed(4)})`;
-}
-updateScreen();
-
-/* ---------- the plan types itself, and each step snaps in as its line finishes ---------- */
-const term = $('#term'), wpsEl = $('.wps'), stepEls = $$('.wps li');
-const tl = [['$ opstower plot-course --for "your business"', -1], ['→ 1  talk it through ....... a free call', 0], ['→ 2  agree on the plan ..... price set before work starts', 1],
-  ['→ 3  build and connect ..... around the tools you use', 2], ['→ 4  train and support ..... then we keep it running', 3], ['✓ course plotted. no long-term contract.', -1]];
-const esc = t => t.replace(/&/g, '&amp;').replace(/</g, '&lt;');
-const paint = (done, cur) => { term.innerHTML = done.map(l => l[0] === '$' ? `<b>$</b>${esc(l.slice(1))}` : esc(l)).join('\n') + (cur != null ? (done.length ? '\n' : '') + esc(cur) + '<span class="cur"></span>' : ''); };
-if (reduce) { paint(tl.map(l => l[0])); }
-else {
-  wpsEl.classList.add('build'); paint([], '');
-  new IntersectionObserver((es, ob) => { if (!es[0].isIntersecting) return; ob.disconnect();
-    const done = []; let li = 0, ci = 0;
-    (function type() {
-      const [line, st] = tl[li]; ci++; paint(done, line.slice(0, ci));
-      if (ci < line.length) return setTimeout(type, line[0] === '$' ? 34 : 16);
-      done.push(line); if (st >= 0) stepEls[st].classList.add('in'); li++; ci = 0;
-      if (li < tl.length) setTimeout(type, 260); else paint(done, '');
-    })();
-  }, { threshold: .4 }).observe(term);
-}
-
-/* ---------- headings decode out of random letters the first time they come into view ---------- */
-if (!reduce) {
-  const UP = 'ABCDEFGHJKLMNOPQRSTUVWXYZ', LO = 'abcdefghjkmnopqrstuvwxyz';
-  const dec = new IntersectionObserver(es => es.forEach(e => { if (!e.isIntersecting) return; dec.unobserve(e.target);
-    const h = e.target, txt = h.textContent; h.setAttribute('aria-label', txt); let f = 0; const N = 26;
-    (function step() { f++; const k = Math.floor(txt.length * f / N);
-      h.textContent = [...txt].map((c, i) => i < k || !/[A-Za-z]/.test(c) ? c : (c === c.toUpperCase() ? UP : LO)[(Math.random() * 24) | 0]).join('');
-      if (f < N) requestAnimationFrame(step); else { h.textContent = txt; h.removeAttribute('aria-label'); } })();
-  }), { threshold: .8 });
-  $$('#voyage h2').forEach(h => { if (!h.children.length) dec.observe(h); });
-
-  /* ---------- blocks wipe in from the left ---------- */
-  const wipes = $$('#websites .grid3 > div, .qa > div');
-  const wo = new IntersectionObserver(es => es.forEach(e => { if (!e.isIntersecting) return; wo.unobserve(e.target); e.target.classList.add('in'); }), { threshold: .2 });
-  wipes.forEach((w, i) => { w.classList.add('wipe'); w.style.transitionDelay = (i % 3) * 90 + 'ms'; wo.observe(w); });
-}
-
-/* ---------- foil pricing cards tilt with the pointer ---------- */
-if (fine && !reduce) $$('.holo').forEach(c => {
-  c.addEventListener('pointermove', e => { const r = c.getBoundingClientRect(), x = (e.clientX - r.left) / r.width, y = (e.clientY - r.top) / r.height;
-    c.classList.add('live'); c.style.setProperty('--ry', ((x - .5) * 12).toFixed(2) + 'deg'); c.style.setProperty('--rx', ((.5 - y) * 10).toFixed(2) + 'deg');
-    c.style.setProperty('--mx', (x * 100).toFixed(1) + '%'); c.style.setProperty('--my', (y * 100).toFixed(1) + '%');
-    c.style.setProperty('--gx', (x * 100).toFixed(1) + '%'); c.style.setProperty('--gy', (y * 100).toFixed(1) + '%'); c.style.setProperty('--go', 1); });
-  c.addEventListener('pointerleave', () => { c.classList.remove('live'); ['--rx', '--ry', '--go'].forEach(v => c.style.removeProperty(v)); });
-});
-
-/* ---------- lighthouse at the berth: stippled tower, starlight, a sweeping beam ---------- */
-const beam = $('#beam'), bctx = beam.getContext('2d'); let bw = 0, bh = 0, stars = [], tower = null, bRaf = 0, bVis = false, lamp = { x: 0, y: 0 };
-function sizeBeam() {
-  const r = beam.getBoundingClientRect(), d = Math.min(2, devicePixelRatio || 1); bw = r.width; bh = r.height; if (!bw) return;
-  beam.width = bw * d; beam.height = bh * d; bctx.setTransform(d, 0, 0, d, 0, 0);
-  seed = 21; stars = Array.from({ length: Math.round(bw * bh / 2600) }, () => ({ x: rnd() * bw, y: rnd() * bh * .8, r: rnd() < .1 ? 1.6 : 1, ph: rnd() * 6.3, sp: .0008 + rnd() * .002 }));
-  const big = bw > 720, th = big ? bh * .46 : 0; lamp = big ? { x: bw * .88, y: bh - th - 14 } : { x: bw - 18, y: 18 };
-  tower = document.createElement('canvas'); tower.width = bw * d; tower.height = bh * d; const tc = tower.getContext('2d'); tc.setTransform(d, 0, 0, d, 0, 0);
-  if (big) { tc.fillStyle = '#f1f5f9'; const bx = lamp.x, by = bh, b0 = 30, b1 = 15;
-    for (let k = 0; k < th * 9; k++) { const t = rnd(), hw = b0 + (b1 - b0) * t, x = bx + (rnd() * 2 - 1) * hw, y = by - t * th;
-      const band = Math.floor(t * 6) % 2; if (rnd() < (band ? .55 : .9)) { tc.globalAlpha = band ? .35 : .7; tc.fillRect(x, y, 1.3, 1.3); } }
-    tc.globalAlpha = .9; tc.fillRect(lamp.x - 18, lamp.y + 8, 36, 3); tc.fillRect(lamp.x - 10, lamp.y - 12, 2, 20); tc.fillRect(lamp.x + 8, lamp.y - 12, 2, 20); tc.fillRect(lamp.x - 12, lamp.y - 16, 24, 3); }
-}
-function drawBeam(t) {
-  bRaf = 0; if (!bw) return; bctx.clearRect(0, 0, bw, bh);
-  for (const s of stars) { bctx.globalAlpha = .25 + .5 * (.5 + .5 * Math.sin(t * s.sp + s.ph)); bctx.fillStyle = '#f1f5f9'; bctx.fillRect(s.x, s.y, s.r, s.r); }
-  bctx.globalAlpha = 1;
-  const a = Math.PI + Math.sin(t * .00045) * .75 - (bw > 720 ? .12 : -.5), L = Math.hypot(bw, bh), w = .085;
-  const g = bctx.createRadialGradient(lamp.x, lamp.y, 0, lamp.x, lamp.y, L * .9); g.addColorStop(0, 'rgba(255,236,190,.30)'); g.addColorStop(1, 'rgba(255,236,190,0)');
-  bctx.fillStyle = g; bctx.beginPath(); bctx.moveTo(lamp.x, lamp.y); bctx.lineTo(lamp.x + Math.cos(a - w) * L, lamp.y + Math.sin(a - w) * L); bctx.lineTo(lamp.x + Math.cos(a + w) * L, lamp.y + Math.sin(a + w) * L); bctx.closePath(); bctx.fill();
-  bctx.drawImage(tower, 0, 0, bw, bh);
-  const lg = bctx.createRadialGradient(lamp.x, lamp.y, 0, lamp.x, lamp.y, 16); lg.addColorStop(0, 'rgba(255,240,200,.95)'); lg.addColorStop(1, 'rgba(255,240,200,0)'); bctx.fillStyle = lg; bctx.fillRect(lamp.x - 16, lamp.y - 16, 32, 32);
-  if (bVis && !reduce && !document.hidden) bRaf = requestAnimationFrame(drawBeam);
-}
-const beamGo = () => { if (!bRaf) bRaf = requestAnimationFrame(drawBeam); };
-new ResizeObserver(() => { sizeBeam(); beamGo(); }).observe(beam);
-new IntersectionObserver(es => { bVis = es[0].isIntersecting; if (bVis) beamGo(); }).observe(beam);
-document.addEventListener('visibilitychange', () => { if (!document.hidden && bVis) beamGo(); });
-
-/* ---------- phone book bar: shows after the hero, hides at the contact berth ---------- */
-const bar = $('#bar'); let pastHero = false, atFoot = false;
-const barSet = () => bar.classList.toggle('show', pastHero && !atFoot);
-new IntersectionObserver(es => { pastHero = !es[0].isIntersecting; barSet(); }).observe(hero);
-new IntersectionObserver(es => { atFoot = es[0].isIntersecting; barSet(); }, { threshold: .15 }).observe($('#contact'));
-}
-</script>
+<script>{
+const $=id=>document.getElementById(id);
+const esc=s=>String(s).replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
+const calm=matchMedia('(prefers-reduced-motion: reduce)').matches;
+const log=[["9:47 PM","Missed call · (813) 555-0142","Texted back in seconds",1,1,0,0],["9:52 PM","Reply: leak over the garage","Photo asked for; on your morning list",0,1,0,0],["11:15 PM","Website chat: free estimates?","Answered; Thursday 9 AM offered",0,1,1,1],["6:40 AM","Missed call · (727) 555-0187","Texted back; booked the 2 PM slot",1,1,1,1],["7:00 AM","Quote from Friday, no reply","Follow-up sent in your words",0,1,0,0],["7:30 AM","Job finished yesterday","Review request sent",0,1,0,0]];
+let i=0,m=[0,0,0];
+function step(){if(i>=log.length){i=0;m=[0,0,0];$('feed').innerHTML='';$('blips').innerHTML=''}
+ const[t,a,b,c,s,k,hot]=log[i];m[0]+=c;m[1]+=s;m[2]+=k;
+ $('feed').insertAdjacentHTML('afterbegin',`<div class="ev new${hot?' hot':''}"><time>${t}</time><b>${esc(a)}</b><span>${esc(b)}</span></div>`);
+ while($('feed').children.length>3)$('feed').lastElementChild.remove();
+ const ang=(i*1.7)%6.28,r=40+(i*23)%90;$('blips').insertAdjacentHTML('beforeend',`<circle class="blip" cx="${(150+r*Math.cos(ang)).toFixed(1)}" cy="${(150+r*Math.sin(ang)).toFixed(1)}" r="5" fill="${hot?'#FF5A36':'#9D8CFF'}"/>`);
+ [['m1','b1',2],['m2','b2',6],['m3','b3',2]].forEach(([n,bb,mx],j)=>{$(n).textContent=m[j];$(bb).style.width=Math.min(100,m[j]/mx*100)+'%'});i++}
+for(let k=0;k<3;k++)step();
+if(!calm)setInterval(step,2800);
+const ic=d=>`<svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="#FF8E6E" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">${d}</svg>`;
+const P={phone:'<path d="M22 16.9v3a2 2 0 0 1-2.2 2 19.8 19.8 0 0 1-8.6-3.1 19.5 19.5 0 0 1-6-6A19.8 19.8 0 0 1 2.1 4.2 2 2 0 0 1 4.1 2h3a2 2 0 0 1 2 1.7c.1 1 .4 1.9.7 2.8a2 2 0 0 1-.5 2.1L8 9.9a16 16 0 0 0 6 6l1.3-1.3a2 2 0 0 1 2.1-.4c.9.3 1.8.6 2.8.7a2 2 0 0 1 1.7 2z"/>',chat:'<path d="M21 15a2 2 0 0 1-2 2H7l-4 4V5a2 2 0 0 1 2-2h14a2 2 0 0 1 2 2z"/>',doc:'<path d="M14 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V8z"/><path d="M14 2v6h6M9 15l2 2 4-4"/>',star:'<path d="m12 2 3.1 6.3 6.9 1-5 4.9 1.2 6.8L12 17.8 5.8 21l1.2-6.8-5-4.9 6.9-1z"/>',cal:'<rect x="3" y="4" width="18" height="18" rx="2"/><path d="M16 2v4M8 2v4M3 10h18"/>',bolt:'<path d="M13 2 3 14h9l-1 8 10-12h-9z"/>'};
+const mods=[[P.phone,"Missed-call text-back","Every call you can't answer gets a text in seconds, with a way to book.","Control and up"],[P.doc,"Quote follow-up","Quotes get a friendly nudge on the schedule you set, before they go cold.","Control and up"],[P.star,"Review requests","Every finished job gets a review ask, so your Google rating keeps climbing.","Control and up"],[P.chat,"Website + chat","A site built for phones, with a chat that answers from your own FAQ at night.","Watch and up"],[P.cal,"Appointment reminders","Confirmations and reminders cut down on wasted trips.","Command and up"],[P.bolt,"Emergency line","Urgent leads ring straight through to your phone.","OpsTower package"]];
+$('mods').innerHTML=mods.map(([d,h,p,t])=>`<article class="hud mod rise"><div class="row"><div class="ic">${ic(d)}</div><span class="st">running</span></div><h3>${h}</h3><p>${p}</p><span class="tier">${t}</span></article>`).join('');
+const fmt=n=>'$'+Math.round(n).toLocaleString('en-US');
+const tiers=[["Watch",99],["Control",297],["Command",449],["OpsTower",797]];
+function calc(){const c=+$('sCalls').value,r=+$('sRate').value,j=+$('sJob').value;
+ $('oCalls').textContent=c;$('oRate').textContent=r+'%';$('oJob').textContent=fmt(j);
+ const risk=c*4.33*(r/100)*j,max=Math.max(5000,Math.ceil(risk/5000)*5000);
+ $('risk').textContent=fmt(risk);$('gmax').textContent=fmt(max);
+ $('arc').setAttribute('stroke-dasharray',`${Math.min(100,risk/max*100)} 100`);
+ $('cmp').innerHTML=tiers.map(([n,p])=>`<div class="${risk>p?'ok':''}"><b>${fmt(p)}</b><span>${n}</span></div>`).join('');
+ const months=Math.floor(j/297);$('verdict').textContent=j>=297?`Control pays for itself if it saves one job every ${months>1?months+' months':'month'}.`:`Control pays for itself at ${Math.ceil(297/j)} saved jobs a month.`}
+['sCalls','sRate','sJob'].forEach(id=>$(id).addEventListener('input',calc));calc();
+const towers=[["Watch",1,"$99","from $500 setup",["AI website, built for phones","Website + chat $149 · Growth bundle $199","Monthly report","Add any single automation for $79"]],["Control",2,"$297","$1,000 setup",["Everything in Watch","Missed-call text-back","Past-customer check-ins","Review requests"]],["Command",3,"$449","$1,250 setup",["Everything in Control","Facebook/Instagram lead follow-up","Appointment reminders","Review when an invoice is paid"]],["OpsTower",4,"$797","$2,000 setup",["Everything in Command","Emergency line to your phone","Referral requests","Priority support: reply in 4 business hours"]]];
+let pick='Control';
+function drawT(){$('towerCards').innerHTML=towers.map(([n,l,p,s,f])=>`<article class="hud tw rise${n===pick?' pick':''}">${n===pick?'<span class="badge">BEST FIT</span>':''}<div class="lvl">${[1,2,3,4].map(k=>`<i class="${k<=l?'on':''}"></i>`).join('')}</div><h3>${n}</h3><div class="price">${p}<small>/mo</small></div><div class="setup">${s}</div><ul>${f.map(x=>`<li>${x}</li>`).join('')}</ul><a class="btn ${n===pick?'go':'ghost'}" href="#book">Start with ${n}</a></article>`).join('')}
+drawT();
+const qs=[["How many calls do you miss in a busy week?",["Hardly any","A few","Lots"]],["Do you run Facebook or Instagram ads?",["No","Sometimes","Yes"]],["Do you get emergency calls?",["Never","Some","All the time"]]],ans=[null,null,null];
+$('quiz').innerHTML=qs.map(([q,o],qi)=>`<div class="q"><p>${q}</p><div class="opts">${o.map((x,oi)=>`<button type="button" aria-pressed="false" data-q="${qi}" data-o="${oi}">${x}</button>`).join('')}</div></div>`).join('');
+$('quiz').addEventListener('click',e=>{const b=e.target.closest('button');if(!b)return;const q=+b.dataset.q;ans[q]=+b.dataset.o;
+ $('quiz').querySelectorAll(`[data-q="${q}"]`).forEach(x=>x.setAttribute('aria-pressed',x===b));
+ if(ans.includes(null)){$('answer').textContent=`${ans.filter(a=>a!==null).length} of 3 answered`;return}
+ pick=ans[2]===2?'OpsTower':ans[1]>=1||ans[0]===2?'Command':ans[0]===1?'Control':'Watch';$('answer').textContent=`Your fit: the ${pick} tower.`;drawT()});
+$('steps').innerHTML=[["Free 15-minute call","Tell us where work slips through. We show you what we'd catch."],["We build, you approve","We set everything up in your voice. Nothing goes live until you say yes."],["On watch","It runs day and night. Your monthly report shows what it caught."]].map(([h,p],k)=>`<div class="hud step rise"><b>STEP 0${k+1}</b><h3>${h}</h3><p>${p}</p></div>`).join('');
+$('faqs').innerHTML=[["Is a robot going to talk to my customers?","Only in ways you approve. You read every message before it goes live, and you can change or switch off anything."],["Do I need to learn new software?","No. We set it up and run it. You get a monthly report, not another app."],["Am I locked into a contract?","No. Every package is month to month."],["What does the setup fee cover?","Building your site or automations, registering your texting number with the carriers, and writing your messages with you."],["Can I start small?","Yes. Start with Watch or one add-on, then move up and pay only the setup difference."]].map(([q,a])=>`<details><summary>${q}</summary><p>${a}</p></details>`).join('');
+const days=[];const d=new Date();while(days.length<5){d.setDate(d.getDate()+1);if(d.getDay()%6)days.push(new Date(d))}
+let day=0,slot=null;const slots=["9:00 AM","10:30 AM","12:00 PM","1:30 PM","3:00 PM","4:30 PM"];
+function drawB(){$('days').innerHTML=days.map((x,k)=>`<button type="button" aria-pressed="${k===day}" data-d="${k}">${x.toLocaleDateString('en-US',{weekday:'short'})}<small>${x.toLocaleDateString('en-US',{month:'short',day:'numeric'})}</small></button>`).join('');
+ $('slots').innerHTML=slots.map((s,k)=>`<button type="button" aria-pressed="${k===slot}" data-s="${k}">${s}</button>`).join('')}
+drawB();
+const MAIL='info@streakbizsolutions.com';
+function upd(){const dl=days[day].toLocaleDateString('en-US',{weekday:'long',month:'long',day:'numeric'});
+ const subj=slot===null?`Call request: ${dl}`:`Call request: ${dl} at ${slots[slot]} Eastern`;
+ const bodyTxt=`Hi, I'd like a 15-minute call${slot===null?` on ${dl}`:` on ${dl} at ${slots[slot]} Eastern`}.\n\nName:\nMobile number:\nBusiness:\n`;
+ $('bookMail').href=`mailto:${MAIL}?subject=${encodeURIComponent(subj)}&body=${encodeURIComponent(bodyTxt)}`;
+ $('conf').textContent=slot===null?'Pick a time too. The email opens with your day and time filled in, and we reply to confirm.':`You picked ${dl} at ${slots[slot]} Eastern. Tap "Email us this time" to send it, and we reply to confirm. Nothing is booked until we do.`}
+$('days').addEventListener('click',e=>{const b=e.target.closest('button');if(b){day=+b.dataset.d;drawB();upd()}});
+$('slots').addEventListener('click',e=>{const b=e.target.closest('button');if(b){slot=+b.dataset.s;drawB();upd()}});
+upd();
+}</script>
 </body>
 </html>
