@@ -58,6 +58,16 @@ p{margin:0}
 .skip:focus{top:12px}
 .wrap{max-width:1240px;margin:0 auto;padding:0 max(5vw,16px)}
 .band{padding-block:clamp(64px,9vw,128px)}
+.plans{margin-top:clamp(40px,6vw,64px);padding:clamp(20px,3vw,32px);border:1px solid var(--rule);border-radius:16px;background:var(--paper);position:relative}
+.plan{background:var(--paper)}
+.plans h3{font:800 clamp(22px,2.4vw,28px)/1.15 var(--display);letter-spacing:-.02em;margin:0}
+.plans-sub{color:var(--ink2);margin:8px 0 0}
+.plan-row{display:grid;gap:14px;margin:20px 0 8px;grid-template-columns:repeat(auto-fit,minmax(210px,1fr))}
+.plan{border:1px solid var(--rule);border-radius:12px;padding:18px}
+.plan h4{margin:0 0 6px;font:700 18px/1.2 var(--display)}
+.plan p{margin:6px 0 0;font-size:15px;color:var(--ink2)}
+.plan .plan-p{color:var(--ink);font-size:16px}
+.plan .plan-p b{font-size:22px;color:var(--mag-text)}
 .lede{font-size:clamp(17px,1.5vw,19px);color:var(--ink2);max-width:62ch;margin-top:18px}
 .water{background:var(--water)}
 :focus-visible{outline:3px solid var(--mag);outline-offset:3px;border-radius:4px}
@@ -547,6 +557,17 @@ body::after{content:"";position:fixed;inset:0;z-index:70;pointer-events:none;opa
       <div><h3>Hosting and a domain you own</h3><p>We set your site up on low-cost hosting under your own domain. You own the files and the address, with no lock-in.</p></div>
       <div><h3>Updates when you need them</h3><p>New photos, prices or services when things change, plus a check that forms and links still work.</p></div>
     </div>
+    <div class="plans" aria-labelledby="plans-h">
+      <h3 id="plans-h">Simple monthly plans for local businesses</h3>
+      <p class="plans-sub">Month to month, no contract. Live in about two weeks.</p>
+      <div class="plan-row">
+        <div class="plan"><h4>AI Website</h4><p class="plan-p"><b>$500</b> setup + <b>$99</b>/mo</p><p>Up to 5 pages, built for phones, hosting, Google-ready, contact form to your inbox, small changes and a monthly one-page report.</p></div>
+        <div class="plan"><h4>AI Website + Chat</h4><p class="plan-p"><b>$700</b> setup + <b>$149</b>/mo</p><p>Everything in AI Website, plus a chatbot trained on your business that answers questions and sends you the leads.</p></div>
+        <div class="plan"><h4>Growth bundle</h4><p class="plan-p"><b>$850</b> setup + <b>$199</b>/mo</p><p>Website, chat and one automation, such as a text back to every call you miss.</p></div>
+        <div class="plan"><h4>AI Follow-up</h4><p class="plan-p"><b>$300</b> setup + <b>$79</b>/mo</p><p>One automation running for you: missed-call text-back, quote follow-up or review requests. Tool costs included.</p></div>
+      </div>
+      <p class="plans-sub">Rather own it outright? A website is $1,500 once, with optional care for $49/mo.</p>
+    </div>
     <div class="examples">
       <a class="ex" href="https://tampa-dads-meetup.tampadads.workers.dev/" target="_blank" rel="noopener">Tampa Dads Meetups <span>Meetup listings for local dads</span></a>
       <a class="ex" href="https://yakinventures.com" target="_blank" rel="noopener">Yakinventures <span>Kayak and paddleboard rentals</span></a>
@@ -573,11 +594,11 @@ body::after{content:"";position:fixed;inset:0;z-index:70;pointer-events:none;opa
     <h2 id="faq-h">Questions people ask first</h2>
     <div class="qa">
       <div><h3>Do I have to sign a long-term contract?</h3><p>No. Work is scoped one piece at a time or as a package. You can start small and add more when the first piece is working.</p></div>
-      <div><h3>What does AI setup or a website cost?</h3><p>Both are scoped on a free call, because the price depends on what you need connected and built. You'll know the scope and the price before any work starts.</p></div>
+      <div><h3>What does AI setup or a website cost?</h3><p>A local business website is $500 to set up and $99 a month, with hosting, changes and a monthly report included, or $1,500 to own outright. Bigger AI setups are scoped on a free call, so you know the price before any work starts.</p></div>
       <div><h3>Do you work on-site or remotely?</h3><p>Remote by default. On-site help is available for businesses across Tampa Bay.</p></div>
       <div><h3>Which CRM and tools do you work with?</h3><p>Whatever you already run. We set up AI around your current CRM, inbox, calendar and forms instead of asking you to switch.</p></div>
       <div><h3>Do I own my website?</h3><p>Yes. Your site runs on low-cost hosting under your own domain, and you own the files and the address, with no lock-in.</p></div>
-      <div><h3>How do payment and billing work?</h3><p>Project work takes a 50% deposit to start, with the balance due on delivery. The scope and price are agreed before anything starts.</p></div>
+      <div><h3>How do payment and billing work?</h3><p>Monthly plans: the setup fee to start, then month to month with no contract. Larger project work takes a 50% deposit to start, with the balance due on delivery. The scope and price are agreed before anything starts.</p></div>
     </div>
   </div>
 </section>
