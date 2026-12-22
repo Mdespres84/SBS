@@ -2,4 +2,4 @@ User-agent: *
 Allow: /
 Disallow: /foundations/
 
-Sitemap: https://opstowerai.com/sitemap.xml
+Sitemap: https://opstower.ai/sitemap.xml

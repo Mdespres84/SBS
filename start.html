@@ -4,11 +4,11 @@
 <meta charset="UTF-8" />
 <meta name="viewport" content="width=device-width, initial-scale=1" />
 <title>Start a project — OpsTower</title>
-<link rel="canonical" href="https://opstowerai.com/start.html" />
+<link rel="canonical" href="https://opstower.ai/start.html" />
 <meta name="description" content="Tell us what you need: AI video ads, marketing photos, a website, RevOps help or Google profile care." />
 <meta property="og:title" content="Start a project — OpsTower" />
 <meta property="og:description" content="Tell us what you need: AI video ads, marketing photos, a website, RevOps help or Google profile care." />
-<meta property="og:url" content="https://opstowerai.com/start.html" />
+<meta property="og:url" content="https://opstower.ai/start.html" />
 <meta property="og:type" content="website" />
 <meta name="color-scheme" content="light dark" />
 <meta name="theme-color" content="#eef1f6" media="(prefers-color-scheme: light)" />
@@ -169,7 +169,7 @@ body::after{content:"";position:fixed;inset:0;z-index:70;pointer-events:none;opa
 </header>
 
 <main id="top" tabindex="-1" class="form-wrap">
-  <p class="preview" id="previewNote" hidden>Pressing Send opens your email app with your answers filled in, addressed to hello@opstowerai.com. Press Send there to finish, and attach any photos to that email.</p>
+  <p class="preview" id="previewNote" hidden>Pressing Send opens your email app with your answers filled in, addressed to hello@opstower.ai. Press Send there to finish, and attach any photos to that email.</p>
 
   <section id="formView">
     <p class="kicker">Start a project</p>
@@ -309,7 +309,7 @@ body::after{content:"";position:fixed;inset:0;z-index:70;pointer-events:none;opa
   <section class="done" id="doneView" tabindex="-1" aria-live="polite">
     <h2>Got it, thanks.</h2>
     <p>Mike will reply within one business day with next steps. If it's urgent, call or text <a href="tel:+18135863236">(813) 586-3236</a>.</p>
-    <p class="preview" id="donePreview" hidden>Your email app should have opened with your request. Press Send there to finish. If it didn't open, email <a href="mailto:hello@opstowerai.com">hello@opstowerai.com</a> or call or text <a href="tel:+18135863236">(813) 586-3236</a>.</p>
+    <p class="preview" id="donePreview" hidden>Your email app should have opened with your request. Press Send there to finish. If it didn't open, email <a href="mailto:hello@opstower.ai">hello@opstower.ai</a> or call or text <a href="tel:+18135863236">(813) 586-3236</a>.</p>
     <p><a href="index.html">Back to the home page</a></p>
   </section>
 </main>
@@ -446,7 +446,7 @@ f.addEventListener('submit', async (e) => {
           timing: 'Start', heard: 'Heard about us', name: 'Name', email: 'Email', phone: 'Phone' };
         const lines = Object.entries(LABELS).filter(([k]) => data[k] && String(data[k]).length).map(([k, l]) => l + ': ' + [].concat(data[k]).join(', '));
         lines.push('OK to text: ' + (data.sms_consent ? 'Yes' : 'No'), 'Understands AI-made work is labeled: Yes', 'Source: ' + data.source);
-        location.href = 'mailto:hello@opstowerai.com?subject=' + encodeURIComponent('Start a project: ' + data.service + ' for ' + data.business) + '&body=' + encodeURIComponent(lines.join('\n'));
+        location.href = 'mailto:hello@opstower.ai?subject=' + encodeURIComponent('Start a project: ' + data.service + ' for ' + data.business) + '&body=' + encodeURIComponent(lines.join('\n'));
       }
       document.querySelector('#doneView h2').textContent = 'Almost done.';
       document.getElementById('donePreview').hidden = false;
