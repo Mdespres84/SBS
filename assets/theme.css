@@ -142,3 +142,4 @@ body.legal{line-height:1.65}
 .legal .fine{font-size:14px;color:var(--mute)}
 .chart .cap .w{white-space:pre}
 .product{white-space:nowrap;flex:none}
+header.top.product-bar .in>.btn{width:auto;margin-left:auto}
