@@ -1,0 +1,10 @@
+Fonts in this folder, as served by Google Fonts:
+
+- Anybody: Copyright 2020 The Anybody Project Authors
+- Host Grotesk: Copyright 2023 The Host Grotesk Project Authors
+
+Both are licensed under the SIL Open Font License, Version 1.1 (https://openfontlicense.org).
+
+TODO before launch: add the full licence files from the official repository:
+https://github.com/google/fonts/blob/main/ofl/anybody/OFL.txt
+https://github.com/google/fonts/blob/main/ofl/hostgrotesk/OFL.txt

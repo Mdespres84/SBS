@@ -1,130 +1,38 @@
-<!doctype html>
+<!DOCTYPE html>
 <html lang="en">
 <head>
 <meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
 <!-- LAUNCH VERSION: on launch day this replaces index.html. Hidden from search until then. -->
 <meta name="robots" content="noindex, nofollow">
-<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
 <title>I Made It by OpsTower | Launch your personal brand</title>
+<link rel="canonical" href="https://opstower.ai/imadeit/">
 <meta name="description" content="A guided AI interview turns your real experience into a personal website and one-page résumé, published free. A hand up, not a handout.">
-<meta property="og:title" content="I Made It by OpsTower">
-<meta property="og:description" content="You built the career. Now launch the brand.">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="OpsTower">
 <meta property="og:url" content="https://opstower.ai/imadeit/">
-<link rel="preconnect" href="https://fonts.googleapis.com">
-<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Chakra+Petch:wght@500;600;700&family=IBM+Plex+Sans:wght@400;500;600&family=IBM+Plex+Mono:wght@500;600&display=swap" rel="stylesheet">
-<style>
-:root{--ink:#F2F3FA;--body:#D6D9F0;--muted:#B4B8D6;--ground:#080B1F;--card:#121845cc;--accent:#FF5A36;--accent-hi:#FF8E6E;--tint:rgba(255,90,54,.16);--on-dark:#B4B8D6}
-*{box-sizing:border-box}
-a{color:var(--ink)}
-a:hover{color:#D93A17}
-h1,h2,h3{color:var(--ink);margin:0}
-p{margin:0}
-.w{max-width:1160px;margin:0 auto;padding:0 max(16px,4vw)}
-.disp{font-family:var(--h);}
-.stack{display:flex;flex-direction:column}
-.row{display:flex;gap:12px;flex-wrap:wrap;align-items:center}
-.g3{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:20px}
-.g4{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:16px}
-.g2{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:20px}
-section{padding:88px 0}
-.tag{align-self:flex-start;font-size:13px;font-weight:700;letter-spacing:.12em;text-transform:uppercase;color:var(--ink);background:var(--tint);padding:6px 12px;border-radius:999px}
-.hero{padding:72px 0 88px}
-.hero .stack{gap:28px}
-.hero h1{font-weight:700;font-size:clamp(46px,7.4vw,104px);line-height:.98;max-width:15ch}
-.lede{font-size:21px;max-width:40rem;color:#3A3F48}
-.small{font-size:14px;color:var(--muted)}
-h2.big{font-weight:700;font-size:clamp(34px,4vw,52px);line-height:1.05}
-.go{display:inline-flex;align-items:center;justify-content:center;min-height:56px;padding:0 30px;border-radius:12px;background:var(--accent);color:var(--ink);font-weight:700;font-size:17px;text-decoration:none;border:0;font-family:inherit;cursor:pointer}
-.go:hover{background:var(--accent-hi);color:var(--ink)}
-.ghost{display:inline-flex;align-items:center;justify-content:center;min-height:56px;padding:0 26px;border-radius:12px;border:1.5px solid var(--ink);color:var(--ink);font-weight:600;font-size:17px;text-decoration:none}
-.spots{align-self:flex-start;display:inline-flex;align-items:center;gap:10px;font-weight:700;color:var(--ink);background:#fff;border-radius:999px;padding:8px 16px;font-size:15px}
-.dot{width:10px;height:10px;border-radius:50%;background:var(--accent)}
-.step{gap:12px;border-top:3px solid var(--ink);padding-top:20px}
-.num{font-family:var(--h);font-weight:700;font-size:44px;color:var(--accent);line-height:1}
-.card{background:var(--card);border-radius:16px;padding:24px;gap:8px}
-.card h3{font-size:19px}
-.card p{font-size:15px}
-.dark{background:var(--ink);color:var(--on-dark);padding:96px 0}
-.dark h2{font-weight:700;font-size:clamp(40px,5.4vw,76px);line-height:1;color:#fff;max-width:16ch}
-.dark h3{color:#fff;font-size:20px}
-.price{background:#fff;border-radius:18px;padding:32px;gap:14px}
-.price.main{border:2px solid var(--ink)}
-.amt{font-family:var(--h);font-weight:700;font-size:60px;color:var(--ink);line-height:1}
-.amt small{font-family:var(--b);font-size:18px;font-weight:500;color:var(--muted)}
-.was{font-size:20px;color:var(--muted);text-decoration:line-through;font-weight:600}
-.badge{align-self:flex-start;font-size:12px;font-weight:700;letter-spacing:.1em;text-transform:uppercase;background:var(--accent);color:var(--ink);padding:5px 10px;border-radius:999px}
-.incl{margin:0;padding-left:20px;display:flex;flex-direction:column;gap:4px;font-size:16px}
-.agree{display:flex;gap:10px;align-items:flex-start;font-size:15px}
-.agree input{width:22px;height:22px;margin-top:2px;accent-color:var(--ink);flex:0 0 auto}
-.buy[aria-disabled="true"]{opacity:.45;pointer-events:none}
-.note{font-size:14px;color:var(--muted)}
-.policy{background:#fff;border-radius:18px;padding:32px;gap:12px}
-.policy ul{margin:0;padding-left:20px;display:flex;flex-direction:column;gap:6px}
-.faq details{border-top:1.5px solid #D6D4CD;padding:18px 0}
-.faq details:last-child{border-bottom:1.5px solid #D6D4CD}
-.faq summary{cursor:pointer;font-weight:700;color:var(--ink);font-size:19px;list-style:none;display:flex;justify-content:space-between;gap:16px}
-.faq summary::-webkit-details-marker{display:none}
-.faq summary::after{content:"+";font-family:var(--h);font-size:26px;line-height:1;color:var(--accent)}
-.faq details[open] summary::after{content:"–"}
-.faq p{margin-top:10px;max-width:64ch}
-.cta{background:var(--accent)}
-.cta h2{font-weight:700;font-size:clamp(40px,5.4vw,76px);line-height:1;max-width:14ch}
-.cta .go{background:var(--ink);color:#fff}
-.cta .go:hover{background:#2B2F36;color:#fff}
-@media (max-width:860px){
-.g3,.g4,.g2{grid-template-columns:minmax(0,1fr)}
-section{padding:64px 0}
-.hero{padding:48px 0 64px}
-.go,.ghost{width:100%}
-}
-a:hover{color:var(--accent-hi)}
-.lede{color:var(--body)}
-.go,.go:hover,.badge{color:#160600}
-.go{box-shadow:0 0 28px -4px var(--oG)}
-.ghost{border-color:var(--v);background:#9D8CFF14;box-shadow:0 0 22px -8px var(--vG)}
-.spots{background:var(--field);border:1px solid var(--line)}
-.step{border-top:2px solid var(--o)}
-.card,.price,.policy{background:var(--glass);border:1px solid var(--line);border-radius:16px}
-.price.main{border:1px solid var(--o);box-shadow:0 0 0 1px var(--o),0 0 60px -10px var(--oG)}
-.alt{background:#0E133699;border-block:1px solid var(--line)}
-.dark{background:#0B1030;border-block:1px solid var(--line)}
-.faq details,.faq details:last-child{border-color:var(--line)}
-.agree input{accent-color:var(--o)}
-.cta{background:linear-gradient(135deg,#3A153099,#121845cc);border-block:1px solid var(--o)}
-.cta .go,.cta .go:hover{background:var(--o);color:#160600}
-
-</style>
-<meta name="color-scheme" content="dark">
-<meta name="theme-color" content="#080B1F">
-<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='14' fill='%230B0D17'/%3E%3Cg fill='none' stroke='%23FF5A36' stroke-width='2.4' stroke-linecap='round'%3E%3Cpath d='M25.5 7.5Q22.5 12 25.5 16.5M38.5 7.5Q41.5 12 38.5 16.5'/%3E%3C/g%3E%3Ccircle cx='32' cy='12' r='4' fill='%23FF5A36'/%3E%3Cpath d='M18 21h28l-4 10H22z' fill='%23EEF0F7'/%3E%3Cpath d='M22.5 24h19l-1.1 3.3H23.6z' fill='%230B0D17'/%3E%3Cpath d='M27 31h10l2 23H25z' fill='%23EEF0F7'/%3E%3Crect x='17' y='54' width='30' height='4' rx='1' fill='%23EEF0F7'/%3E%3C/svg%3E">
-<link rel="stylesheet" href="../assets/theme.css">
+<meta property="og:title" content="I Made It by OpsTower | Launch your personal brand">
+<meta property="og:description" content="You built the career. Now launch the brand.">
 <meta property="og:image" content="https://opstower.ai/assets/og.png">
 <meta property="og:image:width" content="1200">
 <meta property="og:image:height" content="630">
-<meta property="og:image:alt" content="OpsTower: You're on the job. We've got the phones.">
+<meta property="og:image:alt" content="OpsTower: We do it so you don't have to.">
 <meta name="twitter:card" content="summary_large_image">
+<meta name="theme-color" content="#FFB8D2">
+<link rel="icon" href="../assets/favicon.svg" type="image/svg+xml">
+<link rel="preload" href="../assets/fonts/anybody.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="../assets/site.css">
 </head>
-<body class="im">
-<svg width="0" height="0" style="position:absolute" aria-hidden="true">
- <symbol id="mA" viewBox="0 0 64 64">
-  <g fill="none" stroke="var(--o)" stroke-width="2.4" stroke-linecap="round"><path d="M25.5 3.5Q22.5 8 25.5 12.5M38.5 3.5Q41.5 8 38.5 12.5"/><path d="M20.5 1Q15.5 8 20.5 15M43.5 1Q48.5 8 43.5 15" opacity=".55"/></g>
-  <circle cx="32" cy="8" r="4" fill="var(--o)"/>
-  <path d="M18 18h28l-4 11H22z" fill="currentColor"/><path d="M22.5 21h19l-1.2 3.6H23.7z" fill="var(--cut)"/>
-  <path d="M27 29h10l2.2 27H24.8z" fill="currentColor"/><rect x="16" y="57" width="32" height="4" rx="1" fill="currentColor"/>
- </symbol>
-</svg>
-
-<header class="top product-bar"><div class="in">
- <a class="product" href="#top" aria-label="I Made It by OpsTower, home"><b>I Made It</b><small>by <svg width="14" height="14" aria-hidden="true"><use href="#mA"/></svg> Ops<strong>Tower</strong></small></a>
- <a class="btn go" href="#buy">Get started</a>
-</div></header>
-
-<main id="top">
-<section class="hero">
+<body class="c-pink im">
+<a class="skip" href="#main">Skip to content</a>
+<header class="top pad"><a class="logo" href="#main" aria-label="I Made It by OpsTower, home">I Made It<small>by OpsTower<span class="dot">.</span></small></a>
+<nav aria-label="Main"><a href="../ai-services.html">AI services</a><a href="../ai-ads.html">AI video ads</a><a href="../photos.html">Marketing photos</a><a href="../websites.html">Websites</a><a href="../revops.html">RevOps</a><a href="../imadeit/" aria-current="page">I Made It</a></nav><a class="btn" href="#buy">Get started</a>
+<details class="menu"><summary>Menu</summary><div><a href="../ai-services.html">AI services</a><a href="../ai-ads.html">AI video ads</a><a href="../photos.html">Marketing photos</a><a href="../websites.html">Websites</a><a href="../revops.html">RevOps</a><a href="../imadeit/" aria-current="page">I Made It</a><a href="#buy">Get started</a><a href="../google-profile/">Google profile care</a></div></details></header>
+<main id="main">
+<section class="hero-im">
 <div class="w stack">
 <div class="tag">A hand up, not a handout</div>
-<h1 class="disp">You built the career. Now launch the brand.</h1>
+<h1>You built the career. Now launch the brand.</h1>
 <p class="lede">Answer a guided interview about your real experience. The AI turns it into a personal website, a one-page résumé, and a step-by-step path to publish it free. You do the work, you keep the site, and on launch day you get to say it: I made it.</p>
 <div class="row">
 <a class="go" href="#buy">Build my site:&nbsp;<span data-price>$99</span></a>
@@ -134,7 +42,7 @@ a:hover{color:var(--accent-hi)}
 </div>
 </section>
 
-<section id="how" class="alt">
+<section id="how" class="band-w">
 <div class="w stack" style="gap:40px">
 <h2 class="disp big">Three steps. One afternoon.</h2>
 <div class="g3">
@@ -157,9 +65,9 @@ a:hover{color:var(--accent-hi)}
 </div>
 </section>
 
-<section class="dark">
+<section class="band-k">
 <div class="w stack" style="gap:40px">
-<h2 class="disp">A hand up, <span style="color:var(--accent)">not a handout.</span></h2>
+<h2 class="disp">A hand up, <span>not a handout.</span></h2>
 <div class="g3">
 <div class="stack" style="gap:8px"><h3>Your facts only</h3><p>The AI never invents a result, a title, or a quote. A missing fact becomes a question.</p></div>
 <div class="stack" style="gap:8px"><h3>You approve everything</h3><p>Nothing goes on your site until you've checked it.</p></div>
@@ -172,12 +80,12 @@ a:hover{color:var(--accent-hi)}
 <div class="w stack" style="gap:32px">
 <div class="stack" style="gap:8px">
 <h2 class="disp big">Get started</h2>
-<p style="color:var(--muted)">One payment to build your site. Updates are optional.</p>
+<p>One payment to build your site. Updates are optional.</p>
 </div>
 <div class="g2">
 <div class="stack price main">
 <div class="badge" data-founding-badge>Founding price</div>
-<div style="font-weight:700;color:var(--ink);font-size:20px">Build your site</div>
+<div style="font-weight:700;font-size:20px">Build your site</div>
 <div class="row" style="gap:14px;align-items:baseline"><div class="amt"><span data-price>$99</span> <small>one time</small></div><span class="was" data-was>$149</span></div>
 <ul class="incl">
 <li>The full guided AI interview</li>
@@ -191,9 +99,9 @@ a:hover{color:var(--accent-hi)}
 <p class="note" data-buy-note>Secure checkout by Stripe.</p>
 </div>
 <div class="stack price">
-<div style="font-weight:700;color:var(--ink);font-size:20px">The Toolbox (optional)</div>
+<div style="font-weight:700;font-size:20px">The Toolbox (optional)</div>
 <div class="amt">$39 <small>a year</small></div>
-<p style="font-weight:600;color:var(--ink);margin-top:-6px">or $4 a month. Paying yearly saves you $9.</p>
+<p style="font-weight:600;margin-top:-6px">or $4 a month. Paying yearly saves you $9.</p>
 <ul class="incl">
 <li>AI update sessions: new job, new results, new quotes</li>
 <li>A yearly career refresh interview</li>
@@ -214,12 +122,12 @@ a:hover{color:var(--accent-hi)}
 <li><b>If you haven't started:</b> ask within 7 days of buying and you get a full refund, as long as you haven't started the interview.</li>
 <li><b>Not covered:</b> choosing not to publish, changing your mind after your site is built, or skipping steps in the guide.</li>
 </ul>
-<p class="note">To ask for a refund, email <a href="mailto:hello@opstower.ai?subject=I%20Made%20It%20refund">hello@opstower.ai</a> with the email you bought with.</p>
+<p class="note">To ask for a refund, email <a href="mailto:info@opstower.ai?subject=I%20Made%20It%20refund">info@opstower.ai</a> with the email you bought with.</p>
 </div>
 </div>
 </section>
 
-<section class="alt">
+<section class="band-w">
 <div class="w stack" style="gap:24px">
 <h2 class="disp big">Questions</h2>
 <div class="faq">
@@ -232,48 +140,18 @@ a:hover{color:var(--accent-hi)}
 </div>
 </section>
 
-<section class="cta">
+<section class="band-k">
 <div class="w stack" style="gap:24px">
 <h2 class="disp">Your next chapter starts here.</h2>
 <a class="go" href="#buy" style="align-self:flex-start">Build my site:&nbsp;<span data-price>$99</span></a>
 </div>
 </section>
 </main>
-
-<footer class="site"><div class="in">
- <div class="meta">
-  <a class="logo" href="../index.html" aria-label="OpsTower home"><svg width="1.15em" height="1.15em" aria-hidden="true"><use href="#mA"/></svg><span>Ops<b>Tower</b></span></a>
-  <span>We do it so you don't have to. · Tampa Bay, FL · <a href="tel:+18135863236">(813) 586-3236</a></span>
-  <p>Your information is only used for I Made It. Never sold.</p>
- </div>
- <nav class="fnav" aria-label="More from OpsTower"><a href="../start.html">Start a project</a><a href="../google-profile/">Google Profile care</a><a href="../ai-ads.html">AI video ads</a><a href="../photos.html">Marketing photos</a><a href="../revops.html">RevOps consulting</a><a href="../foundations/">The book</a><a href="terms.html">Terms</a><a href="privacy.html">Privacy</a><a href="mailto:hello@opstower.ai">hello@opstower.ai</a></nav>
-</div></footer>
-
-<script>
-/* ===== Settings ===== */
-var CHECKOUT_URL = '';       /* Stripe Payment Link for the build; blank = button stays off */
-var FOUNDING_SPOTS_LEFT = 10; /* set to 0 when the 10 founding spots are gone */
-
-(function () {
-  var founding = FOUNDING_SPOTS_LEFT > 0;
-  var price = founding ? '$99' : '$149';
-  document.querySelectorAll('[data-price]').forEach(function (el) { el.textContent = price; });
-  document.querySelectorAll('[data-spots]').forEach(function (el) { el.textContent = FOUNDING_SPOTS_LEFT; });
-  if (!founding) {
-    document.querySelectorAll('[data-spots-wrap],[data-founding-badge],[data-was]').forEach(function (el) { el.remove(); });
-  }
-  var agree = document.querySelector('[data-agree]');
-  var buy = document.querySelector('[data-buy]');
-  var note = document.querySelector('[data-buy-note]');
-  if (!CHECKOUT_URL) { note.textContent = 'Checkout opens on launch day.'; }
-  function sync() {
-    var on = agree.checked && !!CHECKOUT_URL;
-    buy.setAttribute('aria-disabled', on ? 'false' : 'true');
-    buy.href = on ? CHECKOUT_URL : '#';
-  }
-  agree.addEventListener('change', sync);
-  sync();
-})();
-</script>
+<footer class="foot pad"><a class="logo" href="../index.html" aria-label="OpsTower home">OpsTower<span class="dot">.</span></a>
+<p>We do it so you don't have to. Tampa Bay. <a href="tel:+18135863236">(813) 586-3236</a> · <a href="mailto:info@opstower.ai">info@opstower.ai</a></p>
+<p>Your information is only used for I Made It. Never sold.</p>
+<nav aria-label="More from OpsTower"><a href="../ai-services.html">AI services</a><a href="../ai-ads.html">AI video ads</a><a href="../photos.html">Marketing photos</a><a href="../websites.html">Websites</a><a href="../revops.html">RevOps</a><a href="../imadeit/">I Made It</a><a href="../google-profile/">Google profile care</a><a href="../foundations/">The book</a><a href="../start.html">Start a project</a><a href="../privacy.html">Privacy</a><a href="terms.html">Terms</a><a href="privacy.html">I Made It privacy</a></nav></footer>
+<script type="module" src="../assets/js/site.js"></script>
+<script src="../assets/js/imadeit-launch.js" defer></script>
 </body>
 </html>

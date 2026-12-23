@@ -1,8 +1,8 @@
 # OpsTower
 
-> OpsTower is the operations command center for small businesses in Tampa Bay, Florida. We do it so you don't have to: websites, AI chatbots, missed-call text-back, follow-ups, review requests and Google Business Profile care, set up and run for you. You approve every message before it goes live. Month-to-month plans, no contract. Formerly Mindhelm AI / Streak Business Solutions. Phone (813) 586-3236, email hello@opstower.ai.
+> OpsTower does AI services, AI video ads, marketing photos, websites and RevOps tools for growing businesses in Tampa Bay, Florida. We do it so you don't have to: chatbots, follow-ups, review requests and Google Business Profile care, set up and run for you. Missed-call text-back starts once carriers approve the number. AI-made ads and photos are labeled as AI. You approve every message before it goes live. Month-to-month plans, no contract. Formerly Mindhelm AI / Streak Business Solutions. Phone (813) 586-3236, email info@opstower.ai.
 
-## The four towers (each includes everything in the one before it)
+## AI services packages: the four towers (each includes everything in the one before it)
 - Watch: AI Website $500 setup + $99/month (up to 5 pages, built for phones, hosting, Google-ready, contact form, small changes, monthly report; live in about two weeks). AI Website + Chat $700 + $149/month. Growth bundle (website, chat, one automation) $850 + $199/month.
 - Control: $1,000 setup + $297/month. Growth bundle plus missed-call text-back, past-customer reactivation and review requests.
 - Command: $1,250 setup + $449/month. Control plus no-show reminders, follow-up on Facebook and Instagram ad leads, and review requests sent when an invoice is paid.
@@ -12,10 +12,12 @@
 - Moving up a tower costs only the difference in setup.
 
 ## Pages
-- [Home: towers, services, FAQ](https://opstower.ai/)
-- [Start a project](https://opstower.ai/start.html)
-- [Google Business Profile management](https://opstower.ai/google-profile/)
+- [Home](https://opstower.ai/)
+- [AI services: packages, missed-call calculator, questions](https://opstower.ai/ai-services.html)
 - [AI video ads](https://opstower.ai/ai-ads.html)
 - [Marketing photos](https://opstower.ai/photos.html)
+- [Websites](https://opstower.ai/websites.html)
 - [RevOps tools](https://opstower.ai/revops.html)
+- [Google Business Profile management](https://opstower.ai/google-profile/)
 - [I Made It: personal websites from a résumé](https://opstower.ai/imadeit/)
+- [Start a project](https://opstower.ai/start.html)

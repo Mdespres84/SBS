@@ -1,162 +1,44 @@
 <!DOCTYPE html>
 <html lang="en">
 <head>
-  <meta charset="UTF-8" />
-  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <title>Google Business Profile Management · OpsTower</title>
-<link rel="canonical" href="https://opstower.ai/google-profile/" />
-  <meta name="description" content="Google Business Profile management for Tampa Bay service businesses: review replies, weekly posts, accurate hours and photos, and a monthly report. Start with a free profile check." />
-  <link rel="preconnect" href="https://fonts.googleapis.com" />
-  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
-  <link href="https://fonts.googleapis.com/css2?family=Chakra+Petch:wght@500;600;700&family=IBM+Plex+Sans:wght@400;500;600&family=IBM+Plex+Mono:wght@500;600&display=swap" rel="stylesheet" />
-  <style>
-:root{--bg2:#0E133699;--bg3:#0B1030;--border:#2B3270;--accent:#FF5A36;--accent2:#FF8E6E;--blue:#9D8CFF;--blue2:#9D8CFF;--green:#7CF0A0;--text:#F2F3FA;--muted:#B4B8D6;--card:#121845cc}
-*,*::before,*::after{ box-sizing: border-box; margin: 0; padding: 0; }
-.hero{ padding: 88px 24px 64px; text-align: center; max-width: 860px; margin: 0 auto; }
-.hero-badge{
-      display: inline-block; background: rgba(157,140,255,.12); border: 1px solid rgba(157,140,255,.3);
-      color: var(--blue2); font-size: 13px; font-weight: 600; padding: 6px 18px; border-radius: 100px;
-      margin-bottom: 24px; letter-spacing: .04em;
-    }
-.hero h1{ font-size: clamp(34px, 6vw, 60px); font-weight:700; line-height: 1.08;  margin-bottom: 20px; }
-.hero h1 em{ font-style: normal; color: var(--accent); }
-.hero p{ font-size: 18px; color: var(--muted); max-width: 600px; margin: 0 auto 36px; line-height: 1.7; }
-.ctas{ display: flex; gap: 14px; justify-content: center; flex-wrap: wrap; }
-.fine{ font-size: 13px; color: var(--muted); margin-top: 14px; }
-.section{ padding: 72px 24px; }
-.section.alt{ background: var(--bg2); border-top: 1px solid var(--border); border-bottom: 1px solid var(--border); }
-.inner{ max-width: 1040px; margin: 0 auto; }
-.label{ font-size: 12px; font-weight: 700; letter-spacing: .1em; text-transform: uppercase; color: var(--accent); margin-bottom: 12px; }
-.title{ font-size: clamp(26px, 4vw, 40px); font-weight:700;  line-height: 1.15; margin-bottom: 14px; }
-.sub{ font-size: 17px; color: var(--muted); max-width: 600px; line-height: 1.65; margin-bottom: 40px; }
-.grid{ display: grid; grid-template-columns: repeat(auto-fit, minmax(260px, 1fr)); gap: 16px; }
-.card{ background: var(--card); border: 1px solid var(--border); border-radius: 12px; padding: 24px; }
-.card.warn{ border-left: 3px solid #FF5A36; }
-.card.good{ border-left: 3px solid var(--green); }
-.card h3{ font-size: 16px; font-weight: 700; margin-bottom: 8px; }
-.card p{ font-size: 14px; color: var(--muted); line-height: 1.6; }
-.steps{ list-style: none; counter-reset: step; display: grid; gap: 14px; max-width: 720px; }
-.steps li{
-      counter-increment: step; background: var(--card); border: 1px solid var(--border); border-radius: 12px;
-      padding: 20px 20px 20px 68px; position: relative; color: var(--muted); font-size: 15px;
-    }
-.steps li strong{ color: var(--text); display: block; margin-bottom: 2px; }
-.steps li::before{
-      content: counter(step); position: absolute; left: 20px; top: 20px; width: 32px; height: 32px; border-radius: 50%;
-      background: rgba(255,90,54,.12); border: 2px solid var(--accent); color: var(--accent);
-      font-weight:700; font-size: 14px; display: flex; align-items: center; justify-content: center;
-    }
-.cta-box{ text-align: center; max-width: 680px; margin: 0 auto; }
-@media (max-width: 600px){
-.hero{ padding: 56px 16px 48px; }
-.section{ padding: 56px 16px; }
-.btn-primary,.btn-ghost{ width: 100%; text-align: center; }
-}
-</style>
-<meta name="color-scheme" content="dark">
-<meta name="theme-color" content="#080B1F">
-<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='14' fill='%230B0D17'/%3E%3Cg fill='none' stroke='%23FF5A36' stroke-width='2.4' stroke-linecap='round'%3E%3Cpath d='M25.5 7.5Q22.5 12 25.5 16.5M38.5 7.5Q41.5 12 38.5 16.5'/%3E%3C/g%3E%3Ccircle cx='32' cy='12' r='4' fill='%23FF5A36'/%3E%3Cpath d='M18 21h28l-4 10H22z' fill='%23EEF0F7'/%3E%3Cpath d='M22.5 24h19l-1.1 3.3H23.6z' fill='%230B0D17'/%3E%3Cpath d='M27 31h10l2 23H25z' fill='%23EEF0F7'/%3E%3Crect x='17' y='54' width='30' height='4' rx='1' fill='%23EEF0F7'/%3E%3C/svg%3E">
-<link rel="stylesheet" href="../assets/theme.css">
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Google Business Profile Management · OpsTower</title>
+<link rel="canonical" href="https://opstower.ai/google-profile/">
+<meta name="description" content="Google Business Profile management for Tampa Bay service businesses: review replies, weekly posts, accurate hours and photos, and a monthly report. Start with a free profile check.">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="OpsTower">
+<meta property="og:url" content="https://opstower.ai/google-profile/">
+<meta property="og:title" content="Google Business Profile Management · OpsTower">
+<meta property="og:description" content="Google Business Profile management for Tampa Bay service businesses: review replies, weekly posts, accurate hours and photos, and a monthly report. Start with a free profile check.">
 <meta property="og:image" content="https://opstower.ai/assets/og.png">
 <meta property="og:image:width" content="1200">
 <meta property="og:image:height" content="630">
-<meta property="og:image:alt" content="OpsTower: You're on the job. We've got the phones.">
+<meta property="og:image:alt" content="OpsTower: We do it so you don't have to.">
 <meta name="twitter:card" content="summary_large_image">
+<meta name="theme-color" content="#E8E9E6">
+<link rel="icon" href="../assets/favicon.svg" type="image/svg+xml">
+<link rel="preload" href="../assets/fonts/anybody.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="../assets/site.css">
 </head>
 <body class="gp">
-<svg width="0" height="0" style="position:absolute" aria-hidden="true">
- <symbol id="mA" viewBox="0 0 64 64">
-  <g fill="none" stroke="var(--o)" stroke-width="2.4" stroke-linecap="round"><path d="M25.5 3.5Q22.5 8 25.5 12.5M38.5 3.5Q41.5 8 38.5 12.5"/><path d="M20.5 1Q15.5 8 20.5 15M43.5 1Q48.5 8 43.5 15" opacity=".55"/></g>
-  <circle cx="32" cy="8" r="4" fill="var(--o)"/>
-  <path d="M18 18h28l-4 11H22z" fill="currentColor"/><path d="M22.5 21h19l-1.2 3.6H23.7z" fill="var(--cut)"/>
-  <path d="M27 29h10l2.2 27H24.8z" fill="currentColor"/><rect x="16" y="57" width="32" height="4" rx="1" fill="currentColor"/>
- </symbol>
-</svg>
-
-<header class="top"><div class="in">
- <a class="logo" href="../index.html" aria-label="OpsTower home"><svg width="1.15em" height="1.15em" aria-hidden="true"><use href="#mA"/></svg><span>Ops<b>Tower</b></span></a>
- <span class="status"><i></i>Control Room online</span>
- <nav class="main" aria-label="Main"><a href="../index.html#catch">What we catch</a><a href="../index.html#cost">Missed-call cost</a><a href="../index.html#towers">Packages</a><a href="../index.html#faq">Questions</a></nav>
- <a class="btn go" href="#check">Free Profile Check</a>
- <button class="burger" type="button" aria-label="Open menu" aria-expanded="false" aria-controls="mnav"><svg width="22" height="22" viewBox="0 0 22 22" aria-hidden="true"><path d="M3 6h16M3 11h16M3 16h16" stroke="currentColor" stroke-width="2.2" stroke-linecap="round"/></svg></button>
-</div>
- <nav class="mnav" id="mnav" aria-label="Menu" hidden><a href="../index.html#catch">What we catch</a><a href="../index.html#cost">Missed-call cost</a><a href="../index.html#towers">Packages</a><a href="../index.html#faq">Questions</a><a href="../start.html">Start a project</a><a href="../google-profile/" aria-current="page">Google Profile care</a><a href="../ai-ads.html">AI video ads</a><a href="../photos.html">Marketing photos</a><a href="../revops.html">RevOps consulting</a><a href="../foundations/">The book</a><a href="../imadeit/">I Made It</a><a class="btn go" href="#check">Free Profile Check</a></nav>
-</header>
-
-<section class="hero">
-  <div class="hero-badge">Google Business Profile Management · Tampa Bay</div>
-  <h1>When someone searches nearby,<br/>do they <em>call you</em> or the next listing?</h1>
-  <p>We keep your Google Business Profile working for you: every review answered, fresh posts every week, correct hours and photos, and a short monthly report showing how customers find you.</p>
-  <div class="ctas">
-    <a href="mailto:info@opstower.ai?subject=Free%20Google%20profile%20check&amp;body=Business%20name%3A%0ACity%3A%0ABest%20phone%20or%20email%20to%20reach%20you%3A%0A" class="btn-primary">Get a Free Profile Check</a>
-    <a href="#included" class="btn-ghost">What's Included</a>
-  </div>
-  <div class="fine">No cost, no obligation. You get your 3 highest-impact fixes either way.</div>
-</section>
-
-<section class="section alt">
-  <div class="inner">
-    <div class="label">Sound familiar?</div>
-    <h2 class="title">The profile is set up. Then nobody touches it.</h2>
-    <p class="sub">These are the gaps we see most often on local service listings, and each one costs calls.</p>
-    <div class="grid">
-      <div class="card warn"><h3>Reviews nobody answers</h3><p>Unanswered reviews, especially the bad ones, tell searchers nobody is home.</p></div>
-      <div class="card warn"><h3>Not enough reviews</h3><p>Ten reviews against a competitor's eighty usually loses the click.</p></div>
-      <div class="card warn"><h3>Missing hours, website or photos</h3><p>An incomplete profile ranks lower and looks closed.</p></div>
-      <div class="card warn"><h3>Last post: years ago</h3><p>Fresh posts and photos signal an active business to Google and to customers.</p></div>
-    </div>
-  </div>
-</section>
-
-<section class="section" id="included">
-  <div class="inner">
-    <div class="label">What's included</div>
-    <h2 class="title">Done for you, every month</h2>
-    <p class="sub">You keep running the business. We keep the profile current.</p>
-    <div class="grid">
-      <div class="card good"><h3>Review replies</h3><p>A thoughtful reply to every review, usually within one business day. Negative reviews get a careful response, and we check with you first.</p></div>
-      <div class="card good"><h3>Review requests</h3><p>A simple way to ask happy customers for a review after each job.</p></div>
-      <div class="card good"><h3>Weekly posts</h3><p>Before-and-after photos, offers and updates, written in your voice.</p></div>
-      <div class="card good"><h3>Profile accuracy</h3><p>Hours, services, service area, categories and photos, kept right. Your name, address and phone made consistent across the web.</p></div>
-      <div class="card good"><h3>Monthly report</h3><p>One page: calls, direction requests, website clicks, new reviews, and what we're doing next.</p></div>
-    </div>
-  </div>
-</section>
-
-<section class="section alt" id="check">
-  <div class="inner">
-    <div class="label">How the free check works</div>
-    <h2 class="title">Three steps, ten minutes of your time</h2>
-    <ol class="steps">
-      <li><strong>Send us your business name and city.</strong>One email. No forms, no call required.</li>
-      <li><strong>We review your Google profile.</strong>Reviews, replies, hours, photos, posts, and how you compare with the businesses ranking above you.</li>
-      <li><strong>You get your 3 highest-impact fixes.</strong>Written out so you can make them yourself, or have us handle them.</li>
-    </ol>
-  </div>
-</section>
-
-<section class="section">
-  <div class="cta-box">
-    <h2 class="title">See what your profile is missing</h2>
-    <p class="sub" style="margin:0 auto 28px;">Free for Tampa Bay service businesses. One check per business.</p>
-    <a href="mailto:info@opstower.ai?subject=Free%20Google%20profile%20check&amp;body=Business%20name%3A%0ACity%3A%0ABest%20phone%20or%20email%20to%20reach%20you%3A%0A" class="btn-primary">Get a Free Profile Check</a>
-  </div>
-</section>
-
-<footer class="site"><div class="in">
- <div class="meta">
-  <a class="logo" href="../index.html" aria-label="OpsTower home"><svg width="1.15em" height="1.15em" aria-hidden="true"><use href="#mA"/></svg><span>Ops<b>Tower</b></span></a>
-  <span>We do it so you don't have to. · Tampa Bay, FL · <a href="tel:+18135863236">(813) 586-3236</a></span>
-  <p>Not affiliated with or endorsed by Google. Google Business Profile is a trademark of Google LLC.</p>
- </div>
- <nav class="fnav" aria-label="More from OpsTower"><a href="../start.html">Start a project</a><a href="../google-profile/">Google Profile care</a><a href="../ai-ads.html">AI video ads</a><a href="../photos.html">Marketing photos</a><a href="../revops.html">RevOps consulting</a><a href="../foundations/">The book</a><a href="../imadeit/">I Made It</a><a href="../privacy.html">Privacy</a></nav>
-</div></footer>
-
-<script>
-(function(){const b=document.querySelector('.burger'),m=document.getElementById('mnav');
-const set=o=>{b.setAttribute('aria-expanded',o);b.setAttribute('aria-label',o?'Close menu':'Open menu');m.hidden=!o};
-b.addEventListener('click',()=>set(m.hidden));m.addEventListener('click',e=>{if(e.target.closest('a'))set(false)});
-addEventListener('keydown',e=>{if(e.key==='Escape'&&!m.hidden){set(false);b.focus()}});})();
-</script>
+<a class="skip" href="#main">Skip to content</a>
+<header class="top pad"><a class="logo" href="../index.html" aria-label="OpsTower home">OpsTower<span class="dot">.</span></a>
+<nav aria-label="Main"><a href="../ai-services.html">AI services</a><a href="../ai-ads.html">AI video ads</a><a href="../photos.html">Marketing photos</a><a href="../websites.html">Websites</a><a href="../revops.html">RevOps</a><a href="../imadeit/">I Made It</a></nav><a class="btn" href="../start.html?service=Google%20profile%20care">Start a project</a>
+<details class="menu"><summary>Menu</summary><div><a href="../ai-services.html">AI services</a><a href="../ai-ads.html">AI video ads</a><a href="../photos.html">Marketing photos</a><a href="../websites.html">Websites</a><a href="../revops.html">RevOps</a><a href="../imadeit/">I Made It</a><a href="../start.html?service=Google%20profile%20care">Start a project</a><a href="../google-profile/">Google profile care</a></div></details></header>
+<main id="main">
+<div class="pad intro"><h1>When someone searches nearby, do they call you?</h1>
+<p class="lede">We keep your Google Business Profile working for you: every review answered, fresh posts every week, correct hours and photos, and a short monthly report showing how customers find you.</p>
+<div class="row-btns"><a href="mailto:info@opstower.ai?subject=Free%20Google%20profile%20check&amp;body=Business%20name%3A%0ACity%3A%0ABest%20phone%20or%20email%20to%20reach%20you%3A%0A" class="btn">Get a free profile check</a><a href="#included" class="btn ghost">What's included</a></div>
+<p class="note">No cost, no obligation. You get your 3 highest-impact fixes either way.</p></div>
+<section class="pad sec band-w"><div class="split"><div class="head"><h2>Set up, then nobody touches it.</h2><p>These are the gaps we see most often on local service listings, and each one costs calls.</p></div><ul class="checks"><li><h3>Reviews nobody answers</h3><p>Unanswered reviews, especially the bad ones, tell searchers nobody is home.</p></li><li><h3>Not enough reviews</h3><p>Ten reviews against a competitor's eighty usually loses the click.</p></li><li><h3>Missing hours, website or photos</h3><p>An incomplete profile ranks lower and looks closed.</p></li><li><h3>Last post: years ago</h3><p>Fresh posts and photos signal an active business to Google and to customers.</p></li></ul></div></section>
+<section class="pad sec band-k" id="included"><div class="head"><h2>Done for you, every month</h2><p>You keep running the business. We keep the profile current.</p></div><ul class="rules"><li><h3>Review replies</h3><p>A thoughtful reply to every review, usually within one business day. Negative reviews get a careful response, and we check with you first.</p></li><li><h3>Review requests</h3><p>A simple way to ask happy customers for a review after each job.</p></li><li><h3>Weekly posts</h3><p>Before-and-after photos, offers and updates, written in your voice.</p></li><li><h3>Profile accuracy</h3><p>Hours, services, service area, categories and photos, kept right. Your name, address and phone made consistent across the web.</p></li><li><h3>Monthly report</h3><p>One page: calls, direction requests, website clicks, new reviews, and what we're doing next.</p></li></ul></section>
+<section class="pad sec" id="check"><div class="split"><div class="head"><h2>How the free check works</h2><p>Three steps, ten minutes of your time.</p></div><ol class="nums"><li><h3>Send us your business name and city.</h3><p>One email. No forms, no call required.</p></li><li><h3>We review your Google profile.</h3><p>Reviews, replies, hours, photos, posts, and how you compare with the businesses ranking above you.</p></li><li><h3>You get your 3 highest-impact fixes.</h3><p>Written out so you can make them yourself, or have us handle them.</p></li></ol></div></section>
+<section class="pad sec band-w close"><h2>See what your profile is missing</h2><p>Free for Tampa Bay service businesses. One check per business.</p><div class="row-btns"><a href="mailto:info@opstower.ai?subject=Free%20Google%20profile%20check&amp;body=Business%20name%3A%0ACity%3A%0ABest%20phone%20or%20email%20to%20reach%20you%3A%0A" class="btn">Get a free profile check</a></div></section>
+</main>
+<footer class="foot pad"><a class="logo" href="../index.html" aria-label="OpsTower home">OpsTower<span class="dot">.</span></a>
+<p>We do it so you don't have to. Tampa Bay. <a href="tel:+18135863236">(813) 586-3236</a> · <a href="mailto:info@opstower.ai">info@opstower.ai</a></p>
+<nav aria-label="More from OpsTower"><a href="../ai-services.html">AI services</a><a href="../ai-ads.html">AI video ads</a><a href="../photos.html">Marketing photos</a><a href="../websites.html">Websites</a><a href="../revops.html">RevOps</a><a href="../imadeit/">I Made It</a><a href="../google-profile/">Google profile care</a><a href="../foundations/">The book</a><a href="../start.html">Start a project</a><a href="../privacy.html">Privacy</a></nav></footer>
+<script type="module" src="../assets/js/site.js"></script>
 </body>
 </html>

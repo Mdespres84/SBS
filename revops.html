@@ -1,202 +1,46 @@
 <!DOCTYPE html>
 <html lang="en">
 <head>
-<meta charset="UTF-8" />
-<meta name="viewport" content="width=device-width, initial-scale=1" />
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
 <title>RevOps — OpsTower</title>
-<link rel="canonical" href="https://opstower.ai/revops.html" />
-<meta name="description" content="Dashboards, integrations, automations and AI helpers built for people who run revenue operations. Fractional RevOps taken on case by case." />
-<meta property="og:title" content="RevOps — OpsTower" />
-<meta property="og:description" content="Dashboards, integrations, automations and AI helpers built for people who run revenue operations. Fractional RevOps taken on case by case." />
-<meta property="og:url" content="https://opstower.ai/revops.html" />
-<meta property="og:type" content="website" />
-<link rel="preconnect" href="https://fonts.googleapis.com" />
-<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
-<link href="https://fonts.googleapis.com/css2?family=Chakra+Petch:wght@500;600;700&family=IBM+Plex+Sans:wght@400;500;600&family=IBM+Plex+Mono:wght@500;600&display=swap" rel="stylesheet" />
-<style>
-:root{--paper:#0B1030;--water:#0E133699;--ink:#F2F3FA;--ink2:#B4B8D6;--rule:#2B3270;--mag:#FF5A36;--mag-text:#FF8E6E;--mag-ink:#160600;--night:#0B1030;--night-ink:#F2F3FA;--night-2:#B4B8D6;--night-mag:#FF5A36;--display:var(--h);--text:var(--b);--mono:var(--m);--bad:#ff8a80}
-h1,h2,h3{font-family:var(--display);line-height:1.05;margin:0;text-wrap:balance}
-h2{font-size:clamp(32px,4.4vw,52px);font-weight:700}
-h3{font-size:21px;font-weight:700;line-height:1.2}
-p{margin:0}
-.sr{position:absolute!important;width:1px;height:1px;overflow:hidden;clip-path:inset(50%);white-space:nowrap}
-.wrap{max-width:1240px;margin:0 auto;padding:0 max(5vw,16px)}
-.band{padding-block:clamp(64px,9vw,128px)}
-.lede{font-size:clamp(17px,1.5vw,19px);color:var(--ink2);max-width:62ch;margin-top:18px}
-.water{background:var(--water)}
-.kicker{font:500 13px/1 var(--mono);letter-spacing:.08em;text-transform:uppercase;color:var(--mag-text);margin-bottom:16px}
-.ph-hero{position:relative;overflow:hidden;border-bottom:1px solid var(--rule);background:transparent}
-.ph-hero::before{content:"";position:absolute;inset:auto -10% -40% 30%;height:80%;background:radial-gradient(closest-side,color-mix(in srgb,var(--mag) 16%,transparent),transparent);pointer-events:none}
-.ph-hero-in{position:relative;display:grid;gap:44px;padding-block:48px 64px}
-@media (min-width:960px){
-.ph-hero-in{grid-template-columns:minmax(0,1.05fr) minmax(0,.95fr);align-items:center;padding-block:72px 96px}
-}
-.ph-copy .lede{color:var(--ink)}
-h1{font-size:clamp(40px,5.2vw,70px);font-weight:700;}
-.cta-row{display:flex;flex-wrap:wrap;gap:12px;margin-top:30px}
-.facts{display:flex;flex-wrap:wrap;gap:10px 26px;margin:28px 0 0;padding:0;list-style:none;font-size:15px;font-weight:600}
-.facts li{display:flex;align-items:center;gap:9px}
-.facts svg{flex:none;width:16px;height:16px;color:var(--mag-text)}
-.grid3{display:grid;gap:34px 40px;grid-template-columns:repeat(auto-fit,minmax(min(100%,300px),1fr));margin-top:48px}
-.grid3>div{border-top:2px solid var(--ink);padding-top:18px}
-.grid3 p{color:var(--ink2);margin-top:8px}
-.qa{display:grid;gap:16px;grid-template-columns:repeat(auto-fit,minmax(min(100%,380px),1fr));margin-top:40px}
-.qa>div{background:var(--paper);border:1px solid var(--rule);border-radius:18px;padding:22px 24px}
-.qa h3{font:700 18px/1.35 var(--text);letter-spacing:0}
-.qa p{color:var(--ink2);margin-top:8px}
-.berth{position:relative;background:var(--night);color:var(--night-ink);border-radius:clamp(22px,3vw,32px);padding:clamp(28px,6vw,80px) clamp(22px,5vw,72px);overflow:hidden}
-.berth::before{content:"";position:absolute;inset:0;background:radial-gradient(circle at 1px 1px,rgba(255,255,255,.12) 1px,transparent 1.5px) 0 0/22px 22px;pointer-events:none}
-.berth>*{position:relative}
-.berth h2{font-size:clamp(38px,5.6vw,80px)}
-.berth .lede{color:var(--night-2);max-width:56ch}
-.berth .btn-g{color:var(--night-ink);border-color:#2B3270}
-.berth .btn-g:hover{border-color:var(--night-ink)}
-.berth .btn-p{background:var(--night-mag);border-color:var(--night-mag);color:#080B1F}
-.berth :focus-visible{outline-color:var(--night-mag)}
-.svc-head{display:grid;gap:18px;grid-template-columns:minmax(0,1fr)}
-.ph-hero{background:transparent}
-.spec{position:relative;background:var(--night);color:var(--night-ink);border-radius:22px;padding:26px 28px;box-shadow:0 40px 80px -40px rgba(8,11,31,.7);font:500 15px/1.5 var(--mono)}
-.spec h2{font:500 13px/1 var(--mono);letter-spacing:.08em;text-transform:uppercase;color:var(--night-mag);margin-bottom:16px}
-.spec ul{list-style:none;margin:0;padding:0;display:grid;gap:2px}
-.spec li{display:flex;justify-content:space-between;gap:16px;padding:10px 0;border-bottom:1px dashed #2B3270}
-.spec li:last-child{border-bottom:0}
-.spec li span{color:var(--night-2)}
-.water .grid3>div{background:transparent}
-</style>
-<meta name="color-scheme" content="dark">
-<meta name="theme-color" content="#080B1F">
-<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='14' fill='%230B0D17'/%3E%3Cg fill='none' stroke='%23FF5A36' stroke-width='2.4' stroke-linecap='round'%3E%3Cpath d='M25.5 7.5Q22.5 12 25.5 16.5M38.5 7.5Q41.5 12 38.5 16.5'/%3E%3C/g%3E%3Ccircle cx='32' cy='12' r='4' fill='%23FF5A36'/%3E%3Cpath d='M18 21h28l-4 10H22z' fill='%23EEF0F7'/%3E%3Cpath d='M22.5 24h19l-1.1 3.3H23.6z' fill='%230B0D17'/%3E%3Cpath d='M27 31h10l2 23H25z' fill='%23EEF0F7'/%3E%3Crect x='17' y='54' width='30' height='4' rx='1' fill='%23EEF0F7'/%3E%3C/svg%3E">
-<link rel="stylesheet" href="assets/theme.css">
+<link rel="canonical" href="https://opstower.ai/revops.html">
+<meta name="description" content="Dashboards, integrations, automations and AI helpers built for people who run revenue operations. Fractional RevOps taken on case by case.">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="OpsTower">
+<meta property="og:url" content="https://opstower.ai/revops.html">
+<meta property="og:title" content="RevOps — OpsTower">
+<meta property="og:description" content="Dashboards, integrations, automations and AI helpers built for people who run revenue operations. Fractional RevOps taken on case by case.">
 <meta property="og:image" content="https://opstower.ai/assets/og.png">
 <meta property="og:image:width" content="1200">
 <meta property="og:image:height" content="630">
-<meta property="og:image:alt" content="OpsTower: You're on the job. We've got the phones.">
+<meta property="og:image:alt" content="OpsTower: We do it so you don't have to.">
 <meta name="twitter:card" content="summary_large_image">
+<meta name="theme-color" content="#FFFFFF">
+<link rel="icon" href="assets/favicon.svg" type="image/svg+xml">
+<link rel="preload" href="assets/fonts/anybody.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="assets/site.css">
 </head>
-<body class="chart">
-<svg width="0" height="0" style="position:absolute" aria-hidden="true">
- <symbol id="mA" viewBox="0 0 64 64">
-  <g fill="none" stroke="var(--o)" stroke-width="2.4" stroke-linecap="round"><path d="M25.5 3.5Q22.5 8 25.5 12.5M38.5 3.5Q41.5 8 38.5 12.5"/><path d="M20.5 1Q15.5 8 20.5 15M43.5 1Q48.5 8 43.5 15" opacity=".55"/></g>
-  <circle cx="32" cy="8" r="4" fill="var(--o)"/>
-  <path d="M18 18h28l-4 11H22z" fill="currentColor"/><path d="M22.5 21h19l-1.2 3.6H23.7z" fill="var(--cut)"/>
-  <path d="M27 29h10l2.2 27H24.8z" fill="currentColor"/><rect x="16" y="57" width="32" height="4" rx="1" fill="currentColor"/>
- </symbol>
-</svg>
-<a class="skip" href="#top">Skip to content</a>
-<header class="top"><div class="in">
- <a class="logo" href="index.html" aria-label="OpsTower home"><svg width="1.15em" height="1.15em" aria-hidden="true"><use href="#mA"/></svg><span>Ops<b>Tower</b></span></a>
- <span class="status"><i></i>Control Room online</span>
- <nav class="main" aria-label="Main"><a href="index.html#catch">What we catch</a><a href="index.html#cost">Missed-call cost</a><a href="index.html#towers">Packages</a><a href="index.html#faq">Questions</a></nav>
- <a class="btn go" href="start.html?service=RevOps%20consulting">Tell us what to build</a>
- <button class="burger" type="button" aria-label="Open menu" aria-expanded="false" aria-controls="mnav"><svg width="22" height="22" viewBox="0 0 22 22" aria-hidden="true"><path d="M3 6h16M3 11h16M3 16h16" stroke="currentColor" stroke-width="2.2" stroke-linecap="round"/></svg></button>
-</div>
- <nav class="mnav" id="mnav" aria-label="Menu" hidden><a href="index.html#catch">What we catch</a><a href="index.html#cost">Missed-call cost</a><a href="index.html#towers">Packages</a><a href="index.html#faq">Questions</a><a href="start.html">Start a project</a><a href="google-profile/">Google Profile care</a><a href="ai-ads.html">AI video ads</a><a href="photos.html">Marketing photos</a><a href="revops.html" aria-current="page">RevOps consulting</a><a href="foundations/">The book</a><a href="imadeit/">I Made It</a><a class="btn go" href="start.html?service=RevOps%20consulting">Tell us what to build</a></nav>
-</header>
-
-<main id="top" tabindex="-1">
-<section class="ph-hero" aria-labelledby="h1">
-  <div class="wrap ph-hero-in">
-    <div class="ph-copy">
-      <p class="kicker">RevOps · Tools and builds</p>
-      <h1 id="h1">Tools for the people who run revenue operations.</h1>
-      <p class="lede">You run RevOps. We build the things you keep wishing you had: the dashboard, the integration, the automation or the AI helper that takes a chore off your plate.</p>
-      <div class="cta-row">
-        <a href="start.html?service=RevOps%20consulting" class="btn btn-p">Tell us what to build</a>
-        <a href="#fractional" class="btn btn-g">Fractional RevOps</a>
-      </div>
-      <ul class="facts">
-        <li><svg viewBox="0 0 16 16" aria-hidden="true"><path d="M3 8.5l3 3 7-7" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"/></svg>15+ years in revenue operations</li>
-        <li><svg viewBox="0 0 16 16" aria-hidden="true"><path d="M3 8.5l3 3 7-7" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"/></svg>Works with the CRM you already run</li>
-        <li><svg viewBox="0 0 16 16" aria-hidden="true"><path d="M3 8.5l3 3 7-7" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"/></svg>Every build handed over with written docs</li>
-      </ul>
-    </div>
-    <div class="spec">
-      <h2>What we build</h2>
-      <ul>
-        <li>Dashboards <span>for the people who read them</span></li>
-        <li>Integrations <span>CRM, forms, billing, sheets</span></li>
-        <li>Automations <span>routing, alerts, hand-offs</span></li>
-        <li>AI helpers <span>inside the tools you use</span></li>
-        <li>Data cleanup <span>once or on a schedule</span></li>
-      </ul>
-    </div>
-  </div>
-</section>
-
-<section class="band" id="build" aria-labelledby="b-h">
-  <div class="wrap">
-    <h2 id="b-h">Built for RevOps teams</h2>
-    <p class="lede">Bring us the chore, the report nobody trusts or the tools that don't talk. We build the fix and hand it over so your team owns it.</p>
-    <div class="grid3">
-      <div><h3>Dashboards and reports</h3><p>Built from your CRM data for the people who read them: leadership, managers and reps.</p></div>
-      <div><h3>Integrations</h3><p>Your CRM, forms, billing and spreadsheets connected, so data moves on its own instead of by copy and paste.</p></div>
-      <div><h3>Automations</h3><p>Lead routing, follow-up tasks, alerts and hand-offs that run without anyone babysitting them.</p></div>
-      <div><h3>AI helpers</h3><p>Assistants that draft notes, tidy records or sum up the pipeline, set up inside the tools your team already uses.</p></div>
-      <div><h3>Data cleanup</h3><p>Duplicate merges, field audits and fixes, as a one-time project or on a schedule.</p></div>
-      <div><h3>Written docs</h3><p>Every build comes with a plain guide, so the next person on your team can run it.</p></div>
-    </div>
-  </div>
-</section>
-
-<section class="band water" id="fractional" aria-labelledby="fr-h">
-  <div class="wrap">
-    <h2 id="fr-h">Fractional RevOps, case by case</h2>
-    <p class="lede">When a team needs someone to run RevOps hands-on, we take on a small number of engagements where the scope is a fit. Every one starts with a conversation.</p>
-    <div class="grid3">
-      <div><h3>CRM and pipeline foundation</h3><p>Standardized pipeline stages with written definitions, required fields, and lifecycle mapping. Duplicate merges and data cleanup so your team stops second-guessing the numbers.</p></div>
-      <div><h3>Reporting and dashboards</h3><p>Dashboards built for the people who use them: leadership, sales managers, marketing, and reps. Real-time visibility instead of Monday-morning spreadsheets.</p></div>
-      <div><h3>Forecasting and attribution</h3><p>A forecast your leadership can trust, with gap-to-quota in plain view. Revenue tied back to source, campaign, and channel so spend decisions rest on data.</p></div>
-      <div><h3>Lead lifecycle and routing</h3><p>Clear lifecycle stages, automatic routing, and follow-up tasks so no lead sits unassigned while a competitor answers the phone.</p></div>
-      <div><h3>Sales process design</h3><p>A documented sales process your reps can follow, built around how your team actually sells.</p></div>
-      <div><h3>Governance and documentation</h3><p>Every process, definition, and workflow written down in a RunBook your team owns, so a future in-house hire walks into a system, not a mess.</p></div>
-    </div>
-  </div>
-</section>
-
-<section class="band" aria-labelledby="faq-h">
-  <div class="wrap">
-    <h2 id="faq-h">Questions people ask</h2>
-    <div class="qa">
-      <div><h3>Do you only do RevOps consulting?</h3><p>No. Most of our work is building: AI setup, websites, automations and tools. Hands-on fractional RevOps is something we take on case by case.</p></div>
-      <div><h3>Which CRM and tools do you work with?</h3><p>Whatever you already run. We build around your current CRM, inbox, calendar and forms instead of asking you to switch.</p></div>
-      <div><h3>Do I have to sign a long-term contract?</h3><p>No. Builds are scoped one piece at a time, and retainers are month-to-month.</p></div>
-      <div><h3>What does it cost?</h3><p>Every build and engagement is scoped on a call first. You get a written estimate before any work starts, and project work takes a 50% deposit, with the balance due on delivery.</p></div>
-    </div>
-  </div>
-</section>
-
-<section class="band water" id="go" aria-labelledby="s-h">
-  <div class="wrap">
-    <div class="berth">
-      <h2 id="s-h">Tell us what to build</h2>
-      <p class="lede">It takes about two minutes, and Mike personally reads every request.</p>
-      <div class="cta-row">
-        <a href="start.html?service=RevOps%20consulting" class="btn btn-p">Tell us what to build</a>
-        <a href="tel:+18135863236" class="btn btn-g">Call (813) 586-3236</a>
-        <a href="mailto:hello@opstower.ai?subject=RevOps" class="btn btn-g">Email us</a>
-      </div>
-    </div>
-  </div>
-</section>
+<body class="c-white">
+<a class="skip" href="#main">Skip to content</a>
+<header class="top pad"><a class="logo" href="index.html" aria-label="OpsTower home">OpsTower<span class="dot">.</span></a>
+<nav aria-label="Main"><a href="ai-services.html">AI services</a><a href="ai-ads.html">AI video ads</a><a href="photos.html">Marketing photos</a><a href="websites.html">Websites</a><a href="revops.html" aria-current="page">RevOps</a><a href="imadeit/">I Made It</a></nav><a class="btn" href="start.html?service=RevOps%20consulting">Tell us what to build</a>
+<details class="menu"><summary>Menu</summary><div><a href="ai-services.html">AI services</a><a href="ai-ads.html">AI video ads</a><a href="photos.html">Marketing photos</a><a href="websites.html">Websites</a><a href="revops.html" aria-current="page">RevOps</a><a href="imadeit/">I Made It</a><a href="start.html?service=RevOps%20consulting">Tell us what to build</a><a href="google-profile/">Google profile care</a></div></details></header>
+<main id="main">
+<div class="pad intro"><h1>Reports people believe.</h1>
+<p class="lede">You run revenue operations. We build the things you keep wishing you had: the dashboard, the integration, the automation or the AI helper that takes a chore off your plate.</p>
+<div class="row-btns"><a href="start.html?service=RevOps%20consulting" class="btn">Tell us what to build</a><a href="#fractional" class="btn ghost">Fractional RevOps</a></div>
+<ul class="ticks-list"><li>15+ years in revenue operations</li><li>Works with the CRM you already run</li><li>Every build handed over with written docs</li></ul></div>
+<div class="pad joins" aria-hidden="true"><span>CRM</span><span>Forms</span><span>Billing</span><span>Sheets</span></div>
+<section class="pad sec band-g" id="build"><div class="head"><h2>Built for RevOps teams</h2><p>Bring us the chore, the report nobody trusts or the tools that don't talk. We build the fix and hand it over so your team owns it.</p></div><ul class="rules"><li><h3>Dashboards and reports</h3><p>Built from your CRM data for the people who read them: leadership, managers and reps.</p></li><li><h3>Integrations</h3><p>Your CRM, forms, billing and spreadsheets connected, so data moves on its own instead of by copy and paste.</p></li><li><h3>Automations</h3><p>Lead routing, follow-up tasks, alerts and hand-offs that run without anyone babysitting them.</p></li><li><h3>AI helpers</h3><p>Assistants that draft notes, tidy records or sum up the pipeline, set up inside the tools your team already uses.</p></li><li><h3>Data cleanup</h3><p>Duplicate merges, field audits and fixes, as a one-time project or on a schedule.</p></li><li><h3>Written docs</h3><p>Every build comes with a plain guide, so the next person on your team can run it.</p></li></ul></section>
+<section class="pad sec band-k" id="fractional"><div class="split"><div class="head"><h2>Fractional RevOps, case by case</h2><p>When a team needs someone to run RevOps hands-on, we take on a small number of engagements where the scope is a fit. Every one starts with a conversation.</p></div><div class="faq"><details><summary>CRM and pipeline foundation</summary><p>Standardized pipeline stages with written definitions, required fields, and lifecycle mapping. Duplicate merges and data cleanup so your team stops second-guessing the numbers.</p></details><details><summary>Reporting and dashboards</summary><p>Dashboards built for the people who use them: leadership, sales managers, marketing, and reps. Real-time visibility instead of Monday-morning spreadsheets.</p></details><details><summary>Forecasting and attribution</summary><p>A forecast your leadership can trust, with gap-to-quota in plain view. Revenue tied back to source, campaign, and channel so spend decisions rest on data.</p></details><details><summary>Lead lifecycle and routing</summary><p>Clear lifecycle stages, automatic routing, and follow-up tasks so no lead sits unassigned while a competitor answers the phone.</p></details><details><summary>Sales process design</summary><p>A documented sales process your reps can follow, built around how your team actually sells.</p></details><details><summary>Governance and documentation</summary><p>Every process, definition, and workflow written down in a RunBook your team owns, so a future in-house hire walks into a system, not a mess.</p></details></div></div></section>
+<section class="pad sec"><div class="head"><h2>Questions people ask</h2></div><div class="faq"><details><summary>Do you only do RevOps consulting?</summary><p>No. Most of our work is building: AI setup, websites, automations and tools. Hands-on fractional RevOps is something we take on case by case.</p></details><details><summary>Which CRM and tools do you work with?</summary><p>Whatever you already run. We build around your current CRM, inbox, calendar and forms instead of asking you to switch.</p></details><details><summary>Do I have to sign a long-term contract?</summary><p>No. Builds are scoped one piece at a time, and retainers are month-to-month.</p></details><details><summary>What does it cost?</summary><p>Every build and engagement is scoped on a call first. You get a written estimate before any work starts, and project work takes a 50% deposit, with the balance due on delivery.</p></details></div></section>
+<section class="pad sec band-g close" id="go"><h2>Tell us what to build</h2><p>It takes about two minutes, and Mike personally reads every request.</p>
+<div class="row-btns"><a href="start.html?service=RevOps%20consulting" class="btn">Tell us what to build</a><a href="tel:+18135863236" class="btn ghost">Call (813) 586-3236</a><a href="mailto:info@opstower.ai?subject=RevOps" class="btn ghost">Email us</a></div></section>
 </main>
-<footer class="site"><div class="in">
- <div class="meta">
-  <a class="logo" href="index.html" aria-label="OpsTower home"><svg width="1.15em" height="1.15em" aria-hidden="true"><use href="#mA"/></svg><span>Ops<b>Tower</b></span></a>
-  <span>We do it so you don't have to. · Tampa Bay, FL · <a href="tel:+18135863236">(813) 586-3236</a></span>
-  <p>© 2026 OpsTower</p>
- </div>
- <nav class="fnav" aria-label="More from OpsTower"><a href="start.html">Start a project</a><a href="google-profile/">Google Profile care</a><a href="ai-ads.html">AI video ads</a><a href="photos.html">Marketing photos</a><a href="revops.html">RevOps consulting</a><a href="foundations/">The book</a><a href="imadeit/">I Made It</a><a href="privacy.html">Privacy</a></nav>
-</div></footer>
-<script>
-const $ = (s, r = document) => r.querySelector(s);
-/* phone menu */
-const burger = $('.burger'), mnav = $('#mnav');
-const setMenu = open => { burger.setAttribute('aria-expanded', open); burger.setAttribute('aria-label', open ? 'Close menu' : 'Open menu'); mnav.hidden = !open; };
-burger.addEventListener('click', () => setMenu(mnav.hidden));
-mnav.addEventListener('click', e => { if (e.target.closest('a')) setMenu(false); });
-addEventListener('keydown', e => { if (e.key === 'Escape' && !mnav.hidden) { setMenu(false); burger.focus(); } });
-
-</script>
-
+<footer class="foot pad"><a class="logo" href="index.html" aria-label="OpsTower home">OpsTower<span class="dot">.</span></a>
+<p>We do it so you don't have to. Tampa Bay. <a href="tel:+18135863236">(813) 586-3236</a> · <a href="mailto:info@opstower.ai">info@opstower.ai</a></p>
+<nav aria-label="More from OpsTower"><a href="ai-services.html">AI services</a><a href="ai-ads.html">AI video ads</a><a href="photos.html">Marketing photos</a><a href="websites.html">Websites</a><a href="revops.html">RevOps</a><a href="imadeit/">I Made It</a><a href="google-profile/">Google profile care</a><a href="foundations/">The book</a><a href="start.html">Start a project</a><a href="privacy.html">Privacy</a></nav></footer>
+<script type="module" src="assets/js/site.js"></script>
 </body>
 </html>

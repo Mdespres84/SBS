@@ -1,449 +1,74 @@
 <!DOCTYPE html>
 <html lang="en">
 <head>
-  <meta charset="UTF-8" />
-  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <!-- HIDDEN: not linked from the main site and blocked from search engines. Remove the robots meta below when ready to launch. -->
-  <meta name="robots" content="noindex, nofollow" />
-  <title>The Foundations of Revenue Operations — Michael Despres | OpsTower</title>
-  <meta name="description" content="The complete foundational toolkit for Revenue Operations: definitions, operating models, lifecycle stages, and the core math — pipeline coverage, CAC, LTV, retention and forecasting — in plain language with worked examples." />
-  <link rel="preconnect" href="https://fonts.googleapis.com" />
-  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
-  <link href="https://fonts.googleapis.com/css2?family=Chakra+Petch:wght@500;600;700&family=IBM+Plex+Sans:wght@400;500;600&family=IBM+Plex+Mono:wght@500;600&display=swap" rel="stylesheet" />
-  <style>
-:root{--bg2:#0E133699;--bg3:#0B1030;--border:#2B3270;--accent:#FF5A36;--accent2:#FF8E6E;--blue:#9D8CFF;--blue2:#9D8CFF;--green:#7CF0A0;--text:#F2F3FA;--muted:#B4B8D6;--card:#121845cc}
-*,*::before,*::after{ box-sizing: border-box; margin: 0; padding: 0; }
-.btn-note{ font-size: 13px; color: var(--muted); margin-top: 14px; }
-.hero{ padding: 88px 24px 80px; }
-.hero-inner{ max-width: 1100px; margin: 0 auto; display: grid; grid-template-columns: 1.25fr 1fr; gap: 64px; align-items: center; }
-.hero-badge{ display: inline-flex; align-items: center; gap: 8px; background: rgba(157,140,255,.12); border: 1px solid rgba(157,140,255,.3); color: var(--blue2); font-size: 13px; font-weight: 600; padding: 6px 18px; border-radius: 100px; margin-bottom: 24px; letter-spacing: .04em; }
-.hero h1{ font-size: clamp(38px, 6vw, 62px); font-weight:700; line-height: 1.05;  margin-bottom: 16px; }
-.hero h1 em{ font-style: normal; color: var(--accent); }
-.hero .subtitle{ font-size: 20px; font-weight: 600; color: var(--text); margin-bottom: 20px; line-height: 1.45; }
-.hero p.lede{ font-size: 17px; color: var(--muted); max-width: 560px; margin-bottom: 36px; line-height: 1.7; }
-.hero-ctas{ display: flex; gap: 14px; flex-wrap: wrap; }
-.cover-wrap{ display: flex; justify-content: center; perspective: 1400px; }
-.cover{ width: 300px; aspect-ratio: 6 / 9; border-radius: 4px 12px 12px 4px; background: linear-gradient(160deg, #141a29 0%, #080B1F 70%); border: 1px solid var(--border); box-shadow: -10px 24px 60px rgba(0,0,0,.55), inset 6px 0 0 rgba(255,255,255,.04); padding: 34px 28px; display: flex; flex-direction: column; transform: rotateY(-8deg); position: relative; overflow: hidden; }
-.cover::after{ content: ''; position: absolute; right: -60px; top: -60px; width: 220px; height: 220px; background: radial-gradient(circle, rgba(255,90,54,.25), transparent 70%); }
-.cover-imprint{ font-size: 11px; font-weight: 700; letter-spacing: .14em; text-transform: uppercase; color: var(--accent); }
-.cover-title{ font-size: 40px; font-weight:700; line-height: 1;  margin-top: 28px; }
-.cover-title span{ color: var(--accent); }
-.cover-sub{ font-size: 13px; color: var(--muted); margin-top: 16px; line-height: 1.5; }
-.cover-road{ margin-top: auto; display: flex; align-items: center; gap: 0; }
-.cover-road i{ width: 14px; height: 14px; border-radius: 50%; border: 2px solid var(--accent); background: var(--bg); flex-shrink: 0; }
-.cover-road b{ height: 2px; flex: 1; background: var(--border); }
-.cover-road i:last-child{ background: var(--accent); }
-.cover-author{ font-size: 14px; font-weight: 700; margin-top: 22px; letter-spacing: .02em; }
-.section{ padding: 96px 24px; }
-.section-alt{ background: var(--bg2); }
-.section-inner{ max-width: 1100px; margin: 0 auto; }
-.section-label{ font-size: 12px; font-weight: 700; letter-spacing: .1em; text-transform: uppercase; color: var(--accent); margin-bottom: 14px; }
-.section-title{ font-size: clamp(28px, 4vw, 44px); font-weight:700;  margin-bottom: 16px; line-height: 1.15; }
-.section-sub{ font-size: 17px; color: var(--muted); max-width: 620px; line-height: 1.65; }
-.section-header{ margin-bottom: 56px; }
-.two-col{ display: grid; grid-template-columns: repeat(auto-fit, minmax(300px, 1fr)); gap: 16px; }
-.mistake-card{ background: var(--card); border: 1px solid var(--border); border-left: 3px solid #FF5A36; border-radius: 12px; padding: 28px 24px; }
-.mistake-card h3{ font-size: 17px; font-weight: 700; margin-bottom: 8px; }
-.mistake-card p{ font-size: 15px; color: var(--muted); line-height: 1.65; }
-.timeline-rail{ display: flex; flex-direction: column; }
-.timeline-item{ display: grid; grid-template-columns: 48px 1fr; gap: 0 20px; }
-.timeline-left{ display: flex; flex-direction: column; align-items: center; }
-.timeline-node{ width: 40px; height: 40px; border-radius: 50%; background: rgba(255,90,54,.12); border: 2px solid var(--accent); display: flex; align-items: center; justify-content: center; font-size: 14px; font-weight:700; color: var(--accent); flex-shrink: 0; }
-.timeline-line{ width: 2px; flex: 1; background: var(--border); margin: 6px 0; min-height: 24px; }
-.timeline-card{ background: var(--card); border: 1px solid var(--border); border-radius: 16px; padding: 26px 28px 22px; margin-bottom: 20px; transition: border-color .2s; }
-.timeline-card:hover{ border-color: rgba(255,90,54,.4); }
-.timeline-meta{ display: flex; align-items: center; gap: 12px; margin-bottom: 10px; flex-wrap: wrap; }
-.timeline-week{ background: rgba(255,90,54,.12); color: var(--accent); font-size: 11px; font-weight: 700; padding: 3px 10px; border-radius: 100px; letter-spacing: .06em; text-transform: uppercase; }
-.timeline-deliverable{ font-size: 12px; color: var(--muted); font-weight: 500; }
-.timeline-card h3{ font-size: 19px; font-weight: 700; margin-bottom: 8px; }
-.timeline-card p{ font-size: 15px; color: var(--muted); line-height: 1.7; margin-bottom: 14px; }
-.timeline-tags{ display: flex; flex-wrap: wrap; gap: 8px; }
-.tl-tag{ background: var(--bg3); border: 1px solid var(--border); color: var(--muted); font-size: 12px; font-weight: 500; padding: 4px 12px; border-radius: 100px; }
-.tl-tag.co{ color: var(--text); border-color: rgba(157,140,255,.35); background: rgba(157,140,255,.08); }
-.feature-grid{ display: grid; grid-template-columns: repeat(auto-fit, minmax(240px, 1fr)); gap: 16px; }
-.feature{ background: var(--card); border: 1px solid var(--border); border-radius: 14px; padding: 26px 24px; }
-.feature .num{ font-size: 32px; font-weight:700; color: var(--accent);  line-height: 1; margin-bottom: 10px; }
-.feature h3{ font-size: 16px; font-weight: 700; margin-bottom: 6px; }
-.feature p{ font-size: 14px; color: var(--muted); line-height: 1.6; }
-.toc{ list-style: none; counter-reset: ch; columns: 2; column-gap: 40px; }
-.toc li{ counter-increment: ch; break-inside: avoid; padding: 12px 0; border-bottom: 1px solid var(--border); font-size: 15px; display: grid; grid-template-columns: 34px 1fr; }
-.toc li::before{ content: counter(ch, decimal-leading-zero); color: var(--accent); font-weight: 700; font-size: 13px; padding-top: 2px; }
-.who-card{ background: var(--card); border: 1px solid var(--border); border-radius: 14px; padding: 28px 24px; }
-.who-card h3{ font-size: 17px; font-weight: 700; margin-bottom: 10px; }
-.who-card ul{ list-style: none; }
-.who-card li{ font-size: 15px; color: var(--muted); padding: 6px 0 6px 24px; position: relative; }
-.who-card li::before{ content: '✓'; position: absolute; left: 0; color: var(--green); font-weight: 700; }
-.who-card.no li::before{ content: '–'; color: var(--muted); }
-.pull{ max-width: 820px; margin: 0 auto; text-align: center; }
-.pull blockquote{ font-size: clamp(22px, 3vw, 30px); font-weight: 700; line-height: 1.4;  }
-.pull blockquote em{ font-style: normal; color: var(--accent); }
-.pull cite{ display: block; margin-top: 18px; font-size: 14px; color: var(--muted); font-style: normal; }
-.author{ display: grid; grid-template-columns: 120px 1fr; gap: 32px; align-items: start; max-width: 860px; }
-.author-mark{ width: 120px; height: 120px; border-radius: 50%; background: var(--bg3); border: 2px solid var(--accent); display: flex; align-items: center; justify-content: center; font-size: 38px; font-weight:700; color: var(--accent);  }
-.author h3{ font-size: 22px; font-weight:700; margin-bottom: 4px; }
-.author .role{ font-size: 14px; color: var(--accent); font-weight: 600; margin-bottom: 14px; }
-.author p{ font-size: 16px; color: var(--muted); line-height: 1.7; margin-bottom: 12px; }
-.cta-box{ background: var(--card); border: 1px solid var(--border); border-radius: 20px; padding: 56px 40px; text-align: center; max-width: 860px; margin: 0 auto; }
-.cta-box h2{ font-size: clamp(26px, 3.6vw, 38px); font-weight:700;  margin-bottom: 14px; }
-.cta-box p{ font-size: 17px; color: var(--muted); max-width: 580px; margin: 0 auto 32px; }
-.cta-box .hero-ctas{ justify-content: center; }
-@media (max-width: 860px){
-.hero-inner{ grid-template-columns: 1fr; gap: 48px; }
-.cover-wrap{ order: -1; }
-.cover{ width: 240px; transform: none; padding: 26px 22px; }
-.cover-title{ font-size: 32px; margin-top: 20px; }
-.cover-sub{ font-size: 11.5px; }
-.cover-author{ margin-top: 16px; }
-.toc{ columns: 1; }
-}
-@media (max-width: 600px){
-.hero,.section{ padding-left: 16px; padding-right: 16px; }
-.section{ padding-top: 72px; padding-bottom: 72px; }
-.timeline-item{ grid-template-columns: 36px 1fr; gap: 0 12px; }
-.timeline-node{ width: 32px; height: 32px; font-size: 12px; }
-.timeline-card{ padding: 22px 20px 18px; }
-.author{ grid-template-columns: 1fr; }
-.cta-box{ padding: 40px 22px; }
-.btn-primary,.btn-ghost{ width: 100%; text-align: center; }
-}
-</style>
-  <style>
-:root{--bg2:#0E133699;--bg3:#0B1030;--border:#2B3270;--accent:#FF5A36;--accent2:#FF8E6E;--blue:#9D8CFF;--blue2:#9D8CFF;--green:#7CF0A0;--text:#F2F3FA;--muted:#B4B8D6;--card:#121845cc}
-.formula-grid{ display: grid; grid-template-columns: repeat(2, 1fr); gap: 16px; }
-@media (max-width: 760px){
-.formula-grid{ grid-template-columns: 1fr; }
-}
-.formula{ background: var(--card); border: 1px solid var(--border); border-radius: 14px; padding: 24px; }
-.formula .ch{ font-size: 11px; font-weight: 700; letter-spacing: .08em; text-transform: uppercase; color: var(--blue2); margin-bottom: 8px; }
-.formula h3{ font-size: 17px; font-weight: 700; margin-bottom: 12px; }
-.formula .eq{ font-family:var(--m); font-size: 14px; background: var(--bg3); border: 1px solid var(--border); border-left: 3px solid var(--accent); border-radius: 8px; padding: 12px 14px; margin-bottom: 12px; overflow-wrap: anywhere; }
-.formula p{ font-size: 14px; color: var(--muted); line-height: 1.6; }
-.toc li .part{ display: none; }
-.toc-part{ column-span: all; font-size: 12px; font-weight: 700; letter-spacing: .1em; text-transform: uppercase; color: var(--muted); padding: 22px 0 4px; }
-.toc-part:first-child{ padding-top: 0; }
-.toc .toc-part::before{ content: none; }
-.cover-title{ font-size: 31px; }
-@media (max-width: 860px){
-.cover-title{ font-size: 26px; }
-}
-</style>
-<meta name="color-scheme" content="dark">
-<meta name="theme-color" content="#080B1F">
-<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='14' fill='%230B0D17'/%3E%3Cg fill='none' stroke='%23FF5A36' stroke-width='2.4' stroke-linecap='round'%3E%3Cpath d='M25.5 7.5Q22.5 12 25.5 16.5M38.5 7.5Q41.5 12 38.5 16.5'/%3E%3C/g%3E%3Ccircle cx='32' cy='12' r='4' fill='%23FF5A36'/%3E%3Cpath d='M18 21h28l-4 10H22z' fill='%23EEF0F7'/%3E%3Cpath d='M22.5 24h19l-1.1 3.3H23.6z' fill='%230B0D17'/%3E%3Cpath d='M27 31h10l2 23H25z' fill='%23EEF0F7'/%3E%3Crect x='17' y='54' width='30' height='4' rx='1' fill='%23EEF0F7'/%3E%3C/svg%3E">
-<link rel="stylesheet" href="../assets/theme.css">
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<!-- HIDDEN: not linked from search engines. Remove the robots meta below when ready to launch. -->
+<meta name="robots" content="noindex, nofollow">
+<title>The Foundations of Revenue Operations — Michael Despres | OpsTower</title>
+<link rel="canonical" href="https://opstower.ai/foundations/">
+<meta name="description" content="The complete foundational toolkit for Revenue Operations: definitions, operating models, lifecycle stages, and the core math — pipeline coverage, CAC, LTV, retention and forecasting — in plain language with worked examples.">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="OpsTower">
+<meta property="og:url" content="https://opstower.ai/foundations/">
+<meta property="og:title" content="The Foundations of Revenue Operations — Michael Despres | OpsTower">
+<meta property="og:description" content="The complete foundational toolkit for Revenue Operations: definitions, operating models, lifecycle stages, and the core math — pipeline coverage, CAC, LTV, retention and forecasting — in plain language with worked examples.">
 <meta property="og:image" content="https://opstower.ai/assets/og.png">
 <meta property="og:image:width" content="1200">
 <meta property="og:image:height" content="630">
-<meta property="og:image:alt" content="OpsTower: You're on the job. We've got the phones.">
+<meta property="og:image:alt" content="OpsTower: We do it so you don't have to.">
 <meta name="twitter:card" content="summary_large_image">
+<meta name="theme-color" content="#E8E9E6">
+<link rel="icon" href="../assets/favicon.svg" type="image/svg+xml">
+<link rel="preload" href="../assets/fonts/anybody.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="../assets/site.css">
 </head>
 <body class="book">
-<svg width="0" height="0" style="position:absolute" aria-hidden="true">
- <symbol id="mA" viewBox="0 0 64 64">
-  <g fill="none" stroke="var(--o)" stroke-width="2.4" stroke-linecap="round"><path d="M25.5 3.5Q22.5 8 25.5 12.5M38.5 3.5Q41.5 8 38.5 12.5"/><path d="M20.5 1Q15.5 8 20.5 15M43.5 1Q48.5 8 43.5 15" opacity=".55"/></g>
-  <circle cx="32" cy="8" r="4" fill="var(--o)"/>
-  <path d="M18 18h28l-4 11H22z" fill="currentColor"/><path d="M22.5 21h19l-1.2 3.6H23.7z" fill="var(--cut)"/>
-  <path d="M27 29h10l2.2 27H24.8z" fill="currentColor"/><rect x="16" y="57" width="32" height="4" rx="1" fill="currentColor"/>
- </symbol>
-</svg>
+<a class="skip" href="#main">Skip to content</a>
+<header class="top pad"><a class="logo" href="../index.html" aria-label="OpsTower home">OpsTower<span class="dot">.</span></a>
+<nav aria-label="Main"><a href="../ai-services.html">AI services</a><a href="../ai-ads.html">AI video ads</a><a href="../photos.html">Marketing photos</a><a href="../websites.html">Websites</a><a href="../revops.html" aria-current="page">RevOps</a><a href="../imadeit/">I Made It</a></nav><a class="btn" href="#get-the-book">Get the book</a>
+<details class="menu"><summary>Menu</summary><div><a href="../ai-services.html">AI services</a><a href="../ai-ads.html">AI video ads</a><a href="../photos.html">Marketing photos</a><a href="../websites.html">Websites</a><a href="../revops.html" aria-current="page">RevOps</a><a href="../imadeit/">I Made It</a><a href="#get-the-book">Get the book</a><a href="../google-profile/">Google profile care</a></div></details></header>
+<main id="main">
 
-<header class="top"><div class="in">
- <a class="logo" href="../index.html" aria-label="OpsTower home"><svg width="1.15em" height="1.15em" aria-hidden="true"><use href="#mA"/></svg><span>Ops<b>Tower</b></span></a>
- <span class="status"><i></i>Control Room online</span>
- <nav class="main" aria-label="Main"><a href="../index.html#catch">What we catch</a><a href="../index.html#cost">Missed-call cost</a><a href="../index.html#towers">Packages</a><a href="../index.html#faq">Questions</a></nav>
- <a class="btn go" href="#get-the-book">Get the Book</a>
- <button class="burger" type="button" aria-label="Open menu" aria-expanded="false" aria-controls="mnav"><svg width="22" height="22" viewBox="0 0 22 22" aria-hidden="true"><path d="M3 6h16M3 11h16M3 16h16" stroke="currentColor" stroke-width="2.2" stroke-linecap="round"/></svg></button>
-</div>
- <nav class="mnav" id="mnav" aria-label="Menu" hidden><a href="../index.html#catch">What we catch</a><a href="../index.html#cost">Missed-call cost</a><a href="../index.html#towers">Packages</a><a href="../index.html#faq">Questions</a><a href="../start.html">Start a project</a><a href="../google-profile/">Google Profile care</a><a href="../ai-ads.html">AI video ads</a><a href="../photos.html">Marketing photos</a><a href="../revops.html">RevOps consulting</a><a href="../foundations/" aria-current="page">The book</a><a href="../imadeit/">I Made It</a><a class="btn go" href="#get-the-book">Get the Book</a></nav>
-</header>
-<nav class="subnav" aria-label="On this page"><a href="#inside">Inside the Book</a><a href="#math">The Math</a><a href="#author">Author</a></nav>
 
 <!-- HERO -->
-<section class="hero">
-  <div class="hero-inner">
-    <div>
-      <div class="hero-badge">📘 A Streak Business Solutions Book</div>
-      <h1>The Foundations of <em>Revenue Operations</em></h1>
-      <div class="subtitle">The definitions, models, and math every RevOps practitioner needs, in plain language.</div>
-      <p class="lede">Marketing hits its targets. Sales closes. Customer Success renews. And revenue still leaks out of the seams between them. This book gives you the toolkit to own those seams: one formula at a time, with round numbers you can follow in your head.</p>
-      <div class="hero-ctas">
-        <a href="#get-the-book" class="btn-primary">Get the Book</a>
-        <a href="#inside" class="btn-ghost">See What's Inside</a>
-      </div>
-    </div>
-    <div class="cover-wrap" aria-hidden="true">
-      <div class="cover">
+<div class="pad sec book-hero"><div class="ad-copy"><p class="hero-badge">A Streak Business Solutions Book</p><h1>The Foundations of <em>Revenue Operations</em></h1><p class="subtitle">The definitions, models, and math every RevOps practitioner needs, in plain language.</p><p class="lede">Marketing hits its targets. Sales closes. Customer Success renews. And revenue still leaks out of the seams between them. This book gives you the toolkit to own those seams: one formula at a time, with round numbers you can follow in your head.</p>
+<div class="row-btns"><a href="#get-the-book" class="btn">Get the book</a><a href="#inside" class="btn ghost">See what's inside</a></div></div><div aria-hidden="true"><div class="cover">
         <div class="cover-imprint">Streak Business Solutions</div>
         <div class="cover-title">The Foundations of <span>Revenue Operations</span></div>
         <div class="cover-sub">Definitions, models, and the core math of RevOps</div>
         <div class="cover-road"><i></i><b></b><i></i><b></b><i></i><b></b><i></i></div>
         <div class="cover-author">Michael Despres</div>
-      </div>
-    </div>
-  </div>
-</section>
-
-<!-- PROBLEM -->
-<section class="section section-alt">
-  <div class="section-inner">
-    <div class="section-header">
-      <div class="section-label">The Problem</div>
-      <h2 class="section-title">Three Teams, Three Versions of the Truth</h2>
-      <p class="section-sub">Nobody is lying and nobody is lazy. The system is built to produce this outcome, because each team was designed to optimize its own piece, not the whole.</p>
-    </div>
-    <div class="two-col">
-      <div class="mistake-card">
-        <h3>Broken handoffs</h3>
-        <p>Marketing hands off leads Sales thinks are junk. Sales closes deals with promises Customer Success never heard about. CS sees churn coming weeks early, and nobody upstream hears about it.</p>
-      </div>
-      <div class="mistake-card">
-        <h3>Silos, one layer deeper</h3>
-        <p>For decades the fix was another ops team: Sales Ops, Marketing Ops, CS Ops. That just rebuilt the silos underneath, each with its own dashboard and its own definition of "qualified."</p>
-      </div>
-    </div>
-  </div>
-</section>
-
-<!-- SIX PARTS -->
-<section class="section" id="inside">
-  <div class="section-inner">
-    <div class="section-header">
-      <div class="section-label">Inside the Book</div>
-      <h2 class="section-title">22 Chapters in Six Parts</h2>
-      <p class="section-sub">From what RevOps actually owns, through the math, to a roadmap you can execute in the right order.</p>
-    </div>
-    <div class="timeline-rail">
-      <div class="timeline-item">
-        <div class="timeline-left"><div class="timeline-node">I</div><div class="timeline-line"></div></div>
-        <div class="timeline-card">
-          <div class="timeline-meta"><span class="timeline-week">Part I</span><span class="timeline-deliverable">Chapters 1–3</span></div>
-          <h3>What RevOps Is</h3>
-          <p>Why silos form, a precise working definition, where RevOps's scope starts and stops, and how to choose an operating model that actually holds.</p>
-          <div class="timeline-tags"><span class="tl-tag">The Problem RevOps Solves</span><span class="tl-tag">Core Definition &amp; Scope</span><span class="tl-tag">The RevOps Operating Model</span></div>
-        </div>
-      </div>
-      <div class="timeline-item">
-        <div class="timeline-left"><div class="timeline-node">II</div><div class="timeline-line"></div></div>
-        <div class="timeline-card">
-          <div class="timeline-meta"><span class="timeline-week">Part II</span><span class="timeline-deliverable">Chapters 4–7</span></div>
-          <h3>Mental Models &amp; Foundations</h3>
-          <p>Funnel or flywheel (and when to use each), named lifecycle stages everyone signs off on, systems of record vs. engagement, and data hygiene before any math.</p>
-          <div class="timeline-tags"><span class="tl-tag">The Funnel/Flywheel Debate</span><span class="tl-tag">Customer Lifecycle Stages</span><span class="tl-tag">Systems of Record vs. Engagement</span><span class="tl-tag">Data Hygiene</span></div>
-        </div>
-      </div>
-      <div class="timeline-item">
-        <div class="timeline-left"><div class="timeline-node">III</div><div class="timeline-line"></div></div>
-        <div class="timeline-card">
-          <div class="timeline-meta"><span class="timeline-week">Part III</span><span class="timeline-deliverable">Chapters 8–13 · the heart of the book</span></div>
-          <h3>The Math</h3>
-          <p>Every core RevOps calculation, one formula at a time, each with a worked example and the most common ways teams get it wrong.</p>
-          <div class="timeline-tags"><span class="tl-tag">Pipeline Math</span><span class="tl-tag">CAC</span><span class="tl-tag">LTV &amp; LTV:CAC</span><span class="tl-tag">Churn &amp; Retention</span><span class="tl-tag">Forecasting</span><span class="tl-tag">Quota &amp; Capacity</span></div>
-        </div>
-      </div>
-      <div class="timeline-item">
-        <div class="timeline-left"><div class="timeline-node">IV</div><div class="timeline-line"></div></div>
-        <div class="timeline-card">
-          <div class="timeline-meta"><span class="timeline-week">Part IV</span><span class="timeline-deliverable">Chapters 14–17</span></div>
-          <h3>Designing the Engine</h3>
-          <p>Lead scoring and routing, territories balanced by opportunity rather than account count, comp plans that match strategy, and SLAs that end the "bad leads" argument.</p>
-          <div class="timeline-tags"><span class="tl-tag">Lead Routing &amp; Scoring</span><span class="tl-tag">Territory &amp; Segmentation</span><span class="tl-tag">Comp Plan Design</span><span class="tl-tag">SLAs Between Teams</span></div>
-        </div>
-      </div>
-      <div class="timeline-item">
-        <div class="timeline-left"><div class="timeline-node">V</div><div class="timeline-line"></div></div>
-        <div class="timeline-card">
-          <div class="timeline-meta"><span class="timeline-week">Part V</span><span class="timeline-deliverable">Chapters 18–20</span></div>
-          <h3>Measurement &amp; Reporting</h3>
-          <p>A three-tier metrics hierarchy, what a single source of truth really requires, and the reporting pitfalls that mislead even a well-built dashboard.</p>
-          <div class="timeline-tags"><span class="tl-tag">The Metrics Hierarchy</span><span class="tl-tag">Single Source of Truth</span><span class="tl-tag">Common Reporting Pitfalls</span></div>
-        </div>
-      </div>
-      <div class="timeline-item">
-        <div class="timeline-left"><div class="timeline-node">VI</div></div>
-        <div class="timeline-card">
-          <div class="timeline-meta"><span class="timeline-week">Part VI</span><span class="timeline-deliverable">Chapters 21–22</span></div>
-          <h3>Putting It to Work</h3>
-          <p>A four-dimension maturity diagnostic, and the sequence to build in: data, then process, then technology, then scale.</p>
-          <div class="timeline-tags"><span class="tl-tag">Diagnosing RevOps Maturity</span><span class="tl-tag">The RevOps Roadmap</span></div>
-        </div>
-      </div>
-    </div>
-  </div>
-</section>
-
-<!-- THE MATH -->
-<section class="section section-alt" id="math">
-  <div class="section-inner">
-    <div class="section-header">
-      <div class="section-label">A Taste of Part III</div>
-      <h2 class="section-title">The Math, Without the Mystery</h2>
-      <p class="section-sub">Every formula comes with round numbers you can check in your head, and the mistake that most often breaks it.</p>
-    </div>
-    <div class="formula-grid">
-      <div class="formula">
-        <div class="ch">Chapter 8</div>
-        <h3>The "3x rule" isn't a rule</h3>
-        <div class="eq">Required Coverage = 1 ÷ Win Rate</div>
-        <p>3x coverage is only right if you win about 33% of deals. A 25% win rate needs 4x, and an enterprise team at 15% needs closer to 7x.</p>
-      </div>
-      <div class="formula">
-        <div class="ch">Chapter 9</div>
-        <h3>CAC that tells the truth</h3>
-        <div class="eq">CAC = Total Sales &amp; Marketing Cost ÷ New Customers</div>
-        <p>Leave out salaries and tools, and a real $1,040 CAC gets reported as $720. That number looks 30% better than reality.</p>
-      </div>
-      <div class="formula">
-        <div class="ch">Chapter 10</div>
-        <h3>Retention is the real lever</h3>
-        <div class="eq">LTV = (ARPU × Gross Margin) ÷ Churn Rate</div>
-        <p>Cutting monthly churn from 5% to 4% lifts LTV 25% without spending one more dollar on acquisition.</p>
-      </div>
-      <div class="formula">
-        <div class="ch">Chapter 11</div>
-        <h3>Never read NRR alone</h3>
-        <div class="eq">105% NRR + 90% GRR = a masking problem</div>
-        <p>Strong expansion can hide a 10% revenue leak underneath. If the upsell motion slows, the churn problem shows up with nothing left to cover it.</p>
-      </div>
-    </div>
-  </div>
-</section>
-
-<!-- WHAT'S INSIDE -->
-<section class="section">
-  <div class="section-inner">
-    <div class="section-header">
-      <div class="section-label">What You Get</div>
-      <h2 class="section-title">A Toolkit, Not a Textbook</h2>
-    </div>
-    <div class="feature-grid">
-      <div class="feature"><div class="num">22</div><h3>Focused chapters</h3><p>Each one answers a single question and ends by setting up the next.</p></div>
-      <div class="feature"><div class="num">4</div><h3>Pillars</h3><p>People, process, data and technology. Every RevOps responsibility maps back to one of them.</p></div>
-      <div class="feature"><div class="num">5</div><h3>Maturity stages</h3><p>An honest diagnostic so you build the right amount of RevOps for where you are today.</p></div>
-      <div class="feature"><div class="num">49</div><h3>Glossary terms</h3><p>From accelerators to weighted pipeline, defined in plain language.</p></div>
-    </div>
-  </div>
-</section>
-
-<!-- WHO IT'S FOR -->
-<section class="section section-alt">
-  <div class="section-inner">
-    <div class="section-header">
-      <div class="section-label">Who It's For</div>
-      <h2 class="section-title">Built for the People Doing the Work</h2>
-    </div>
-    <div class="two-col">
-      <div class="who-card">
-        <h3>This book is for you if…</h3>
-        <ul>
+      </div></div></div>
+<nav class="subnav pad" aria-label="On this page"><a href="#inside">Inside the Book</a><a href="#math">The Math</a><a href="#author">Author</a></nav>
+<section class="pad sec band-w"><div class="head"><h2>Three teams, three versions of the truth</h2><p>Nobody is lying and nobody is lazy. The system is built to produce this outcome, because each team was designed to optimize its own piece, not the whole.</p></div><ul class="rules"><li><h3>Broken handoffs</h3><p>Marketing hands off leads Sales thinks are junk. Sales closes deals with promises Customer Success never heard about. CS sees churn coming weeks early, and nobody upstream hears about it.</p></li><li><h3>Silos, one layer deeper</h3><p>For decades the fix was another ops team: Sales Ops, Marketing Ops, CS Ops. That just rebuilt the silos underneath, each with its own dashboard and its own definition of "qualified."</p></li></ul></section>
+<section class="pad sec" id="inside"><div class="head"><h2>22 chapters in six parts</h2><p>From what RevOps actually owns, through the math, to a roadmap you can execute in the right order.</p></div><ul class="rules parts"><li><h3>What RevOps Is<small>Part I, Chapters 1–3</small></h3><div><p>Why silos form, a precise working definition, where RevOps's scope starts and stops, and how to choose an operating model that actually holds.</p><p class="tags">The Problem RevOps Solves, Core Definition &amp; Scope, The RevOps Operating Model</p></div></li><li><h3>Mental Models &amp; Foundations<small>Part II, Chapters 4–7</small></h3><div><p>Funnel or flywheel (and when to use each), named lifecycle stages everyone signs off on, systems of record vs. engagement, and data hygiene before any math.</p><p class="tags">The Funnel/Flywheel Debate, Customer Lifecycle Stages, Systems of Record vs. Engagement, Data Hygiene</p></div></li><li><h3>The Math<small>Part III, Chapters 8–13 · the heart of the book</small></h3><div><p>Every core RevOps calculation, one formula at a time, each with a worked example and the most common ways teams get it wrong.</p><p class="tags">Pipeline Math, CAC, LTV &amp; LTV:CAC, Churn &amp; Retention, Forecasting, Quota &amp; Capacity</p></div></li><li><h3>Designing the Engine<small>Part IV, Chapters 14–17</small></h3><div><p>Lead scoring and routing, territories balanced by opportunity rather than account count, comp plans that match strategy, and SLAs that end the "bad leads" argument.</p><p class="tags">Lead Routing &amp; Scoring, Territory &amp; Segmentation, Comp Plan Design, SLAs Between Teams</p></div></li><li><h3>Measurement &amp; Reporting<small>Part V, Chapters 18–20</small></h3><div><p>A three-tier metrics hierarchy, what a single source of truth really requires, and the reporting pitfalls that mislead even a well-built dashboard.</p><p class="tags">The Metrics Hierarchy, Single Source of Truth, Common Reporting Pitfalls</p></div></li><li><h3>Putting It to Work<small>Part VI, Chapters 21–22</small></h3><div><p>A four-dimension maturity diagnostic, and the sequence to build in: data, then process, then technology, then scale.</p><p class="tags">Diagnosing RevOps Maturity, The RevOps Roadmap</p></div></li></ul></section>
+<section class="pad sec band-w" id="math"><div class="head"><h2>The math, without the mystery</h2><p>Every formula comes with round numbers you can check in your head, and the mistake that most often breaks it.</p></div><div class="split"><div class="cover-cell"><div class="formula"><p class="tags">Chapter 8</p><h3>The "3x rule" isn't a rule</h3><p class="eq">Required Coverage = 1 ÷ Win Rate</p><p>3x coverage is only right if you win about 33% of deals. A 25% win rate needs 4x, and an enterprise team at 15% needs closer to 7x.</p></div><div class="formula"><p class="tags">Chapter 9</p><h3>CAC that tells the truth</h3><p class="eq">CAC = Total Sales &amp; Marketing Cost ÷ New Customers</p><p>Leave out salaries and tools, and a real $1,040 CAC gets reported as $720. That number looks 30% better than reality.</p></div><div class="formula"><p class="tags">Chapter 10</p><h3>Retention is the real lever</h3><p class="eq">LTV = (ARPU × Gross Margin) ÷ Churn Rate</p><p>Cutting monthly churn from 5% to 4% lifts LTV 25% without spending one more dollar on acquisition.</p></div><div class="formula"><p class="tags">Chapter 11</p><h3>Never read NRR alone</h3><p class="eq">105% NRR + 90% GRR = a masking problem</p><p>Strong expansion can hide a 10% revenue leak underneath. If the upsell motion slows, the churn problem shows up with nothing left to cover it.</p></div></div><div class="coverage"><label for="win"><strong>Try it: your win rate</strong> <span id="winOut">25%</span></label><input type="range" id="win" min="10" max="60" value="25"><output id="cov" for="win">4.0x</output><p>pipeline coverage you need. Required Coverage = 1 ÷ Win Rate.</p></div></div></section>
+<section class="pad sec band-k"><div class="head"><h2>A toolkit, not a textbook</h2></div><div class="counts"><div><b>22</b><h3>Focused chapters</h3><p>Each one answers a single question and ends by setting up the next.</p></div><div><b>4</b><h3>Pillars</h3><p>People, process, data and technology. Every RevOps responsibility maps back to one of them.</p></div><div><b>5</b><h3>Maturity stages</h3><p>An honest diagnostic so you build the right amount of RevOps for where you are today.</p></div><div><b>49</b><h3>Glossary terms</h3><p>From accelerators to weighted pipeline, defined in plain language.</p></div></div></section>
+<section class="pad sec"><div class="head"><h2>Built for the people doing the work</h2></div><div class="split"><div><h3>This book is for you if…</h3><ul>
           <li>You're new to RevOps, or moving into it from Sales, Marketing or CS Ops</li>
           <li>You're a founder or revenue leader who needs to understand what RevOps should own</li>
           <li>You want the core formulas explained step by step, with worked examples</li>
           <li>Your teams argue about whose numbers are right</li>
-        </ul>
-      </div>
-      <div class="who-card no">
-        <h3>It's not…</h3>
-        <ul>
+        </ul></div><div><h3>It's not…</h3><ul>
           <li>A tool-by-tool CRM tutorial</li>
           <li>Built on statistics you're asked to take on faith. Sources are cited, and you learn to sanity-check them</li>
           <li>A one-size-fits-all org chart</li>
           <li>A pitch for buying more software</li>
-        </ul>
-      </div>
-    </div>
-  </div>
-</section>
-
-<!-- PULL QUOTE -->
-<section class="section">
-  <div class="pull">
-    <blockquote>"A perfectly correct formula run on rotten data produces a <em>confidently wrong answer</em>."</blockquote>
-    <cite>— The Foundations of Revenue Operations, Chapter 7</cite>
-  </div>
-</section>
-
-<!-- AUTHOR -->
-<section class="section section-alt" id="author">
-  <div class="section-inner">
-    <div class="section-header">
-      <div class="section-label">About the Author</div>
-    </div>
-    <div class="author">
-      <div class="author-mark" aria-hidden="true">MD</div>
-      <div>
-        <h3>Michael Despres</h3>
-        <div class="role">Founder, OpsTower</div>
-        <p>Mike has spent 15+ years in revenue operations, including financial systems, international operations, and revenue analytics at a high-growth cybersecurity SaaS company. He holds a Lean Six Sigma Black Belt and an Agile Leadership certification.</p>
-        <p>Through OpsTower he builds RevOps foundations for growing companies as a fractional operator: pipeline architecture, reporting, forecasting, and CRM strategy.</p>
-      </div>
-    </div>
-  </div>
-</section>
-
-<!-- GET THE BOOK -->
-<section class="section" id="get-the-book">
-  <div class="cta-box">
-    <div class="section-label">Get the Book</div>
-    <h2>Build the Foundation First.</h2>
-    <p>Available in Kindle and paperback. Want help applying it? OpsTower runs the maturity diagnostic on your business and builds the foundation with you.</p>
-    <div class="hero-ctas">
-      <!-- TODO: replace href with the Amazon listing URL once the book is live -->
-      <a href="#" class="btn-primary">Buy on Amazon</a>
-      <a href="mailto:hello@opstower.ai?subject=RevOps%20Assessment" class="btn-ghost">Get a RevOps Assessment</a>
-    </div>
-  </div>
-</section>
-
-<footer class="site"><div class="in">
- <div class="meta">
-  <a class="logo" href="../index.html" aria-label="OpsTower home"><svg width="1.15em" height="1.15em" aria-hidden="true"><use href="#mA"/></svg><span>Ops<b>Tower</b></span></a>
-  <span>We do it so you don't have to. · Tampa Bay, FL · <a href="tel:+18135863236">(813) 586-3236</a></span>
-  <p>Fractional RevOps · © 2026 OpsTower. All rights reserved.</p>
- </div>
- <nav class="fnav" aria-label="More from OpsTower"><a href="../start.html">Start a project</a><a href="../google-profile/">Google Profile care</a><a href="../ai-ads.html">AI video ads</a><a href="../photos.html">Marketing photos</a><a href="../revops.html">RevOps consulting</a><a href="../foundations/">The book</a><a href="../imadeit/">I Made It</a><a href="../privacy.html">Privacy</a></nav>
-</div></footer>
-
-<script>
-/* Email buttons: mailto links open the visitor's mail app. On a computer with no mail app set up the click
-   does nothing, so if the page is still in focus a moment later, show the address with Copy and Gmail options. */
-(function () {
-  let box, timer;
-  function show(link) {
-    const u = new URL(link.href), to = decodeURIComponent(u.pathname), su = u.searchParams.get('subject') || '', body = u.searchParams.get('body') || '';
-    const gmail = 'https://mail.google.com/mail/?view=cm&fs=1&to=' + encodeURIComponent(to) + (su ? '&su=' + encodeURIComponent(su) : '') + (body ? '&body=' + encodeURIComponent(body) : '');
-    if (!box) {
-      box = document.createElement('div'); box.setAttribute('role', 'dialog'); box.setAttribute('aria-label', 'Email us');
-      box.style.cssText = 'position:fixed;left:50%;bottom:24px;transform:translateX(-50%);z-index:1000;max-width:calc(100vw - 32px);background:#080B1F;color:#F2F3FA;border:1px solid #2B3270;border-radius:12px;padding:16px 18px;box-shadow:0 12px 40px rgba(0,0,0,.35);font-family:inherit;font-size:15px;line-height:1.5;font-weight:500;text-align:center';
-      document.body.appendChild(box);
-    }
-    box.innerHTML = '<div style="margin-bottom:10px">Email us at <strong style="color:#FF8E6E"></strong></div>' +
-      '<div style="display:flex;gap:8px;justify-content:center;flex-wrap:wrap">' +
-      '<button type="button" data-copy style="background:#FF5A36;color:#fff;border:0;border-radius:8px;padding:8px 14px;font:inherit;font-weight:700;cursor:pointer">Copy address</button>' +
-      '<a data-gmail target="_blank" rel="noopener" style="color:#F2F3FA;border:1px solid #2B3270;border-radius:8px;padding:8px 14px;text-decoration:none;font-weight:600">Open in Gmail</a>' +
-      '<button type="button" data-close aria-label="Close" style="background:transparent;color:#B4B8D6;border:0;padding:8px 10px;font:inherit;cursor:pointer">Close</button></div>';
-    box.querySelector('strong').textContent = to;
-    box.querySelector('[data-gmail]').href = gmail;
-    box.querySelector('[data-copy]').onclick = function () {
-      const b = this; (navigator.clipboard ? navigator.clipboard.writeText(to) : Promise.reject()).then(() => { b.textContent = 'Copied'; }, () => { b.textContent = to; });
-    };
-    box.querySelector('[data-close]').onclick = () => { box.remove(); box = null; };
-  }
-  document.addEventListener('click', e => {
-    const link = e.target.closest && e.target.closest('a[href^="mailto:"]');
-    if (!link || link.closest('[role="dialog"]')) return;
-    clearTimeout(timer);
-    const left = () => clearTimeout(timer);
-    addEventListener('blur', left, { once: true });
-    document.addEventListener('visibilitychange', left, { once: true });
-    timer = setTimeout(() => { if (document.hasFocus() && !document.hidden) show(link); }, 900);
-  });
-})();
-</script>
-<script>
-(function(){const b=document.querySelector('.burger'),m=document.getElementById('mnav');
-const set=o=>{b.setAttribute('aria-expanded',o);b.setAttribute('aria-label',o?'Close menu':'Open menu');m.hidden=!o};
-b.addEventListener('click',()=>set(m.hidden));m.addEventListener('click',e=>{if(e.target.closest('a'))set(false)});
-addEventListener('keydown',e=>{if(e.key==='Escape'&&!m.hidden){set(false);b.focus()}});})();
-</script>
+        </ul></div></div></section>
+<section class="pad sec band-w"><blockquote>"A perfectly correct formula run on rotten data produces a <em>confidently wrong answer</em>."</blockquote>
+    <cite>— The Foundations of Revenue Operations, Chapter 7</cite></section>
+<section class="pad sec" id="author"><div class="split"><div class="head"><h2>Michael Despres</h2><p>Founder, OpsTower</p></div><div class="lede"><p>Mike has spent 15+ years in revenue operations, including financial systems, international operations, and revenue analytics at a high-growth cybersecurity SaaS company. He holds a Lean Six Sigma Black Belt and an Agile Leadership certification.</p><p>Through OpsTower he builds RevOps foundations for growing companies as a fractional operator: pipeline architecture, reporting, forecasting, and CRM strategy.</p></div></div></section>
+<section class="pad sec band-k close" id="get-the-book"><h2>Build the foundation first.</h2>
+<p>Available in Kindle and paperback. Want help applying it? OpsTower runs the maturity diagnostic on your business and builds the foundation with you.</p>
+<div class="row-btns">
+<!-- TODO: replace href with the Amazon listing URL once the book is live -->
+<a href="#" class="btn">Buy on Amazon</a><a href="mailto:info@opstower.ai?subject=RevOps%20Assessment" class="btn ghost">Get a RevOps assessment</a></div></section>
+</main>
+<footer class="foot pad"><a class="logo" href="../index.html" aria-label="OpsTower home">OpsTower<span class="dot">.</span></a>
+<p>We do it so you don't have to. Tampa Bay. <a href="tel:+18135863236">(813) 586-3236</a> · <a href="mailto:info@opstower.ai">info@opstower.ai</a></p>
+<nav aria-label="More from OpsTower"><a href="../ai-services.html">AI services</a><a href="../ai-ads.html">AI video ads</a><a href="../photos.html">Marketing photos</a><a href="../websites.html">Websites</a><a href="../revops.html">RevOps</a><a href="../imadeit/">I Made It</a><a href="../google-profile/">Google profile care</a><a href="../foundations/">The book</a><a href="../start.html">Start a project</a><a href="../privacy.html">Privacy</a></nav></footer>
+<script type="module" src="../assets/js/site.js"></script>
+<script src="../assets/js/foundations.js" defer></script>
 </body>
 </html>
