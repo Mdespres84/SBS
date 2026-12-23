@@ -35,17 +35,33 @@ picks.forEach((b, i) => b.addEventListener('click', () => {
   void pics[i].offsetWidth; pics[i].classList.add('on'); picks.forEach((x, n) => x.setAttribute('aria-pressed', n === i));
 }));
 
-/* example ad: plays while on screen, muted, captions burned in */
-const ad = $('.ad'), vid = ad.querySelector('video'), btn = ad.querySelector('button'), badge = ad.querySelector('.pp');
-let play = !calm, vis = false;
-const label = () => { badge.textContent = play ? 'Pause' : 'Play'; };
-if (vid.querySelector('source')) {
-  vid.load();
-  const sync = () => { if (play && vis) vid.play().catch(() => { play = false; label(); }); else vid.pause(); };
-  btn.addEventListener('click', () => { play = !play; label(); sync(); });
-  new IntersectionObserver((e) => { vis = e[0].isIntersecting; sync(); }).observe(ad);
-}
-label(); btn.hidden = false;
+/* example ad: plays with sound while on screen. Browsers refuse sound before the visitor's first tap,
+   so then it plays silently (captions are burned in) and the sound button asks for that tap. */
+const ad = $('.ad'), vid = ad.querySelector('video'), btn = ad.querySelector('.pl'), badge = ad.querySelector('.pp'), snd = ad.querySelector('.snd');
+let play = !calm, vis = false, sound = true, heard = false;
+const label = () => {
+  badge.textContent = play ? 'Pause' : 'Play'; btn.setAttribute('aria-label', (play ? 'Pause' : 'Play') + ' the example ad');
+  const off = sound && vid.muted && play; snd.textContent = off ? 'Tap for sound' : sound ? 'Mute' : 'Unmute'; snd.classList.toggle('ask', off);
+};
+const refused = (e) => e.name === 'NotAllowedError';
+const start = () => {
+  vid.muted = !sound;
+  vid.play().then(() => { if (!vid.muted) heard = true; label(); }).catch((e) => {
+    if (!refused(e)) return;
+    if (vid.muted) { play = false; label(); return; }
+    vid.muted = true; vid.play().then(label).catch((x) => { if (refused(x)) { play = false; label(); } });
+  });
+};
+const sync = () => { if (play && vis) { if (vid.paused) start(); } else vid.pause(); };
+btn.addEventListener('click', () => { play = !play; label(); sync(); });
+snd.addEventListener('click', () => {
+  sound = vid.muted; vid.muted = !sound;
+  if (sound && !heard) { vid.currentTime = 0; heard = true; } /* first time with sound: hear it from the start */
+  if (sound && !play) { play = true; sync(); }
+  label();
+});
+vid.load(); new IntersectionObserver((e) => { vis = e[0].isIntersecting; sync(); }, { threshold: 0.35 }).observe(ad);
+vid.muted = false; label(); btn.hidden = snd.hidden = false;
 
 /* 3D hero: only where WebGL works. Without it the page stays as plain, readable HTML. */
 if (document.createElement('canvas').getContext('webgl2')) requestAnimationFrame(() => import('./hero.js').catch(() => document.documentElement.classList.remove('ready')));
