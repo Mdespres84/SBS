@@ -27,6 +27,8 @@ addEventListener('scroll', onScroll, { passive: true }); addEventListener('resiz
 
 /* photo scenes */
 const pics = $$('.shots img'), picks = $$('.pick button');
+/* the hidden scenes load as the section gets near, so a tap never shows a blank */
+new IntersectionObserver((es, o) => { if (es.some((e) => e.isIntersecting)) { pics.forEach((p) => { p.loading = 'eager'; }); o.disconnect(); } }, { rootMargin: '600px' }).observe($('.shots'));
 picks.forEach((b, i) => b.addEventListener('click', () => {
   if (pics[i].classList.contains('on')) return;
   pics.forEach((p) => { p.classList.toggle('was', p.classList.contains('on')); p.classList.remove('on'); });
