@@ -36,7 +36,7 @@ picks.forEach((b, i) => b.addEventListener('click', () => {
 }));
 
 /* example ad: plays with sound while on screen. Browsers refuse sound before the visitor's first tap,
-   so then it plays silently (captions are burned in) and the sound button asks for that tap. */
+   so then it plays silently (captions are burned in) until the first click anywhere on the page. */
 const ad = $('.ad'), vid = ad.querySelector('video'), btn = ad.querySelector('.pl'), badge = ad.querySelector('.pp'), snd = ad.querySelector('.snd');
 let play = !calm, vis = false, sound = true, heard = false;
 const label = () => {
@@ -53,13 +53,18 @@ const start = () => {
   });
 };
 const sync = () => { if (play && vis) { if (vid.paused) start(); } else vid.pause(); };
-btn.addEventListener('click', () => { play = !play; label(); sync(); });
-snd.addEventListener('click', () => {
-  sound = vid.muted; vid.muted = !sound;
+const waiting = () => sound && vid.muted && play && vis; /* playing silently only because the browser refused sound */
+const setSound = (on) => {
+  sound = on; vid.muted = !on;
   if (sound && !heard) { vid.currentTime = 0; heard = true; } /* first time with sound: hear it from the start */
   if (sound && !play) { play = true; sync(); }
   label();
-});
+};
+snd.addEventListener('click', () => setSound(vid.muted));
+btn.addEventListener('click', () => { if (waiting()) { setSound(true); return; } play = !play; label(); sync(); });
+/* the first click or key anywhere lets the browser play sound, so use it if the ad is on screen */
+const wake = (e) => { if (!ad.contains(e.target) && waiting() && e.key !== 'Escape' && !e.target.closest?.('a')) setSound(true); };
+document.addEventListener('click', wake); document.addEventListener('keydown', wake);
 vid.load(); new IntersectionObserver((e) => { vis = e[0].isIntersecting; sync(); }, { threshold: 0.35 }).observe(ad);
 vid.muted = false; label(); btn.hidden = snd.hidden = false;
 
