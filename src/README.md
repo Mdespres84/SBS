@@ -11,4 +11,4 @@
 - Video ad: in `index.html`, add `<source src="assets/examples/ad.mp4" type="video/mp4">` inside the
   `<video>` in `.ad` and replace the poster file named on it. The still frames and captions then drop out.
 - Product photos: replace `photo-studio.jpg`, `photo-kitchen.jpg`, `photo-patio.jpg` (3:4).
-- I Made It "after" page: replace `imadeit-after.jpg` (4:5).
+- I Made It example: `imadeit-before.jpg` (résumé) and `imadeit-after.jpg` (tall page capture, 1000 px wide).

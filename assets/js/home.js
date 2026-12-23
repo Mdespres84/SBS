@@ -21,7 +21,7 @@ function onScroll() {
   const c = through($('.chat')); msgs.forEach((m, i) => m.classList.toggle('show', c > 0.42 + i * 0.15));
   site.style.setProperty('--p', clamp(through(site) * 1.25).toFixed(3));
   const a = clamp((through(agree) - 0.5) / 0.42); nums.forEach((n) => { n.textContent = Math.round(+n.dataset.n + (45 - n.dataset.n) * a); }); agree.classList.toggle('ok', a === 1);
-  swap.style.setProperty('--w', clamp((through(swap) - 0.55) / 0.4).toFixed(3));
+  const r = swap.getBoundingClientRect(), mid = clamp((innerHeight - r.top) / (innerHeight + r.height)); swap.style.setProperty('--w', (1 - Math.pow(1 - clamp((mid - 0.24) / 0.2), 3)).toFixed(3)); swap.style.setProperty('--s', clamp((mid - 0.42) / 0.4).toFixed(3));
 }
 addEventListener('scroll', onScroll, { passive: true }); addEventListener('resize', onScroll); onScroll();
 
