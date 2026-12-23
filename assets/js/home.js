@@ -33,29 +33,15 @@ picks.forEach((b, i) => b.addEventListener('click', () => {
   void pics[i].offsetWidth; pics[i].classList.add('on'); picks.forEach((x, n) => x.setAttribute('aria-pressed', n === i));
 }));
 
-/* example ad: a real MP4 if the <video> has a source, otherwise the still frames */
+/* example ad: plays while on screen, muted, captions burned in */
 const ad = $('.ad'), vid = ad.querySelector('video'), btn = ad.querySelector('button'), badge = ad.querySelector('.pp');
 let play = !calm, vis = false;
 const label = () => { badge.textContent = play ? 'Pause' : 'Play'; };
 if (vid.querySelector('source')) {
-  ad.querySelector('.frames').remove(); vid.load();
+  vid.load();
   const sync = () => { if (play && vis) vid.play().catch(() => { play = false; label(); }); else vid.pause(); };
   btn.addEventListener('click', () => { play = !play; label(); sync(); });
   new IntersectionObserver((e) => { vis = e[0].isIntersecting; sync(); }).observe(ad);
-} else {
-  const cuts = $$('.ad .frames img'), ticks = $$('.ticks i'), line = $('.ad b span'), say = ['This sauce has one job.', 'Make Tuesday interesting.', 'Find Slow Burn near you.'];
-  let k = 0, t = 0, last = 0;
-  const tick = (n) => {
-    if (!vis) return; const d = Math.max(0, n - last) / 3000; last = n;
-    if (play) {
-      t += d;
-      if (t >= 1) { t = 0; cuts[k].classList.remove('on'); k = (k + 1) % 3; cuts[k].classList.add('on'); line.textContent = say[k]; }
-      ticks.forEach((q, i) => q.style.setProperty('--t', i < k ? 1 : i === k ? t : 0));
-    }
-    requestAnimationFrame(tick);
-  };
-  btn.addEventListener('click', () => { play = !play; label(); });
-  new IntersectionObserver((e) => { vis = e[0].isIntersecting; if (vis) { last = performance.now(); requestAnimationFrame(tick); } }).observe(ad);
 }
 label(); btn.hidden = false;
 
