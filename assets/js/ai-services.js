@@ -7,7 +7,7 @@ function calc(){const c=+$('sCalls').value,r=+$('sRate').value,j=+$('sJob').valu
  const risk=c*4.33*(r/100)*j;
  $('risk').textContent=fmt(risk);
   $('cmp').innerHTML=tiers.map(([n,p])=>`<div class="${risk>p?'ok':''}"><b>${fmt(p)}</b><span>${n}</span></div>`).join('');
- const months=Math.floor(j/297);$('verdict').textContent=j>=297?`Control pays for itself if it saves one job every ${months>1?months+' months':'month'}.`:`Control pays for itself at ${Math.ceil(297/j)} saved jobs a month.`}
+ const months=Math.floor(j/297);$('verdict').textContent=j>=297?`One saved job every ${months>1?months+' months':'month'} covers Control's $297 monthly fee. The $1,000 setup is separate.`:`${Math.ceil(297/j)} saved jobs a month cover Control's $297 monthly fee. The $1,000 setup is separate.`}
 ['sCalls','sRate','sJob'].forEach(id=>$(id).addEventListener('input',calc));calc();
 const ans=[null,null,null];
 document.querySelector('.quiz').addEventListener('click',e=>{const b=e.target.closest('button');if(!b)return;const q=+b.dataset.q;ans[q]=+b.dataset.o;

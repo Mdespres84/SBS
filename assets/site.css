@@ -356,7 +356,7 @@ fieldset{min-width:0}
 .stage>.cap{font-weight:700}.stage>.cap.l{grid-column:1;text-align:right}.stage>.cap.r{grid-column:3}
 .sample{text-align:center;font-size:16px}
 .sample-link{font-weight:800}
-@media(max-width:760px){.stage{grid-template-columns:minmax(0,1fr)}.stage .doc,.phone{justify-self:center}.stage>.cap.l,.stage>.cap.r{grid-column:1;text-align:center}.stage .doc{order:0}.stage>.cap.l{order:1}.flow{order:2}.phone{order:3}.stage>.cap.r{order:4}.stage .example{top:auto;bottom:-6px}}
+@media(max-width:760px){.stage{grid-template-columns:minmax(0,1fr)}.stage .doc,.phone{justify-self:center}.stage>.cap.l,.stage>.cap.r{grid-column:1;text-align:center}.stage .doc{order:0}.stage>.cap.l{order:1}.flow{order:2}.phone{order:3}.stage>.cap.r{order:4}.stage .example{position:static;order:2;justify-self:center}}
 .how{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.1fr);gap:clamp(36px,5vw,80px);align-items:center}
 .steps{list-style:none;margin:0;padding:0;display:grid;gap:26px}
 .im .steps li{display:flex;gap:20px}
@@ -419,7 +419,7 @@ label.agree input{width:22px;height:22px;flex:none}
 @keyframes floor{from{translate:var(--from) 0;opacity:.2}}
 @keyframes grow{from{scale:.72}}
 @keyframes join{from{translate:0 var(--dy);rotate:var(--r);border-radius:14px}}
-@keyframes check{from{translate:40px 0}}
+@keyframes check{from{translate:0 24px}}
 @keyframes tick{from{background:transparent}}
 @keyframes slidein{from{translate:0 70px;rotate:8deg}}
 
